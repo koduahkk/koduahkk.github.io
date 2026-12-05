@@ -216,7 +216,14 @@
         }));
     }
 
-    // Contact form: send to kingsleykoduah3030@gmail.com in the background (formsubmit.co AJAX endpoint),
+    // Contact address is assembled here at runtime, never written out in the page's HTML,
+    // so address-harvesting bots that read the source can't pick it up.
+    const MAIL = ['kingsleykoduah3030', 'gmail' + '.com'].join('@');
+    document.querySelectorAll('[data-mail]').forEach((a) => { a.href = 'mai' + 'lto:' + MAIL + '?subject=Hello%20Kingsley'; });
+    const contactForm = document.querySelector('[data-contact-form]');
+    if (contactForm) contactForm.action = 'https://formsubmit.co/' + MAIL;
+
+    // Contact form: send to the inbox in the background (formsubmit.co AJAX endpoint),
     // keep the visitor on the page, and show a clear result. Without JS, the normal POST still works.
     const form = document.querySelector('[data-contact-form]');
     if (form && window.fetch) {
@@ -242,7 +249,7 @@
                 const out = await res.json().catch(() => ({}));
                 if (!res.ok || String(out.success) === 'false') throw new Error(out.message || 'HTTP ' + res.status);
                 form.reset();
-                show('ok', '<span class="dot" aria-hidden="true"></span> Thanks, your message is on its way. I\'ll reply within two working days.');
+                show('ok', '<span class="dot" aria-hidden="true"></span> Thank you for the message. I\'ll reply as soon as possible.');
             } catch (err) {
                 // Background send refused (e.g. the inbox isn't activated yet) or blocked: fall back to a normal
                 // form submission, so formsubmit.co can show its own page (activation / spam check) and then
