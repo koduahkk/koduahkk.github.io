@@ -282,7 +282,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
 /* Toolkit */
 @property --fill { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
-.toolkit { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.2vw, 34px); }
+.toolkit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 34px); }
 .tool-card { background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: clamp(28px, 3vw, 46px); transition: border-color .3s, transform .3s; }
 .tool-card:hover { transform: translateY(-4px); }
 .tool-head { display: flex; justify-content: space-between; align-items: center; }
@@ -852,3 +852,10 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .form-status.is-err { border: 1px solid #C2321A; background: #FFE3DC; color: #7A1E0F; }
 .form-status a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .contact-form button[disabled] { opacity: .7; cursor: progress; transform: none; }
+
+/* Four toolkit cards: tighter cards so headings and skills stay on one line; two columns below laptop width */
+.toolkit .tool-card { padding: clamp(22px, 2vw, 30px); }
+.toolkit .tool-card h3 { font-size: clamp(20px, 1.55vw, 25px); white-space: nowrap; margin: clamp(26px, 3vw, 40px) 0 clamp(22px, 2.4vw, 32px); }
+.toolkit .skills li { font-size: 14px; }
+@media (max-width: 1179px) { .toolkit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .toolkit { grid-template-columns: 1fr; } }
