@@ -29,7 +29,7 @@
       <p class="hero__sub">NeverMissed builds AI receptionists that pick up 24/7, book and reschedule appointments, and capture every lead, so you never lose business to voicemail again.</p>
       <div class="hero__ctas">
         <a class="btn btn--primary btn--lg" href="#book" data-track="cta_book_demo" data-track-location="hero">Book a Free Demo</a>
-        <a class="btn btn--ghost btn--lg" href="tel:{{site.demoPhone.tel}}" data-track="cta_call_demo" data-track-location="hero">
+        <a class="btn btn--ghost btn--lg" href="tel:{{site.demoPhone.tel}}" data-voice-start data-track="cta_call_demo" data-track-location="hero">
           <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Hear It Live
         </a>
       </div>
@@ -250,9 +250,14 @@
         <p class="liveline__title">Don’t take our word for it. Call it.</p>
         <p class="liveline__sub">Ask about pricing, book a fake appointment, try to trip it up. It picks up on the first ring.</p>
       </div>
-      <a class="liveline__num mono" href="tel:{{site.demoPhone.tel}}" data-track="cta_call_demo" data-track-location="demos_block">
-        <span class="liveline__ring" aria-hidden="true"></span>{{site.demoPhone.display}}
-      </a>
+      <div class="liveline__actions">
+        <a class="liveline__num mono" href="tel:{{site.demoPhone.tel}}" data-track="cta_call_demo" data-track-location="demos_block">
+          <span class="liveline__ring" aria-hidden="true"></span>{{site.demoPhone.display}}
+        </a>
+        <button class="btn btn--primary btn--lg liveline__web" type="button" data-voice-start data-voice-only hidden data-track="voice_call_click" data-track-location="demos_block">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/></svg>Talk to Ava in your browser
+        </button>
+      </div>
     </div>
   </div>
 </section>

@@ -267,6 +267,13 @@ function page({ src, out, depth, title, description, path, extra = {}, schema = 
       schema,
       industryLinks: industryFooterLinks(root),
       bookHref: depth === 0 ? '#book' : `${root}book-demo/`,
+      // Browser-call settings read by main.js (public values only).
+      voiceJson: JSON.stringify({
+        publicKey: site.vapi.publicKey,
+        assistantId: site.vapi.assistantId,
+        sdk: `${root}assets/js/vendor/vapi-web-3.1.1.js`,
+        phone: site.demoPhone,
+      }).replace(/</g, '\\u003c'),
     },
   };
   const html = render(read(`src/pages/${src}`), ctx);

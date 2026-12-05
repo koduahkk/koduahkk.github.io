@@ -245,6 +245,20 @@
   <a class="btn btn--primary" href="../book-demo/" data-track="cta_book_demo" data-track-location="mobile_bar">Book Demo</a>
 </div>
 
+<!-- Browser call with the Vapi voice agent (only active when site.vapi is configured) -->
+<script type="application/json" id="nm-voice">{"publicKey":"","assistantId":"","sdk":"../assets/js/vendor/vapi-web-3.1.1.js","phone":{"display":"(555) 010-0199","tel":"+15550100199"}}</script>
+<aside class="voice" data-voice role="dialog" aria-label="Live call with Ava" hidden>
+  <p class="voice__eyebrow mono"><span class="live-dot" aria-hidden="true"></span><span data-voice-state>Connecting</span><span class="voice__timer" data-voice-timer></span></p>
+  <p class="voice__title">Talking to Ava</p>
+  <div class="voice__wave" data-voice-wave aria-hidden="true"></div>
+  <p class="voice__status" data-voice-status aria-live="polite">Allow microphone access to start talking.</p>
+  <div class="voice__actions">
+    <button class="btn btn--ghost-dark btn--sm" type="button" data-voice-mute aria-pressed="false">Mute</button>
+    <button class="btn btn--end btn--sm" type="button" data-voice-end>End call</button>
+  </div>
+  <p class="voice__alt mono">Prefer the phone? <a href="tel:+15550100199" data-track="cta_call_demo" data-track-location="voice_panel">(555) 010-0199</a></p>
+</aside>
+
 <!-- Exit-intent / scroll-depth nudge: shown once per session, never blocks the page -->
 <aside class="nudge" data-nudge aria-label="Hear the AI live" hidden>
   <button class="nudge__close" type="button" aria-label="Dismiss" data-nudge-close>×</button>

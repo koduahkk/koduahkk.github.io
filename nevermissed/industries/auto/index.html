@@ -105,7 +105,7 @@
         <p class="hero__sub">Your service writers can’t quote, write up and answer the phone at once. Your AI receptionist books the appointment and answers “is my car ready?”</p>
         <div class="hero__ctas">
           <a class="btn btn--primary btn--lg" href="../../book-demo/" data-track="cta_book_demo" data-track-location="industry_hero" data-track-label="auto">Book a Free Demo</a>
-          <a class="btn btn--ghost btn--lg" href="tel:+15550100199" data-track="cta_call_demo" data-track-location="industry_hero" data-track-label="auto">
+          <a class="btn btn--ghost btn--lg" href="tel:+15550100199" data-voice-start data-track="cta_call_demo" data-track-location="industry_hero" data-track-label="auto">
             <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Hear It Live
           </a>
         </div>
@@ -144,7 +144,12 @@
           <p class="liveline__title">Call it. Pretend you’re a customer.</p>
           <p class="liveline__sub">It picks up on the first ring, any time of day.</p>
         </div>
-        <a class="liveline__num mono" href="tel:+15550100199" data-track="cta_call_demo" data-track-location="industry_demo" data-track-label="auto"><span class="liveline__ring" aria-hidden="true"></span>(555) 010-0199</a>
+        <div class="liveline__actions">
+          <a class="liveline__num mono" href="tel:+15550100199" data-track="cta_call_demo" data-track-location="industry_demo" data-track-label="auto"><span class="liveline__ring" aria-hidden="true"></span>(555) 010-0199</a>
+          <button class="btn btn--primary btn--lg liveline__web" type="button" data-voice-start data-voice-only hidden data-track="voice_call_click" data-track-location="industry_demo" data-track-label="auto">
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/></svg>Talk to Ava in your browser
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -215,6 +220,20 @@
   </a>
   <a class="btn btn--primary" href="../../book-demo/" data-track="cta_book_demo" data-track-location="mobile_bar">Book Demo</a>
 </div>
+
+<!-- Browser call with the Vapi voice agent (only active when site.vapi is configured) -->
+<script type="application/json" id="nm-voice">{"publicKey":"","assistantId":"","sdk":"../../assets/js/vendor/vapi-web-3.1.1.js","phone":{"display":"(555) 010-0199","tel":"+15550100199"}}</script>
+<aside class="voice" data-voice role="dialog" aria-label="Live call with Ava" hidden>
+  <p class="voice__eyebrow mono"><span class="live-dot" aria-hidden="true"></span><span data-voice-state>Connecting</span><span class="voice__timer" data-voice-timer></span></p>
+  <p class="voice__title">Talking to Ava</p>
+  <div class="voice__wave" data-voice-wave aria-hidden="true"></div>
+  <p class="voice__status" data-voice-status aria-live="polite">Allow microphone access to start talking.</p>
+  <div class="voice__actions">
+    <button class="btn btn--ghost-dark btn--sm" type="button" data-voice-mute aria-pressed="false">Mute</button>
+    <button class="btn btn--end btn--sm" type="button" data-voice-end>End call</button>
+  </div>
+  <p class="voice__alt mono">Prefer the phone? <a href="tel:+15550100199" data-track="cta_call_demo" data-track-location="voice_panel">(555) 010-0199</a></p>
+</aside>
 
 <!-- Exit-intent / scroll-depth nudge: shown once per session, never blocks the page -->
 <aside class="nudge" data-nudge aria-label="Hear the AI live" hidden>

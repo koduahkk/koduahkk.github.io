@@ -26,6 +26,14 @@ export const site = {
   // Leave empty to show a styled placeholder. Paste a Cal.com / Calendly
   // inline-embed URL (e.g. https://cal.com/your-team/demo?embed=true) to go live.
   bookingEmbedUrl: '',
+
+  // Vapi voice agent for in-browser calls ("Hear It Live" / "Talk to Ava").
+  // Paste your PUBLIC key (Vapi dashboard; never the private key) and the
+  // assistant's ID. Leave either empty and the buttons simply dial demoPhone.
+  vapi: {
+    publicKey: '',
+    assistantId: '',
+  },
   // Leave empty and the form shows a success state without sending data.
   // Set to a Formspree / Basin / your own endpoint to POST the form as JSON.
   formEndpoint: '',

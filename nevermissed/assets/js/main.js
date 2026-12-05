@@ -781,6 +781,168 @@
     });
   }
 
+  /* ---------- Browser call with the Vapi voice agent ---------------
+     Turned on by site.vapi in src/config.mjs (public key + assistant ID).
+     Until both are set, [data-voice-start] links keep dialing the demo
+     line and the browser-only buttons stay hidden. The SDK (~90 KB gzipped)
+     is imported only when a visitor starts a call. */
+  function initVoice() {
+    const cfgEl = $('#nm-voice');
+    const panel = $('[data-voice]');
+    if (!cfgEl || !panel) return;
+    let cfg;
+    try { cfg = JSON.parse(cfgEl.textContent); } catch (e) { return; }
+    if (!cfg.publicKey || !cfg.assistantId) return;
+
+    $$('[data-voice-only][hidden]').forEach((el) => { el.hidden = false; });
+    const stateEl = $('[data-voice-state]', panel);
+    const timerEl = $('[data-voice-timer]', panel);
+    const statusEl = $('[data-voice-status]', panel);
+    const muteBtn = $('[data-voice-mute]', panel);
+    const endBtn = $('[data-voice-end]', panel);
+    const wave = $('[data-voice-wave]', panel);
+    wave.innerHTML = '<i></i>'.repeat(28);
+    const bars = $$('i', wave);
+
+    let vapi = null;
+    let sdkPromise = null;
+    let active = false;
+    let connected = false;
+    let secs = 0;
+    let clock = null;
+    let closeT = null;
+    let lastTrigger = null;
+
+    const setState = (state, text) => {
+      panel.classList.toggle('is-live', state === 'live');
+      panel.classList.toggle('is-error', state === 'error');
+      if (state !== 'live') panel.classList.remove('is-speaking');
+      stateEl.textContent = { connecting: 'Connecting', live: 'Live', ended: 'Call ended', error: 'Couldn\u2019t connect' }[state];
+      if (text != null) statusEl.textContent = text;
+    };
+    const drawLevel = (level) => {
+      const t = performance.now() / 1000;
+      bars.forEach((b, i) => {
+        const s = 0.1 + Math.min(1, level * 2.2) * (0.35 + 0.65 * Math.abs(Math.sin(i * 0.6 + t * 6)));
+        b.style.transform = `scaleY(${s.toFixed(3)})`;
+      });
+    };
+    const resetTimer = () => { clearInterval(clock); clock = null; secs = 0; timerEl.textContent = ''; };
+    const open = () => {
+      clearTimeout(closeT);
+      panel.hidden = false;
+      document.body.classList.add('voice-open');
+      players.forEach((p) => p.pause());
+    };
+    const close = () => {
+      panel.hidden = true;
+      document.body.classList.remove('voice-open');
+      drawLevel(0);
+      if (lastTrigger && document.contains(lastTrigger)) lastTrigger.focus({ preventScroll: true });
+    };
+    const finish = (text, state = 'ended') => {
+      active = false;
+      connected = false;
+      resetTimer();
+      setState(state, text);
+      muteBtn.setAttribute('aria-pressed', 'false');
+      muteBtn.textContent = 'Mute';
+      endBtn.textContent = 'Close';
+      endBtn.classList.replace('btn--end', 'btn--ghost-dark');
+      muteBtn.disabled = true;
+      drawLevel(0);
+      if (state === 'ended') closeT = setTimeout(close, 4000);
+    };
+
+    const loadSdk = () => {
+      if (!sdkPromise) sdkPromise = import(cfg.sdk).then((m) => m.default);
+      return sdkPromise;
+    };
+    const wire = (Vapi) => {
+      vapi = new Vapi(cfg.publicKey);
+      vapi.on('call-start', () => {
+        connected = true;
+        setState('live', 'You\u2019re live. Talk to Ava like a customer would.');
+        resetTimer();
+        timerEl.textContent = '0:00';
+        clock = setInterval(() => { timerEl.textContent = mmss(++secs); }, 1000);
+        track('voice_call_connected');
+      });
+      vapi.on('call-end', () => {
+        if (!active && !connected) return;
+        track('voice_call_end', { label: String(secs) });
+        finish('Thanks for talking with Ava. Ready to set one up for your business? Book a free demo.');
+      });
+      vapi.on('speech-start', () => panel.classList.add('is-speaking'));
+      vapi.on('speech-end', () => { panel.classList.remove('is-speaking'); drawLevel(0); });
+      vapi.on('volume-level', (v) => { if (connected) drawLevel(Number(v) || 0); });
+      const fail = (e) => {
+        let msg = '';
+        try { msg = typeof e === 'string' ? e : JSON.stringify(e, Object.getOwnPropertyNames(e || {})); } catch (err) { msg = String(e); }
+        const mic = /microphone|permission|notallowed|preflight/i.test(msg);
+        track('voice_call_error', { label: msg.slice(0, 80) });
+        try { vapi.stop(); } catch (err) { /* already stopped */ }
+        finish(mic
+          ? 'Your browser blocked the microphone. Allow it in the address bar and try again, or call the demo line.'
+          : 'Ava couldn\u2019t connect right now. Please try again, or call the demo line.', 'error');
+      };
+      vapi.on('error', fail);
+      vapi.on('call-start-failed', fail);
+    };
+
+    const start = async (trigger) => {
+      if (active) return;
+      lastTrigger = trigger;
+      active = true;
+      connected = false;
+      endBtn.textContent = 'End call';
+      endBtn.classList.replace('btn--ghost-dark', 'btn--end');
+      muteBtn.disabled = false;
+      open();
+      resetTimer();
+      setState('connecting', 'Allow microphone access to start talking.');
+      endBtn.focus({ preventScroll: true });
+      track('voice_call_start', { location: trigger && trigger.dataset.trackLocation });
+      try {
+        if (!vapi) wire(await loadSdk());
+        if (!active) return; // closed while loading
+        await vapi.start(cfg.assistantId);
+      } catch (e) {
+        if (active) {
+          track('voice_call_error', { label: String(e).slice(0, 80) });
+          finish('Ava couldn\u2019t connect right now. Please try again, or call the demo line.', 'error');
+        }
+      }
+    };
+    const stop = () => {
+      if (active) {
+        try { vapi && vapi.stop(); } catch (e) { /* not started */ }
+        track('voice_call_end', { label: String(secs) });
+        finish('Call ended.');
+      } else {
+        close();
+      }
+    };
+
+    document.addEventListener('click', (e) => {
+      const t = e.target.closest('[data-voice-start]');
+      if (!t || e.metaKey || e.ctrlKey) return;
+      e.preventDefault();
+      start(t);
+    });
+    endBtn.addEventListener('click', stop);
+    muteBtn.addEventListener('click', () => {
+      if (!vapi || !connected) return;
+      const muted = !vapi.isMuted();
+      vapi.setMuted(muted);
+      muteBtn.setAttribute('aria-pressed', String(muted));
+      muteBtn.textContent = muted ? 'Unmute' : 'Mute';
+      statusEl.textContent = muted ? 'You\u2019re muted. Ava can\u2019t hear you.' : 'You\u2019re live. Talk to Ava like a customer would.';
+    });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) stop(); });
+    window.addEventListener('pagehide', () => { if (active) { try { vapi && vapi.stop(); } catch (e) { /* ignore */ } } });
+  }
+
   /* ---------- Exit-intent / scroll-depth nudge ---------------------
      Shows once per session, never on top of the booking form,
      never as a modal. */
@@ -859,7 +1021,7 @@
   const boot = () => {
     [initNav, initMenu, initMobileBar, initClock, initReveal, initCounters, initCallCard, initFlipStack,
       initCalculator, initPlayers, initHours, initCalendar, initLang, initTimeline, initTabs, initBilling, initFaq,
-      initBooking, initBookLinks, initNudge, initAmbient].forEach((fn) => {
+      initBooking, initBookLinks, initVoice, initNudge, initAmbient].forEach((fn) => {
       try { fn(); } catch (err) { console.error('[NeverMissed]', fn.name, err); }
     });
   };

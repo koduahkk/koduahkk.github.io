@@ -94,6 +94,17 @@ grep -rn 'class="ph\|\[PLACEHOLDER\|\[CONFIRM\|\[X\]' nevermissed/src
 | Form endpoint (Formspree, Basin, your API) | `site.formEndpoint` (JSON POST); empty = success state only, nothing is sent |
 | Privacy Policy and Terms | `src/pages/privacy.html`, `terms.html` (outlines, need counsel) |
 
+## Voice agent (Vapi)
+
+The site can start an in-browser call with your Vapi assistant from "Hear It Live" (hero, industry pages) and the "Talk to Ava in your browser" button on the demo-line block. A small call panel shows connecting / live / ended, a live waveform, Mute and End call, and a phone fallback if the microphone is blocked.
+
+1. In Vapi, copy your assistant's **ID** (Assistants, select it, copy the ID) and your **public** API key. Never use the private key on a website.
+2. If Vapi lets you restrict the public key to allowed domains, allow only your site's domain.
+3. Put both in `src/config.mjs` under `site.vapi`, then run `node nevermissed/build.mjs`.
+4. Set `site.demoPhone` to the phone number attached to the same assistant, so "Call the demo line" reaches it too.
+
+With either value empty, nothing changes: the buttons dial `demoPhone` and the browser button stays hidden. The SDK is self-hosted in `assets/js/vendor/` (see its README) and loads only when a visitor starts a call. Events: `voice_call_start`, `voice_call_connected`, `voice_call_end`, `voice_call_error`.
+
 ## Analytics
 
 Every CTA has `data-track` (plus `data-track-location` / `data-track-label`). Events are pushed to `window.dataLayer` (GTM / GA4 ready) and dispatched as a `nm:track` DOM event. Tracked: `cta_book_demo`, `cta_call_demo`, `cta_call_sales`, `cta_pricing`, `cta_calculator`, `industry_page`, `industry_tab`, `demo_audio_play`, `demo_audio_complete`, `calculator_used`, `pricing_toggle`, `faq_open`, `form_start_demo`, `form_error_demo`, `form_submit_demo`, `nudge_shown`.
