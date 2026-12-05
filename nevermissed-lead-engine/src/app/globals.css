@@ -11,6 +11,7 @@
  */
 @layer base {
   :root {
+    color-scheme: light;
     --background: 40 31% 94%;        /* paper #F5F2EC */
     --foreground: 60 8% 5%;          /* ink #0E0E0C */
     --card: 45 33% 98%;              /* lifted paper */
@@ -45,8 +46,10 @@
     --series-1: hsl(149 87% 24%);    /* chart bars: green-ink on paper */
     --radius: 0.75rem;               /* 12px, as on the site */
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
+  /* Dark theme. <html data-theme> is set before first paint by the script in
+     app/layout.tsx from the viewer's choice (Light / Dark / Auto). */
+  :root[data-theme="dark"] {
+    color-scheme: dark;
       --background: 60 8% 5%;          /* ink */
       --foreground: 40 31% 94%;        /* paper */
       --card: 60 6% 10%;               /* ink-2 #1A1A17 */
@@ -79,7 +82,6 @@
       --destructive: 9 100% 59%;
       --destructive-foreground: 60 8% 5%;
       --series-1: hsl(148 68% 50%);
-    }
   }
   * { @apply border-border; }
   body { @apply bg-background font-sans text-foreground antialiased; font-feature-settings: "tnum" 1; }

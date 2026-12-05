@@ -9,10 +9,14 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F5F2EC" }, { media: "(prefers-color-scheme: dark)", color: "#0E0E0C" }] };
 
+const THEME_SCRIPT = `(function(){var r=document.documentElement,q=window.matchMedia("(prefers-color-scheme: dark)");function pref(){try{var p=localStorage.getItem("nm-theme");return p==="light"||p==="dark"?p:"system"}catch(e){return "system"}}function apply(){var p=pref();r.dataset.themePref=p;r.dataset.theme=(p==="dark"||(p==="system"&&q.matches))?"dark":"light"}apply();try{q.addEventListener("change",apply)}catch(e){q.addListener&&q.addListener(apply)}window.addEventListener("storage",function(e){if(e.key==="nm-theme")apply()})})();`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        {/* Apply the saved theme (Light / Dark / Auto) before first paint, and follow the device in Auto. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {/* Same fonts as the NeverMissed marketing site. */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />

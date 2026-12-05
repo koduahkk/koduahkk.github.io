@@ -6,6 +6,7 @@ import { BarChart3, CalendarClock, Inbox, ListChecks, Menu, PhoneCall, PhoneMiss
 import { cn } from "@/lib/utils";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/app/theme-toggle";
 
 export const NAV = [
   { href: "/dashboard", label: "Dashboard", icon: BarChart3 },
@@ -71,7 +72,9 @@ export function Sidebar({ me, badges, signOut }: { me: Me; badges: Record<string
 
 function UserBox({ me, signOut }: { me: Me; signOut: () => Promise<void> }) {
   return (
-    <div className="mt-auto flex items-center justify-between gap-2 border-t pt-3">
+    <div className="mt-auto space-y-3 border-t pt-3">
+    <ThemeToggle className="flex w-full" showLabels />
+    <div className="flex items-center justify-between gap-2">
       <div className="min-w-0 px-2 text-sm">
         <p className="truncate font-medium">{me.name}</p>
         <p className="text-xs capitalize text-muted-foreground">{me.role.toLowerCase()}</p>
@@ -82,6 +85,7 @@ function UserBox({ me, signOut }: { me: Me; signOut: () => Promise<void> }) {
         </Button>
       </form>
     </div>
+    </div>
   );
 }
 
@@ -90,6 +94,8 @@ export function MobileBar({ me, badges, signOut }: { me: Me; badges: Record<stri
   return (
     <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-card/95 px-3 backdrop-blur lg:hidden">
       <Brand />
+      <div className="flex items-center gap-1">
+      <ThemeToggle />
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogTrigger asChild>
           <Button variant="ghost" size="icon" aria-label="Open menu">
@@ -104,6 +110,7 @@ export function MobileBar({ me, badges, signOut }: { me: Me; badges: Record<stri
           <UserBox me={me} signOut={signOut} />
         </DialogContent>
       </Dialog>
+      </div>
     </header>
   );
 }

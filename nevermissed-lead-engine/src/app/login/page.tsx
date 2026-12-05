@@ -6,6 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Button } from "@/components/ui/button";
 import { demoSignIn } from "@/app/actions/auth";
 import { MagicLinkForm } from "./magic-link";
+import { ThemeToggle } from "@/components/app/theme-toggle";
 
 export const metadata = { title: "Sign in" };
 export const dynamic = "force-dynamic";
@@ -17,7 +18,8 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const users = mode === "demo" ? await prisma.user.findMany({ where: { active: true }, orderBy: { role: "asc" } }) : [];
 
   return (
-    <main className="flex min-h-screen items-center justify-center p-4">
+    <main className="relative flex min-h-screen items-center justify-center p-4">
+      <ThemeToggle className="absolute right-4 top-4" />
       <Card className="w-full max-w-sm">
         <CardHeader className="items-center text-center">
           <div className="mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">

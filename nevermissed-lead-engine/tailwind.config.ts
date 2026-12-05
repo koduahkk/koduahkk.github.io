@@ -2,7 +2,7 @@ import type { Config } from "tailwindcss";
 import animate from "tailwindcss-animate";
 
 export default {
-  darkMode: "media",
+  darkMode: ["selector", "[data-theme=\"dark\"]"],
   content: ["./src/**/*.{ts,tsx}"],
   theme: {
     container: { center: true, padding: "1rem" },
