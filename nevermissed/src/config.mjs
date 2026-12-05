@@ -31,8 +31,8 @@ export const site = {
   // Paste your PUBLIC key (Vapi dashboard; never the private key) and the
   // assistant's ID. Leave either empty and the buttons simply dial demoPhone.
   vapi: {
-    publicKey: '',
-    assistantId: '',
+    publicKey: 'f9a51b14-7da2-4c31-9263-6e6a99fcba1a',
+    assistantId: 'a2ebc66f-67a3-4c50-b4f7-59a744d3aa5a',
   },
   // Leave empty and the form shows a success state without sending data.
   // Set to a Formspree / Basin / your own endpoint to POST the form as JSON.

@@ -855,7 +855,8 @@
     };
 
     const loadSdk = () => {
-      if (!sdkPromise) sdkPromise = import(cfg.sdk).then((m) => m.default);
+      // Resolve against the page, not this script's folder (import() uses the script's URL by default).
+      if (!sdkPromise) sdkPromise = import(new URL(cfg.sdk, document.baseURI).href).then((m) => m.default);
       return sdkPromise;
     };
     const wire = (Vapi) => {
