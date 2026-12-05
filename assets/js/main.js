@@ -242,7 +242,7 @@
                 const out = await res.json().catch(() => ({}));
                 if (!res.ok || String(out.success) === 'false') throw new Error(out.message || 'HTTP ' + res.status);
                 form.reset();
-                show('ok', '<span class="dot" aria-hidden="true"></span> Thanks, your message is on its way. I\'ll reply within two working days.');
+                show('ok', '<span class="dot" aria-hidden="true"></span> Thank you for the message. I\'ll reply as soon as possible.');
             } catch (err) {
                 // Background send refused (e.g. the inbox isn't activated yet) or blocked: fall back to a normal
                 // form submission, so formsubmit.co can show its own page (activation / spam check) and then
