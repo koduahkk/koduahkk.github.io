@@ -219,7 +219,20 @@
     // Contact address is assembled here at runtime, never written out in the page's HTML,
     // so address-harvesting bots that read the source can't pick it up.
     const MAIL = ['kingsleykoduah3030', 'gmail' + '.com'].join('@');
-    document.querySelectorAll('[data-mail]').forEach((a) => { a.href = 'mai' + 'lto:' + MAIL + '?subject=Hello%20Kingsley'; });
+    // Contact, profile and CV links carry no href, so the browser shows no address in the corner on hover;
+    // they open their destination on click, Enter or Space instead.
+    const openTarget = (el) => {
+        const go = el.dataset.go;
+        const url = go === 'mail' ? 'mai' + 'lto:' + MAIL + '?subject=Hello%20Kingsley' : go;
+        if (el.hasAttribute('data-newtab')) window.open(url, '_blank', 'noopener');
+        else window.location.href = url;
+    };
+    document.querySelectorAll('[data-go]').forEach((el) => {
+        el.addEventListener('click', (e) => { e.preventDefault(); openTarget(el); });
+        el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openTarget(el); }
+        });
+    });
     const contactForm = document.querySelector('[data-contact-form]');
     if (contactForm) contactForm.action = 'https://formsubmit.co/' + MAIL;
 

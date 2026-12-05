@@ -867,3 +867,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
     .toolkit .pct { font-size: 11px; }
 }
 @media (max-width: 760px) { .toolkit { grid-template-columns: 1fr; } }
+
+/* Link-like elements without an href (no hover address in the browser corner) */
+[data-go] { cursor: pointer; }
