@@ -39,9 +39,9 @@ export default async function InboxPage({ searchParams }: { searchParams: Promis
       <PageHeader title="Inbox" description="Replies stop the sequence automatically. Reply from your own mailbox, then move the lead along." />
       <div className="mb-4 flex flex-wrap items-center gap-2">
         {TABS.map((t) => (
-          <Link key={t.key} href={`/inbox?tab=${t.key}`} className={cn("rounded-md px-3 py-1.5 text-sm", t.key === tab.key ? "bg-primary/10 font-medium text-primary" : "text-muted-foreground hover:bg-muted")}>{t.label}</Link>
+          <Link key={t.key} href={`/inbox?tab=${t.key}`} className={cn("rounded-md px-3 py-1.5 text-sm", t.key === tab.key ? "bg-primary/10 font-medium text-link" : "text-muted-foreground hover:bg-muted")}>{t.label}</Link>
         ))}
-        {tab.key === "replies" ? <Link href={showAll ? "/inbox" : "/inbox?all=1"} className="ml-auto text-sm text-primary hover:underline">{showAll ? "Show unhandled only" : "Show handled too"}</Link> : null}
+        {tab.key === "replies" ? <Link href={showAll ? "/inbox" : "/inbox?all=1"} className="ml-auto text-sm text-link hover:underline">{showAll ? "Show unhandled only" : "Show handled too"}</Link> : null}
       </div>
       {events.length === 0 ? (
         <EmptyState icon={InboxIcon} title={tab.key === "replies" ? "No replies waiting" : "Nothing here yet"}>Replies arrive through the inbound webhook or IMAP polling.</EmptyState>

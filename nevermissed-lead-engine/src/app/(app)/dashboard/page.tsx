@@ -57,7 +57,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           </div>
         }
       />
-      {sp.denied ? <p className="mb-4 rounded-md bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">You don&apos;t have access to that page.</p> : null}
+      {sp.denied ? <p className="mb-4 rounded-md bg-caution-soft p-3 text-sm text-caution-ink">You don&apos;t have access to that page.</p> : null}
 
       <Card className="mb-4">
         <CardContent className="grid gap-4 pt-4 sm:grid-cols-[1fr_auto] sm:items-center sm:pt-5">
@@ -91,7 +91,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                 <span className="text-muted-foreground"> · {d.sourcing.searchesToday} searches</span>
               </p>
             )}
-            {d.sourcing.exhausted.length ? <p className="text-sm text-amber-700 dark:text-amber-300">Fully searched: {d.sourcing.exhausted.join(", ")}. Add a territory to keep finding new salons.</p> : null}
+            {d.sourcing.exhausted.length ? <p className="text-sm text-caution-ink">Fully searched: {d.sourcing.exhausted.join(", ")}. Add a territory to keep finding new salons.</p> : null}
             {d.sourcing.lastRun?.notes.length ? <p className="truncate text-xs text-muted-foreground">Last run: {d.sourcing.lastRun.notes[0]}</p> : null}
           </div>
           <Link href="/settings?tab=sourcing" className="shrink-0 rounded-md border px-4 py-2 text-sm font-medium hover:bg-accent">

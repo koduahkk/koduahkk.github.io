@@ -41,7 +41,7 @@ export default async function SettingsPage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHeader title="Settings" description={admin ? "Changes apply to the whole team." : "Read-only. Ask an Admin to change settings."} />
-      <div className="mb-4 flex gap-2 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-100" role="note">
+      <div className="mb-4 flex gap-2 rounded-lg border border-caution-ink/30 bg-caution-soft p-3 text-sm text-caution-ink" role="note">
         <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
         <p>
           <strong>Automated calling rules (TCPA and state laws) vary. Confirm with a lawyer before enabling.</strong> Automated mode is currently{" "}

@@ -95,9 +95,9 @@ export default async function LeadPage({ params }: { params: Promise<{ id: strin
                       {c.durationSec ? ` · ${c.durationSec}s` : ""}{c.caller?.name ? ` · ${c.caller.name}` : ""}
                     </p>
                     {c.windowLabel ? <p className="text-xs text-muted-foreground">{c.windowLabel}{c.hoursAssumed ? " (hours assumed)" : ""}</p> : null}
-                    {c.routedReason ? <p className="text-xs text-amber-700 dark:text-amber-300">{c.routedReason}</p> : null}
+                    {c.routedReason ? <p className="text-xs text-caution-ink">{c.routedReason}</p> : null}
                     {c.notes ? <p className="mt-1 text-sm">{c.notes}</p> : null}
-                    {c.recordingUrl ? <a className="text-xs text-primary underline" href={c.recordingUrl} target="_blank" rel="noreferrer">Greeting recording</a> : null}
+                    {c.recordingUrl ? <a className="text-xs text-link underline" href={c.recordingUrl} target="_blank" rel="noreferrer">Greeting recording</a> : null}
                   </div>
                   <div className="flex items-center gap-2">
                     {c.needsReview ? <Badge variant="warning">Needs review</Badge> : null}
@@ -167,7 +167,7 @@ export default async function LeadPage({ params }: { params: Promise<{ id: strin
               <CardContent className="space-y-3">
                 {lead.instagram ? (
                   <div className="rounded-md border p-3">
-                    <div className="mb-2 flex items-center justify-between"><p className="text-sm font-medium">Instagram DM to <a className="text-primary hover:underline" href={`https://instagram.com/${lead.instagram}`} target="_blank" rel="noreferrer">@{lead.instagram}</a></p><CopyButton text={instagramDraft(merge)} /></div>
+                    <div className="mb-2 flex items-center justify-between"><p className="text-sm font-medium">Instagram DM to <a className="text-link hover:underline" href={`https://instagram.com/${lead.instagram}`} target="_blank" rel="noreferrer">@{lead.instagram}</a></p><CopyButton text={instagramDraft(merge)} /></div>
                     <p className="whitespace-pre-wrap text-sm">{instagramDraft(merge)}</p>
                   </div>
                 ) : null}
@@ -203,18 +203,18 @@ export default async function LeadPage({ params }: { params: Promise<{ id: strin
             <CardContent className="space-y-2 text-sm">
               <p className="flex items-center gap-2"><Phone className="h-4 w-4 text-muted-foreground" /> {lead.phone ?? "-"} {lead.lineType ? <Badge variant="outline">{titleCase(lead.lineType)}</Badge> : null}</p>
               <p className="flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" /> {[lead.address, lead.city, lead.state, lead.zip].filter(Boolean).join(", ") || "-"}</p>
-              {lead.website ? <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-muted-foreground" /> <a href={lead.website} target="_blank" rel="noreferrer noopener" className="truncate text-primary hover:underline">{lead.website.replace(/^https?:\/\//, "")}</a></p> : null}
+              {lead.website ? <p className="flex items-center gap-2"><Globe className="h-4 w-4 text-muted-foreground" /> <a href={lead.website} target="_blank" rel="noreferrer noopener" className="truncate text-link hover:underline">{lead.website.replace(/^https?:\/\//, "")}</a></p> : null}
               <p className="flex items-center gap-2"><Star className="h-4 w-4 text-muted-foreground" /> {lead.googleRating?.toFixed(1) ?? "-"} ({lead.reviewCount ?? 0} reviews)</p>
               <p className="text-xs text-muted-foreground">{lead.category ? titleCase(lead.category) + " · " : ""}{zone}{lead.territory ? ` · ${lead.territory.name}` : ""} · source {titleCase(lead.source)}</p>
               <div className="border-t pt-2">
-                <p className="mb-1 text-xs font-medium text-muted-foreground">Hours {lead.hoursKnown ? "" : <span className="text-amber-700 dark:text-amber-300">(unknown, defaults used)</span>}</p>
+                <p className="mb-1 text-xs font-medium text-muted-foreground">Hours {lead.hoursKnown ? "" : <span className="text-caution-ink">(unknown, defaults used)</span>}</p>
                 <dl className="grid grid-cols-[3rem_1fr] gap-x-2 text-xs">
                   {formatHours(lead.openingHours as WeeklyHours | null).map((h) => <Fragment key={h.day}><dt className="capitalize text-muted-foreground">{h.day}</dt><dd>{h.text}</dd></Fragment>)}
                 </dl>
               </div>
               {lead.placeId ? (
                 <div className="flex items-center justify-between gap-2 border-t pt-2 text-xs">
-                  <span className={stale ? "text-amber-700 dark:text-amber-300" : "text-muted-foreground"}>
+                  <span className={stale ? "text-caution-ink" : "text-muted-foreground"}>
                     {stale ? <AlertTriangle className="mr-1 inline h-3 w-3" /> : null}Google data refreshed {relative(lead.placesRefreshedAt)}
                   </span>
                   {caller ? <ActionButton size="sm" variant="ghost" action={refreshFromGoogle.bind(null, lead.id)}><RefreshCw /> Refresh</ActionButton> : null}
@@ -227,7 +227,7 @@ export default async function LeadPage({ params }: { params: Promise<{ id: strin
               {lead.contacts.length ? (
                 <div className="border-t pt-2 text-xs">
                   <p className="mb-1 font-medium text-muted-foreground">Contacts found</p>
-                  {lead.contacts.map((c) => <p key={c.id} className="truncate">{titleCase(c.kind)}: {c.kind === "FACEBOOK" ? <a className="text-primary hover:underline" href={c.value} target="_blank" rel="noreferrer">{c.value.replace(/^https?:\/\/(www\.)?/, "")} <ExternalLink className="inline h-3 w-3" /></a> : c.value}{c.source ? <span className="text-muted-foreground"> ({c.source})</span> : null}</p>)}
+                  {lead.contacts.map((c) => <p key={c.id} className="truncate">{titleCase(c.kind)}: {c.kind === "FACEBOOK" ? <a className="text-link hover:underline" href={c.value} target="_blank" rel="noreferrer">{c.value.replace(/^https?:\/\/(www\.)?/, "")} <ExternalLink className="inline h-3 w-3" /></a> : c.value}{c.source ? <span className="text-muted-foreground"> ({c.source})</span> : null}</p>)}
                 </div>
               ) : null}
               {caller && dnc.allowed ? <div className="border-t pt-2"><ActionButton size="sm" variant="ghost" className="text-destructive" confirm="Add this number to the do-not-call list? Scheduled calls will be cancelled." action={addToDoNotCall.bind(null, lead.id)}>Add to do-not-call</ActionButton></div> : null}

@@ -205,8 +205,8 @@ export function CallingForm({ value, canEdit, twilioReady }: { value: AppSetting
 
       <Toggle label="Twilio browser calling" hint={twilioReady ? "Call from the browser instead of a tel: link." : "Needs Twilio Account SID, Auth Token, Caller ID, API key/secret and TwiML App SID."} checked={v.browserCalling} onChange={(x) => set("browserCalling", x)} disabled={!twilioReady} />
 
-      <section className="space-y-3 rounded-lg border-2 border-amber-300 bg-amber-50 p-4 dark:border-amber-800 dark:bg-amber-950/40">
-        <div className="flex gap-2 text-sm text-amber-900 dark:text-amber-100">
+      <section className="space-y-3 rounded-lg border-2 border-caution-ink/30 bg-caution-soft p-4">
+        <div className="flex gap-2 text-sm text-caution-ink">
           <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
           <p>
             <strong>Automated calling rules (TCPA and state laws) vary. Confirm with a lawyer before enabling.</strong> Automated mode never plays a voice. It checks the do-not-call list and the Twilio line type before every call, and sends mobile numbers to a human caller.
@@ -238,7 +238,7 @@ export function ScoringForm({ value, canEdit }: { value: AppSettings["scoring"];
   const toggle = (k: (typeof cols)[number]["key"], o: CallOutcome) => setV({ ...v, [k]: v[k].includes(o) ? v[k].filter((x) => x !== o) : [...v[k], o] });
   const at = new Date();
   const preview = (a: CallOutcome, b: CallOutcome) => scoreLead([{ type: "A", outcome: a, executedAt: at }, { type: "B", outcome: b, executedAt: at }], "UTC", v)?.tier ?? "-";
-  const tone: Record<string, string> = { HOT: "bg-red-100 text-red-800 dark:bg-red-950 dark:text-red-200", WARM: "bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200", COLD: "bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-200", DEAD: "bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300" };
+  const tone: Record<string, string> = { HOT: "bg-alert-soft text-alert-ink", WARM: "bg-caution-soft text-caution-ink", COLD: "bg-cool-soft text-cool-ink", DEAD: "bg-muted text-muted-foreground" };
 
   return (
     <div className="space-y-6">
@@ -580,12 +580,12 @@ export function SourcingForm({ value, canEdit, gaps, placesReady }: { value: App
       <section className="space-y-3">
         <h3 className="font-medium">4. Switch it on</h3>
         {blocking.length ? (
-          <div className="rounded-md border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-100">
+          <div className="rounded-md border border-caution-ink/30 bg-caution-soft p-3 text-sm text-caution-ink">
             <p className="font-medium">Before it can run:</p>
             <ul className="ml-5 list-disc">{blocking.map((g) => <li key={g}>{g}</li>)}</ul>
           </div>
         ) : null}
-        {!placesReady ? <p className="text-sm text-amber-700 dark:text-amber-300">Add a Google Places API key in Integrations, or the run will stop at its first search.</p> : null}
+        {!placesReady ? <p className="text-sm text-caution-ink">Add a Google Places API key in Integrations, or the run will stop at its first search.</p> : null}
         <Toggle
           label="Find new salons every morning at 6:00"
           hint="Runs before the 7:00 call planner, so today's 50 are ready to plan."

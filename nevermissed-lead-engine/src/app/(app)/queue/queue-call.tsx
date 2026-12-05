@@ -36,10 +36,10 @@ export type QueueItem = {
 };
 
 const toneClass: Record<string, string> = {
-  good: "border-emerald-300 hover:bg-emerald-50 dark:border-emerald-900 dark:hover:bg-emerald-950/50",
-  meh: "border-amber-300 hover:bg-amber-50 dark:border-amber-900 dark:hover:bg-amber-950/50",
-  bad: "border-red-300 hover:bg-red-50 dark:border-red-900 dark:hover:bg-red-950/50",
-  dead: "border-zinc-300 hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-800",
+  good: "border-signal/50 hover:bg-signal-soft",
+  meh: "border-caution-ink/30 hover:bg-caution-soft",
+  bad: "border-alert/40 hover:bg-alert-soft",
+  dead: "border-input hover:bg-muted",
 };
 
 export function QueueCall({ item, script, browserCalling, canLog }: { item: QueueItem; script: string; browserCalling: boolean; canLog: boolean }) {
@@ -128,7 +128,7 @@ export function QueueCall({ item, script, browserCalling, canLog }: { item: Queu
         {item.windowLabel ? <p className="mt-0.5 text-xs text-muted-foreground">Window: {item.windowLabel}</p> : null}
         {item.otherCall ? <p className="mt-0.5 text-xs text-muted-foreground">Other call: {item.otherCall}</p> : null}
         {item.earlyMinutes > 15 ? (
-          <p className="mt-3 rounded-md border border-amber-300 bg-amber-50 p-2 text-sm text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-100">
+          <p className="mt-3 rounded-md border border-caution-ink/30 bg-caution-soft p-2 text-sm text-caution-ink">
             Not due for {item.earlyMinutes >= 120 ? `${Math.round(item.earlyMinutes / 60)} hours` : `${item.earlyMinutes} minutes`}. {item.type === "B" ? "Calling before the salon closes would test in-hours answering, not after-hours coverage." : "Calling outside the peak window weakens the proof."} Wait for the slot unless you have a reason.
           </p>
         ) : null}
@@ -144,7 +144,7 @@ export function QueueCall({ item, script, browserCalling, canLog }: { item: Queu
               </a>
             </Button>
           )}
-          <div className={cn("flex h-14 items-center justify-center gap-2 rounded-md border px-4 font-mono text-xl tabular-nums", startedAt ? "border-primary text-primary" : "text-muted-foreground")} aria-live="off" aria-label="Call timer">
+          <div className={cn("flex h-14 items-center justify-center gap-2 rounded-md border px-4 font-mono text-xl tabular-nums", startedAt ? "border-primary text-link" : "text-muted-foreground")} aria-live="off" aria-label="Call timer">
             <Timer className="h-5 w-5" /> {mm}:{ss}
           </div>
           {!startedAt ? (
@@ -156,9 +156,9 @@ export function QueueCall({ item, script, browserCalling, canLog }: { item: Queu
           )}
         </div>
         <div className="mt-3 flex flex-wrap gap-3 text-xs">
-          {item.website ? <a className="inline-flex items-center gap-1 text-primary hover:underline" href={item.website} target="_blank" rel="noreferrer noopener">Website <ExternalLink className="h-3 w-3" /></a> : null}
+          {item.website ? <a className="inline-flex items-center gap-1 text-link hover:underline" href={item.website} target="_blank" rel="noreferrer noopener">Website <ExternalLink className="h-3 w-3" /></a> : null}
           {item.bookingPlatform ? <span className="text-muted-foreground">Books via {item.bookingPlatform}</span> : null}
-          <a className="text-primary hover:underline" href={`/leads/${item.leadId}`}>Lead details</a>
+          <a className="text-link hover:underline" href={`/leads/${item.leadId}`}>Lead details</a>
         </div>
       </div>
 

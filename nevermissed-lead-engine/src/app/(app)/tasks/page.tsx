@@ -36,7 +36,7 @@ export default async function TasksPage({ searchParams }: { searchParams: Promis
     <>
       <PageHeader title="Tasks" description="Manual-channel outreach for leads without an email, plus follow-ups." />
       <div className="mb-4 flex flex-wrap gap-2">
-        {filters.map((f) => <Link key={f.label} href={f.href} className={cn("rounded-md px-3 py-1.5 text-sm", f.on ? "bg-primary/10 font-medium text-primary" : "text-muted-foreground hover:bg-muted")}>{f.label}</Link>)}
+        {filters.map((f) => <Link key={f.label} href={f.href} className={cn("rounded-md px-3 py-1.5 text-sm", f.on ? "bg-primary/10 font-medium text-link" : "text-muted-foreground hover:bg-muted")}>{f.label}</Link>)}
       </div>
       {tasks.length === 0 ? <EmptyState icon={ListChecks} title="No tasks here">HOT and WARM leads without an email get an Instagram DM and walk-in task automatically.</EmptyState> : null}
       <div className="space-y-3">
@@ -62,7 +62,7 @@ export default async function TasksPage({ searchParams }: { searchParams: Promis
                   {hasRole(user, "CALLER") ? <ActionButton size="sm" variant={t.status === "OPEN" ? "default" : "outline"} action={setTaskStatus.bind(null, t.id, t.status === "OPEN" ? "DONE" : "OPEN")}>{t.status === "OPEN" ? "Done" : "Reopen"}</ActionButton> : null}
                 </div>
               </div>
-              {t.body ? <details className="mt-2"><summary className="cursor-pointer text-xs text-primary">Show draft</summary><p className="mt-2 whitespace-pre-wrap rounded-md bg-muted p-3 text-sm">{t.body}</p></details> : null}
+              {t.body ? <details className="mt-2"><summary className="cursor-pointer text-xs text-link">Show draft</summary><p className="mt-2 whitespace-pre-wrap rounded-md bg-muted p-3 text-sm">{t.body}</p></details> : null}
             </CardContent>
           </Card>
         ))}

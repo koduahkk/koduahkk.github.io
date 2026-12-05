@@ -60,7 +60,7 @@ export function PlacesForm({ territories, configured }: { territories: Territory
           <Input id="max" type="number" min={1} max={60} value={v.maxResults} onChange={(e) => setV({ ...v, maxResults: e.target.value })} />
         </div>
       </div>
-      {!configured ? <p className="rounded-md bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">Add a Google Places API key in Settings → Integrations to search. CSV import works without it.</p> : null}
+      {!configured ? <p className="rounded-md bg-caution-soft p-2 text-sm text-caution-ink">Add a Google Places API key in Settings → Integrations to search. CSV import works without it.</p> : null}
       <Button disabled={pending || !configured}>
         {pending ? <Loader2 className="animate-spin" /> : <MapPin />} Search &amp; import
       </Button>

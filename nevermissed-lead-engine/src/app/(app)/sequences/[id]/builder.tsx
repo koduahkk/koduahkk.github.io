@@ -107,7 +107,7 @@ export function SequenceBuilder({ id, initial, samples, canEdit, footer }: { id:
               </Select>
             </CardHeader>
             <CardContent className="space-y-2">
-              {preview.missing.length ? <p className="rounded bg-amber-50 p-2 text-xs text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">Empty for this lead: {preview.missing.join(", ")}</p> : null}
+              {preview.missing.length ? <p className="rounded bg-caution-soft p-2 text-xs text-caution-ink">Empty for this lead: {preview.missing.join(", ")}</p> : null}
               <p className="text-sm font-semibold">{preview.subject}</p>
               <pre className="whitespace-pre-wrap font-sans text-sm">{preview.body}</pre>
               <pre className="whitespace-pre-wrap border-t pt-2 font-sans text-xs text-muted-foreground">{footer}</pre>

@@ -72,7 +72,7 @@ export default async function QueuePage({ searchParams }: { searchParams: Promis
             <QueueCall item={item} script={settings.calling.callerScript} browserCalling={browserCalling} canLog={hasRole(user, "CALLER")} />
           ) : (
             <EmptyState icon={PartyPopper} title="Queue is clear">
-              No human calls due in the next 36 hours. Check <Link className="text-primary underline" href="/calls">Today&apos;s Calls</Link> or run the planner.
+              No human calls due in the next 36 hours. Check <Link className="text-link underline" href="/calls">Today&apos;s Calls</Link> or run the planner.
             </EmptyState>
           )}
         </div>

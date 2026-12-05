@@ -29,7 +29,7 @@ function Links({ onNavigate, badges }: { onNavigate?: () => void; badges: Record
             key={n.href}
             href={n.href}
             onClick={onNavigate}
-            className={cn("flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium transition-colors", active ? "bg-primary/10 text-primary" : "text-muted-foreground hover:bg-accent hover:text-foreground")}
+            className={cn("flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium transition-colors", active ? "bg-primary/10 text-link" : "text-muted-foreground hover:bg-accent hover:text-foreground")}
           >
             <n.icon className="h-4 w-4" aria-hidden />
             <span className="flex-1">{n.label}</span>

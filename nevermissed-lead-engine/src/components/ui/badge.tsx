@@ -5,15 +5,15 @@ import { cn } from "@/lib/utils";
 const badgeVariants = cva("inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-xs font-medium whitespace-nowrap", {
   variants: {
     variant: {
-      default: "border-transparent bg-primary/10 text-primary",
+      default: "border-transparent bg-primary/10 text-link",
       secondary: "border-transparent bg-secondary text-secondary-foreground",
       outline: "text-foreground",
-      hot: "border-transparent bg-red-100 text-red-800 dark:bg-red-950 dark:text-red-200",
-      warm: "border-transparent bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200",
-      cold: "border-transparent bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-200",
-      dead: "border-transparent bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300",
-      success: "border-transparent bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200",
-      warning: "border-transparent bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200",
+      hot: "border-transparent bg-alert-soft text-alert-ink",
+      warm: "border-transparent bg-caution-soft text-caution-ink",
+      cold: "border-transparent bg-cool-soft text-cool-ink",
+      dead: "border-transparent bg-muted text-muted-foreground",
+      success: "border-transparent bg-signal-soft text-signal-ink",
+      warning: "border-transparent bg-caution-soft text-caution-ink",
     },
   },
   defaultVariants: { variant: "default" },
