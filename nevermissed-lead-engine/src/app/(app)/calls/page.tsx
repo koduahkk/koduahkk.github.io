@@ -102,8 +102,8 @@ export default async function TodaysCalls({ searchParams }: { searchParams: Prom
               <CardContent className="divide-y">
                 {list.map((c) => (
                   <div key={c.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2.5">
-                    <Badge variant={c.type === "A" ? "default" : "secondary"} className="w-28 justify-center">
-                      {c.type === "A" ? "A · in-hours" : "B · after-hours"}
+                    <Badge variant={c.type === "A" ? "default" : "secondary"} className="w-36 justify-center">
+                      {c.type === "B" ? "1 · after hours" : "2 · business hours"}
                     </Badge>
                     <div className="min-w-0 flex-1">
                       <Link href={`/leads/${c.lead.id}`} className="font-medium hover:underline">

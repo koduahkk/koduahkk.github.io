@@ -5,11 +5,17 @@
  * evidence-backed reason such as:
  *   "Missed Tue 12:40pm (no answer, no voicemail) · No after-hours coverage Thu 7:15pm (voicemail full)"
  *
- * Default rules (business spec):
+ * Test order: Call B (after closing) goes first. If it's ANSWERED (a person,
+ * an AI receptionist or an answering service) the salon already has coverage:
+ * COLD, and no business-hours call is made. Otherwise Call A (business hours,
+ * busy peak) follows.
+ *
+ * Default rules:
  *   DEAD  any call reached a disconnected / wrong number.
+ *   COLD  after-hours call answered (no Call A needed), or answered in-hours
+ *         AND good after-hours coverage.
  *   HOT   missed Call A (in-hours) AND no useful after-hours coverage on Call B.
  *   WARM  missed exactly one of the two, OR missed both but a basic voicemail exists.
- *   COLD  answered in-hours AND good after-hours coverage.
  *
  * Every outcome list below is editable in Settings → Scoring.
  */
@@ -31,6 +37,8 @@ export const scoringRulesSchema = z.object({
   basicVoicemail: z.array(outcome).default(["VOICEMAIL_BASIC"]),
   /** If true, missing both calls with a basic voicemail is WARM, not HOT. */
   basicVoicemailDowngradesHot: z.boolean().default(true),
+  /** Call B (after hours) outcomes that end the test straight away as COLD: they already have coverage. */
+  afterHoursAnswered: z.array(outcome).default(["ANSWERED_HUMAN", "ANSWERED_AI_OR_SERVICE"]),
   /** Outcomes that make the lead DEAD (excluded from outreach). */
   dead: z.array(outcome).default(["DISCONNECTED_OR_WRONG_NUMBER"]),
 });
@@ -112,6 +120,11 @@ export function scoreLead(
       reason: `Number unreachable ${ev.day} ${ev.time} (${OUTCOME_META[deadCall.outcome].short}) — excluded`,
       evidence: [ev],
     };
+  }
+  // After-hours call answered: they already have coverage, so the test ends here.
+  if (b && rules.afterHoursAnswered.includes(b.outcome)) {
+    const ev = describe(b, false, zone);
+    return { tier: "COLD", reason: `${ev.label} · already covered after hours, no daytime call needed`, evidence: [ev] };
   }
   if (!a || !b) return null;
 

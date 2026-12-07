@@ -135,26 +135,27 @@ TEST_DATABASE_URL=postgresql://postgres:postgres@localhost:5432/nm_test npm test
 
 ## Business rules
 
-**Scoring** (`src/lib/scoring/engine.ts`; editable in Settings → Scoring, with a live A×B preview):
+**Test order: after hours first.**
+1. **Call 1, after hours.** The planner books it 30–90 minutes after the salon's final closing time, in its local time zone.
+   - **Answered** (a person, an AI receptionist or an answering service): the salon is **Cold**, because it already has coverage. No second call is made.
+   - **Not answered** (no answer, voicemail or busy): Call 2 is booked automatically.
+2. **Call 2, business hours.** It goes in the next busy peak while the salon is open: Saturday 10am–1pm, or weekdays 12–1pm or 5–7pm. If hours never overlap a peak, it goes mid-shift.
 
-- **DEAD**: a disconnected or wrong number on either call. The other call is cancelled and the lead moves to Lost.
-- **HOT**: missed Call A and no useful after-hours coverage on Call B.
-- **WARM**: missed exactly one call, or missed both but a basic voicemail exists.
-- **COLD**: answered in hours and covered after hours.
-- The reason uses salon-local times, e.g. `Missed Tue 12:40pm (no answer, no voicemail) · No after-hours coverage Thu 7:15pm (voicemail full)`.
+**Scoring** (`src/lib/scoring/engine.ts`; editable in Settings → Scoring, with a live grid of every Call 1 × Call 2 pair):
+- **DEAD:** a disconnected or wrong number. The lead moves to Lost.
+- **COLD:** Call 1 was answered.
+- **HOT:** Call 1 and Call 2 were both missed. A basic voicemail can drop this to Warm (a setting).
+- **WARM:** Call 1 was missed but Call 2 was answered.
+- The reason uses salon-local times, e.g. `Missed Tue 12:40pm (no answer, no voicemail) · No after-hours coverage Mon 7:45pm (voicemail full)`.
 
-**Scheduling** (`src/lib/scheduler/slots.ts`):
-
-- Call A falls inside open hours ∩ peak windows (Sat 10–13, weekdays 12–13 and 17–19), in the salon's zone.
-- Call B falls 30–90 minutes after the day's final close, on a different day by default.
-- Split hours, closing after midnight and DST are handled.
+**Scheduling** (`src/lib/scheduler/slots.ts`, `planAfterHoursCall` and `planInHoursCall`):
+- Split hours, closing after midnight and daylight-saving changes are handled.
 - Unknown hours fall back to Tue–Sat 9–19, and those calls are flagged.
 - A shared load map caps calls per 15-minute window.
 
 **After scoring:**
-
-- HOT and WARM leads with a mailable email are auto-enrolled in the matching sequence.
-- Leads without one get an Instagram DM task (if a handle is known) and a walk-in task, each with a ready-to-copy draft using the same missed-call proof.
+- HOT and WARM salons with an email are auto-enrolled in the sequence.
+- Those without one get Instagram DM and walk-in tasks with the same missed-call proof.
 
 ## Compliance built in
 

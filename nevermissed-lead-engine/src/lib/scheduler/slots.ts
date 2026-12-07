@@ -174,21 +174,28 @@ function fmtWindow(label: string, start: DateTime, end: DateTime) {
 }
 
 /** Plan Call A + Call B for one salon. Returns null if nothing fits in the horizon. */
-export function planSalonCalls(input: PlanInput): SalonPlan | null {
+/** Shared setup for one salon: zone, hours (or flagged defaults), search days. */
+function context(input: PlanInput) {
   const cfg = { ...DEFAULT_SCHEDULER_CONFIG, ...input.config };
   const load = input.load ?? new Map();
   const rng = input.rng ?? Math.random;
   const zone = DateTime.local().setZone(input.zone).isValid ? input.zone : "America/New_York";
   const hoursAssumed = !hasAnyHours(input.hours);
   const hours = hoursAssumed ? cfg.defaultHours : (input.hours as WeeklyHours);
-
   const now = DateTime.fromJSDate(input.now, { zone });
   const earliest = now.plus({ minutes: cfg.minLeadTimeMin });
   const today = now.startOf("day");
   const days = Array.from({ length: cfg.horizonDays + 1 }, (_, i) => today.plus({ days: i }));
+  return { cfg, load, rng, hours, hoursAssumed, earliest, days };
+}
 
-  // ── Call A: open hours ∩ peak windows ──
-  let a: PlannedCall | null = null;
+/**
+ * The business-hours call: open hours ∩ peak windows (Sat 10–13, weekday
+ * lunch, after work), falling back to mid-shift when hours never overlap a
+ * peak. Books the slot in `load`.
+ */
+export function planInHoursCall(input: PlanInput): (PlannedCall & { hoursAssumed: boolean }) | null {
+  const { cfg, load, rng, hours, hoursAssumed, earliest, days } = context(input);
   for (const d of days) {
     const open = openIntervalsOn(hours, d);
     const cands: { t: DateTime; label: string }[] = [];
@@ -202,46 +209,44 @@ export function planSalonCalls(input: PlanInput): SalonPlan | null {
     }
     const pick = pickLeastLoaded(cands.map((c) => c.t), load, cfg.maxCallsPer15Min, rng);
     if (pick) {
-      a = { at: pick.toJSDate(), windowLabel: cands.find((c) => c.t.equals(pick))!.label, localDay: pick.toISODate()! };
       book(load, pick);
-      break;
+      return { at: pick.toJSDate(), windowLabel: cands.find((c) => c.t.equals(pick))!.label, localDay: pick.toISODate()!, hoursAssumed };
     }
   }
-  // Fallback: open hours that never overlap a peak window — call mid-shift.
-  if (!a) {
-    for (const d of days) {
-      const cands: DateTime[] = [];
-      for (const iv of openIntervalsOn(hours, d)) {
-        if (iv.length("minutes") < 90) continue;
-        const inner = Interval.fromDateTimes(iv.start!.plus({ minutes: 30 }), iv.end!.minus({ minutes: 30 }));
-        cands.push(...candidatesIn(inner, earliest));
-      }
-      const pick = pickLeastLoaded(cands, load, cfg.maxCallsPer15Min, rng);
-      if (pick) {
-        a = { at: pick.toJSDate(), windowLabel: `Open hours ${pick.toFormat("ccc")} (no peak overlap)`, localDay: pick.toISODate()! };
-        book(load, pick);
-        break;
-      }
+  // Fallback: open hours that never overlap a peak window, so call mid-shift.
+  for (const d of days) {
+    const cands: DateTime[] = [];
+    for (const iv of openIntervalsOn(hours, d)) {
+      if (iv.length("minutes") < 90) continue;
+      const inner = Interval.fromDateTimes(iv.start!.plus({ minutes: 30 }), iv.end!.minus({ minutes: 30 }));
+      cands.push(...candidatesIn(inner, earliest));
+    }
+    const pick = pickLeastLoaded(cands, load, cfg.maxCallsPer15Min, rng);
+    if (pick) {
+      book(load, pick);
+      return { at: pick.toJSDate(), windowLabel: `Open hours ${pick.toFormat("ccc")} (no peak overlap)`, localDay: pick.toISODate()!, hoursAssumed };
     }
   }
-  if (!a) return null;
+  return null;
+}
 
-  // ── Call B: final close of the day + [min, max] minutes ──
-  const tryB = (allowSameDay: boolean): PlannedCall | null => {
+/**
+ * The after-hours call: the day's final closing time + [min, max] minutes.
+ * `avoidDay` (salon-local YYYY-MM-DD) skips one day when another is free.
+ * Books the slot in `load`.
+ */
+export function planAfterHoursCall(input: PlanInput & { avoidDay?: string }): (PlannedCall & { hoursAssumed: boolean }) | null {
+  const { cfg, load, rng, hours, hoursAssumed, earliest, days } = context(input);
+  const attempt = (skipDay?: string) => {
     for (const d of days) {
       const open = openIntervalsOn(hours, d);
       if (!open.length) continue;
-      if (!allowSameDay && d.toISODate() === a!.localDay) continue;
+      if (skipDay && d.toISODate() === skipDay) continue;
       const close = open[open.length - 1].end!;
-      const win = Interval.fromDateTimes(
-        close.plus({ minutes: cfg.afterHoursMinOffsetMin }),
-        close.plus({ minutes: cfg.afterHoursMaxOffsetMin }),
-      );
-      // Skip if the window overlaps the next day's opening (e.g. 24h salons).
+      const win = Interval.fromDateTimes(close.plus({ minutes: cfg.afterHoursMinOffsetMin }), close.plus({ minutes: cfg.afterHoursMaxOffsetMin }));
+      // Skip slots that fall inside opening hours (e.g. 24h salons, or the next day's opening).
       const nextOpen = openIntervalsOn(hours, d.plus({ days: 1 }));
-      const cands = candidatesIn(win, earliest, 0).filter(
-        (t) => !nextOpen.some((iv) => iv.contains(t)) && !open.some((iv) => iv.contains(t)),
-      );
+      const cands = candidatesIn(win, earliest, 0).filter((t) => !nextOpen.some((iv) => iv.contains(t)) && !open.some((iv) => iv.contains(t)));
       const pick = pickLeastLoaded(cands, load, cfg.maxCallsPer15Min, rng);
       if (pick) {
         book(load, pick);
@@ -249,19 +254,33 @@ export function planSalonCalls(input: PlanInput): SalonPlan | null {
           at: pick.toJSDate(),
           windowLabel: `After close ${close.toFormat("ccc HH:mm")} +${cfg.afterHoursMinOffsetMin}–${cfg.afterHoursMaxOffsetMin}m`,
           localDay: d.toISODate()!,
+          hoursAssumed,
         };
       }
     }
     return null;
   };
-  const b = (cfg.separateDays ? tryB(false) : null) ?? tryB(true);
+  return (input.avoidDay ? attempt(input.avoidDay) : null) ?? attempt();
+}
+
+/**
+ * Plan both calls at once (kept for planning a full test up front; the daily
+ * planner now books the after-hours call first and the business-hours call
+ * only if the first goes unanswered).
+ */
+export function planSalonCalls(input: PlanInput): SalonPlan | null {
+  const cfg = { ...DEFAULT_SCHEDULER_CONFIG, ...input.config };
+  const load = input.load ?? new Map();
+  const a = planInHoursCall({ ...input, load });
+  if (!a) return null;
+  const b = planAfterHoursCall({ ...input, load, avoidDay: cfg.separateDays ? a.localDay : undefined });
   if (!b) {
     // Release A's booking so the caller can retry this salon another day.
     const k = bucketOf(new Date(a.at));
     load.set(k, Math.max(0, (load.get(k) ?? 1) - 1));
     return null;
   }
-  return { a, b, hoursAssumed };
+  return { a: { at: a.at, windowLabel: a.windowLabel, localDay: a.localDay }, b: { at: b.at, windowLabel: b.windowLabel, localDay: b.localDay }, hoursAssumed: a.hoursAssumed };
 }
 
 export type SalonForPlanning = { id: string; hours: WeeklyHours | null | undefined; zone: string };

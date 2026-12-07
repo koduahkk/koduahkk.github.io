@@ -136,7 +136,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <Card>
           <CardHeader>
             <CardTitle>Best call windows</CardTitle>
-            <CardDescription>Share of in-hours calls (Call A) that went unanswered, by salon-local time. After-hours: {pct(d.afterHours.missed, d.afterHours.total)}% had no coverage ({d.afterHours.missed}/{d.afterHours.total}).</CardDescription>
+            <CardDescription>Share of business-hours calls (Call 2) that went unanswered, by salon-local time. After hours (Call 1): {pct(d.afterHours.missed, d.afterHours.total)}% had no coverage ({d.afterHours.missed}/{d.afterHours.total}).</CardDescription>
           </CardHeader>
           <CardContent>
             {d.callWindows.length ? (
@@ -149,7 +149,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           <CardHeader><CardTitle>Score mix</CardTitle><CardDescription>Tested salons in range by tier.</CardDescription></CardHeader>
           <CardContent>
             <BarList ariaLabel="Score mix" rows={[
-              { label: "Hot", value: d.tiers.hot, detail: "Missed in-hours, no after-hours coverage" },
+              { label: "Hot", value: d.tiers.hot, detail: "Missed after hours and during business hours" },
               { label: "Warm", value: d.tiers.warm, detail: "Missed one call, or both with a basic voicemail" },
               { label: "Cold", value: d.tiers.cold, detail: "Answered and covered after hours" },
               { label: "Dead", value: d.tiers.dead, detail: "Disconnected / wrong number" },

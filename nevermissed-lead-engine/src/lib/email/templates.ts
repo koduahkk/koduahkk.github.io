@@ -8,7 +8,7 @@ export const DEFAULT_STEPS = [
     subject: "Tried calling {{salon_name}} twice",
     body: `Hi {{owner_first_name}},
 
-I tried calling {{salon_name}} on {{missed_call_1_day}} at {{missed_call_1_time}}{{#missed_call_2_day}} and again on {{missed_call_2_day}} at {{missed_call_2_time}}{{/missed_call_2_day}}, and couldn't get through either time.
+I tried calling {{salon_name}} on {{missed_call_1_day}} at {{missed_call_1_time}}{{#missed_call_2_day}} and again on {{missed_call_2_day}} at {{missed_call_2_time}}{{/missed_call_2_day}}, and couldn't get through{{#missed_call_2_day}} either time{{/missed_call_2_day}}.
 
 That's not a criticism. Your team is busy doing great work. But a missed call is often a lost booking: most callers won't leave a voicemail, they'll just try the next salon on Google.
 

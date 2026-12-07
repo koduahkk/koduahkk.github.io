@@ -6,7 +6,7 @@
 import { DateTime } from "luxon";
 import { prisma } from "@/lib/db";
 import { getSettings } from "@/lib/settings";
-import { planBatch } from "@/lib/scheduler/slots";
+import { loadFrom, planAfterHoursCall } from "@/lib/scheduler/slots";
 import { audit } from "@/lib/audit";
 import type { WeeklyHours } from "@/lib/domain";
 
@@ -45,19 +45,24 @@ export async function runDailyPlanner(opts: { now?: Date; quota?: number; territ
     select: { scheduledAt: true },
   });
 
-  const { planned, unplannable } = planBatch(
-    leads.map((l) => ({ id: l.id, hours: (l.hoursKnown ? (l.openingHours as WeeklyHours) : null) ?? null, zone: l.timezone ?? settings.general.plannerTimezone })),
-    { now, config: settings.calling, existing: existing.map((e) => e.scheduledAt) },
-  );
+  // Call 1 only: after closing. The business-hours call is booked later, and
+  // only if this one goes unanswered (see evaluateLead in jobs/scoring.ts).
+  const load = loadFrom(existing.map((e) => e.scheduledAt));
+  const planned: { id: string; at: Date; windowLabel: string; hoursAssumed: boolean }[] = [];
+  const unplannable: string[] = [];
+  for (const l of leads) {
+    const p = planAfterHoursCall({ hours: (l.hoursKnown ? (l.openingHours as WeeklyHours) : null) ?? null, zone: l.timezone ?? settings.general.plannerTimezone, now, config: settings.calling, load });
+    if (p) planned.push({ id: l.id, at: p.at, windowLabel: p.windowLabel, hoursAssumed: p.hoursAssumed });
+    else unplannable.push(l.id);
+  }
 
   const mode = settings.calling.automatedEnabled ? "AUTOMATED" : "HUMAN";
   for (const p of planned) {
     await prisma.$transaction([
-      prisma.callAttempt.create({ data: { leadId: p.id, type: "A", scheduledAt: p.a.at, windowLabel: p.a.windowLabel, hoursAssumed: p.hoursAssumed, mode } }),
-      prisma.callAttempt.create({ data: { leadId: p.id, type: "B", scheduledAt: p.b.at, windowLabel: p.b.windowLabel, hoursAssumed: p.hoursAssumed, mode } }),
+      prisma.callAttempt.create({ data: { leadId: p.id, type: "B", scheduledAt: p.at, windowLabel: p.windowLabel, hoursAssumed: p.hoursAssumed, mode } }),
       prisma.lead.update({ where: { id: p.id }, data: { stage: "TESTING", plannedFor: planDate } }),
     ]);
   }
   await audit(opts.actorId, "planner.run", undefined, { planDate, planned: planned.length, unplannable: unplannable.length });
-  return { planDate, planned: planned.length, alreadyPlanned: already, unplannable, message: `Planned ${planned.length} salons (${planned.length * 2} calls).` };
+  return { planDate, planned: planned.length, alreadyPlanned: already, unplannable, message: `Planned ${planned.length} salons: ${planned.length} after-hours call${planned.length === 1 ? "" : "s"}. Unanswered ones get a business-hours call next.` };
 }

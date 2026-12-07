@@ -10,6 +10,8 @@ import { isSuppressed } from "@/lib/suppression";
 import { buildMergeData } from "@/lib/email/merge";
 import { instagramDraft, walkInScript } from "@/lib/email/manual";
 import { enrollLead } from "@/lib/jobs/email";
+import { loadFrom, planInHoursCall } from "@/lib/scheduler/slots";
+import type { WeeklyHours } from "@/lib/domain";
 
 /** Stages the scorer may move a lead out of. Later stages are human-owned. */
 const AUTO_STAGES = new Set(["NEW", "TESTING", "HOT", "WARM", "COLD"]);
@@ -54,6 +56,10 @@ export async function evaluateLead(leadId: string, actorId?: string | null) {
 
   if (!result) {
     if (lead.stage === "NEW") await prisma.lead.update({ where: { id: leadId }, data: { stage: "TESTING" } });
+    // The after-hours call went unanswered: book the business-hours call (once).
+    const b = done.find((c) => c.type === "B");
+    const hasA = lead.calls.some((c) => c.type === "A" && c.status !== "CANCELLED");
+    if (b && !hasA) await scheduleBusinessHoursCall(lead, b.mode, actorId);
     return { tier: null as null, reason: null as null };
   }
 
@@ -78,6 +84,31 @@ export async function evaluateLead(leadId: string, actorId?: string | null) {
 
   if (result.tier === "HOT" || result.tier === "WARM") await startOutreach(leadId, result.tier, actorId);
   return result;
+}
+
+/** Book Call A (business hours, busy peak) after an unanswered after-hours call. */
+async function scheduleBusinessHoursCall(
+  lead: { id: string; openingHours: Prisma.JsonValue; hoursKnown: boolean; timezone: string | null },
+  mode: CallMode,
+  actorId?: string | null,
+) {
+  const settings = await getSettings();
+  const existing = await prisma.callAttempt.findMany({ where: { status: "SCHEDULED", scheduledAt: { gte: new Date() } }, select: { scheduledAt: true } });
+  const plan = planInHoursCall({
+    hours: lead.hoursKnown ? (lead.openingHours as WeeklyHours) : null,
+    zone: lead.timezone ?? settings.general.plannerTimezone,
+    now: new Date(),
+    config: settings.calling,
+    load: loadFrom(existing.map((e) => e.scheduledAt)),
+  });
+  if (!plan) return null;
+  // Remove a cancelled earlier attempt so the (leadId, type) slot is free.
+  await prisma.callAttempt.deleteMany({ where: { leadId: lead.id, type: "A", status: "CANCELLED" } });
+  const call = await prisma.callAttempt.create({
+    data: { leadId: lead.id, type: "A", scheduledAt: plan.at, windowLabel: plan.windowLabel, hoursAssumed: plan.hoursAssumed, mode: settings.calling.automatedEnabled ? mode : "HUMAN" },
+  });
+  await audit(actorId, "call.business_hours_scheduled", { type: "CallAttempt", id: call.id });
+  return call;
 }
 
 /** Enroll in the matching sequence if we have a mailable email; otherwise create manual-channel tasks. */

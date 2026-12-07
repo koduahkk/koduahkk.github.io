@@ -114,7 +114,7 @@ export function QueueCall({ item, script, browserCalling, canLog }: { item: Queu
     <div className="space-y-4">
       <div className="rounded-xl border bg-card p-4 shadow-sm sm:p-5">
         <div className="flex flex-wrap items-center gap-2">
-          <Badge variant={item.type === "A" ? "default" : "secondary"}>{item.type === "A" ? "Call A · in-hours" : "Call B · after-hours"}</Badge>
+          <Badge variant={item.type === "A" ? "default" : "secondary"}>{item.type === "B" ? "Call 1 · after hours" : "Call 2 · business hours"}</Badge>
           <Badge variant={item.overdue ? "hot" : "outline"}>
             <Clock className="h-3 w-3" /> {item.dueLabel}
           </Badge>

@@ -12,7 +12,7 @@ import { refreshPlace } from "@/lib/jobs/places";
 import { enrollLead, stopEnrollments } from "@/lib/jobs/email";
 import { evaluateLead, startOutreach } from "@/lib/jobs/scoring";
 import { getSettings } from "@/lib/settings";
-import { planSalonCalls, loadFrom } from "@/lib/scheduler/slots";
+import { planAfterHoursCall, loadFrom } from "@/lib/scheduler/slots";
 import { suppress, normalizeEmail } from "@/lib/suppression";
 import { queueEnrichment } from "@/lib/enqueue";
 import { LEAD_STAGES, type WeeklyHours } from "@/lib/domain";
@@ -199,18 +199,17 @@ export async function scheduleTestCalls(leadId: string) {
     const lead = await prisma.lead.findUniqueOrThrow({ where: { id: leadId }, include: { calls: true } });
     if (lead.calls.some((c) => c.status === "SCHEDULED" || c.status === "COMPLETED")) throw new Error("This salon already has test calls.");
     const existing = await prisma.callAttempt.findMany({ where: { status: "SCHEDULED", scheduledAt: { gte: new Date() } }, select: { scheduledAt: true } });
-    const plan = planSalonCalls({ hours: lead.hoursKnown ? (lead.openingHours as WeeklyHours) : null, zone: lead.timezone ?? settings.general.plannerTimezone, now: new Date(), config: settings.calling, load: loadFrom(existing.map((e) => e.scheduledAt)) });
+    const plan = planAfterHoursCall({ hours: lead.hoursKnown ? (lead.openingHours as WeeklyHours) : null, zone: lead.timezone ?? settings.general.plannerTimezone, now: new Date(), config: settings.calling, load: loadFrom(existing.map((e) => e.scheduledAt)) });
     if (!plan) throw new Error("No free slot in the planning horizon.");
     await prisma.callAttempt.deleteMany({ where: { leadId, status: { in: ["CANCELLED", "SKIPPED", "FAILED"] } } });
     const mode = settings.calling.automatedEnabled ? "AUTOMATED" : "HUMAN";
     await prisma.$transaction([
-      prisma.callAttempt.create({ data: { leadId, type: "A", scheduledAt: plan.a.at, windowLabel: plan.a.windowLabel, hoursAssumed: plan.hoursAssumed, mode } }),
-      prisma.callAttempt.create({ data: { leadId, type: "B", scheduledAt: plan.b.at, windowLabel: plan.b.windowLabel, hoursAssumed: plan.hoursAssumed, mode } }),
+      prisma.callAttempt.create({ data: { leadId, type: "B", scheduledAt: plan.at, windowLabel: plan.windowLabel, hoursAssumed: plan.hoursAssumed, mode } }),
       prisma.lead.update({ where: { id: leadId }, data: { stage: "TESTING" } }),
     ]);
     await audit(u.id, "lead.schedule_calls", { type: "Lead", id: leadId });
     revalidatePath(`/leads/${leadId}`);
-    return { message: "Call A and Call B scheduled" };
+    return { message: "After-hours call scheduled. If it goes unanswered, a business-hours call is booked automatically." };
   });
 }
 

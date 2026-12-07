@@ -89,7 +89,7 @@ export default async function LeadPage({ params }: { params: Promise<{ id: strin
               {lead.calls.map((c) => (
                 <div key={c.id} className="flex flex-col gap-1 rounded-md border p-3 sm:flex-row sm:items-center sm:justify-between">
                   <div>
-                    <p className="text-sm font-medium">Call {c.type} · {c.type === "A" ? "in-hours" : "after-hours"} <span className="font-normal text-muted-foreground">({titleCase(c.mode)})</span></p>
+                    <p className="text-sm font-medium">{c.type === "B" ? "Call 1 · after hours" : "Call 2 · business hours"} <span className="font-normal text-muted-foreground">({titleCase(c.mode)})</span></p>
                     <p className="text-xs text-muted-foreground">
                       {c.executedAt ? `Called ${fmtIn(c.executedAt, zone)}` : `Scheduled ${fmtIn(c.scheduledAt, zone)}`}
                       {c.durationSec ? ` · ${c.durationSec}s` : ""}{c.caller?.name ? ` · ${c.caller.name}` : ""}

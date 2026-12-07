@@ -64,3 +64,21 @@ describe("scoreLead", () => {
     expect(isMissed({ type: "A", outcome: "ANSWERED_AI_OR_SERVICE" }, DEFAULT_SCORING_RULES)).toBe(false);
   });
 });
+
+describe("after-hours-first flow", () => {
+  it("COLD as soon as the after-hours call is answered, without a daytime call", () => {
+    const r = scoreLead([call("B", "ANSWERED_AI_OR_SERVICE")], NY)!;
+    expect(r.tier).toBe("COLD");
+    expect(r.reason).toBe("After-hours covered Thu 7:15pm (answering service) · already covered after hours, no daytime call needed");
+    expect(scoreLead([call("B", "ANSWERED_HUMAN")], NY)!.tier).toBe("COLD");
+  });
+  it("waits for the daytime call when the after-hours call isn't answered", () => {
+    for (const o of ["NO_ANSWER_NO_VOICEMAIL", "VOICEMAIL_BASIC", "VOICEMAIL_FULL", "VOICEMAIL_WITH_BOOKING_INFO", "BUSY"] as const) {
+      expect(scoreLead([call("B", o)], NY), o).toBeNull();
+    }
+  });
+  it("missed both = HOT, answered daytime = WARM", () => {
+    expect(scoreLead([call("B", "NO_ANSWER_NO_VOICEMAIL"), call("A", "BUSY")], NY)!.tier).toBe("HOT");
+    expect(scoreLead([call("B", "VOICEMAIL_FULL"), call("A", "ANSWERED_HUMAN")], NY)!.tier).toBe("WARM");
+  });
+});

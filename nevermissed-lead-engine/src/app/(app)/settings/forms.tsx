@@ -142,8 +142,8 @@ export function CallingForm({ value, canEdit, twilioReady }: { value: AppSetting
   return (
     <div className="space-y-6">
       <section className="space-y-3">
-        <h3 className="font-medium">Call A: in-hours peak windows</h3>
-        <p className="text-sm text-muted-foreground">Call A lands inside the salon&apos;s open hours AND one of these windows, in the salon&apos;s local time.</p>
+        <h3 className="font-medium">Call 2 (business hours): peak windows</h3>
+        <p className="text-sm text-muted-foreground">Only salons that missed Call 1 get Call 2. It lands inside the salon&apos;s open hours AND one of these windows, in the salon&apos;s local time.</p>
         {v.peakWindows.map((w, i) => (
           <div key={i} className="grid gap-2 rounded-md border p-3 sm:grid-cols-[1fr_auto_auto_auto_auto] sm:items-end">
             <Field label="Label">
@@ -169,10 +169,10 @@ export function CallingForm({ value, canEdit, twilioReady }: { value: AppSetting
       </section>
 
       <section className="grid gap-4 sm:grid-cols-3">
-        <Field label="Call B: minutes after close (min)">
+        <Field label="Call 1 (after hours): minutes after close, from">
           <Input type="number" value={v.afterHoursMinOffsetMin} onChange={(e) => set("afterHoursMinOffsetMin", num(e.target.value))} />
         </Field>
-        <Field label="Call B: minutes after close (max)">
+        <Field label="Call 1 (after hours): minutes after close, to">
           <Input type="number" value={v.afterHoursMaxOffsetMin} onChange={(e) => set("afterHoursMaxOffsetMin", num(e.target.value))} />
         </Field>
         <Field label="Max calls per 15-minute window">
@@ -188,7 +188,6 @@ export function CallingForm({ value, canEdit, twilioReady }: { value: AppSetting
           <Input type="number" min={10} max={60} value={v.maxRingSeconds} onChange={(e) => set("maxRingSeconds", num(e.target.value))} />
         </Field>
       </section>
-      <Toggle label="Put Call B on a different day than Call A" hint="Two different days make stronger proof in the email." checked={v.separateDays} onChange={(x) => set("separateDays", x)} />
 
       <section className="space-y-2 rounded-md border p-3">
         <h3 className="text-sm font-medium">Default hours when a salon&apos;s hours are unknown (flagged on the call)</h3>
@@ -230,8 +229,9 @@ export function ScoringForm({ value, canEdit }: { value: AppSettings["scoring"];
   const [v, setV] = useState(value);
   const { pending, save } = useSave();
   const cols = [
-    { key: "inHoursAnswered", label: "Call A: answered (not missed)" },
-    { key: "afterHoursCovered", label: "Call B: useful coverage" },
+    { key: "afterHoursAnswered", label: "Call 1: answered, so Cold (no Call 2)" },
+    { key: "afterHoursCovered", label: "Call 1: useful coverage" },
+    { key: "inHoursAnswered", label: "Call 2: answered (not missed)" },
     { key: "basicVoicemail", label: "Counts as basic voicemail" },
     { key: "dead", label: "Makes lead DEAD" },
   ] as const;
@@ -271,27 +271,27 @@ export function ScoringForm({ value, canEdit }: { value: AppSettings["scoring"];
       <Toggle label="Basic voicemail downgrades HOT to WARM" hint="Spec default: missed both calls but has a basic voicemail → WARM." checked={v.basicVoicemailDowngradesHot} onChange={(x) => setV({ ...v, basicVoicemailDowngradesHot: x })} />
 
       <section>
-        <h3 className="mb-2 text-sm font-medium">Live preview: tier for every Call A × Call B combination</h3>
+        <h3 className="mb-2 text-sm font-medium">Live preview: tier for every Call 1 × Call 2 combination</h3>
         <div className="overflow-x-auto">
           <table className="min-w-[720px] text-xs">
             <thead>
               <tr>
-                <th className="p-1 text-left text-muted-foreground">A ↓ / B →</th>
-                {CALL_OUTCOMES.map((b) => (
-                  <th key={b} className="p-1 font-medium text-muted-foreground">
-                    {OUTCOME_META[b].short}
+                <th className="p-1 text-left text-muted-foreground">Call 1 ↓ / Call 2 →</th>
+                {CALL_OUTCOMES.map((a) => (
+                  <th key={a} className="p-1 font-medium text-muted-foreground">
+                    {OUTCOME_META[a].short}
                   </th>
                 ))}
               </tr>
             </thead>
             <tbody>
-              {CALL_OUTCOMES.map((a) => (
-                <tr key={a}>
-                  <th className="p-1 text-left font-medium text-muted-foreground">{OUTCOME_META[a].short}</th>
-                  {CALL_OUTCOMES.map((b) => {
+              {CALL_OUTCOMES.map((b) => (
+                <tr key={b}>
+                  <th className="p-1 text-left font-medium text-muted-foreground">{OUTCOME_META[b].short}</th>
+                  {CALL_OUTCOMES.map((a) => {
                     const t = preview(a, b);
                     return (
-                      <td key={b} className="p-0.5">
+                      <td key={a} className="p-0.5" title={v.afterHoursAnswered.includes(b) && !v.dead.includes(b) ? "Call 1 answered: no Call 2 is made" : undefined}>
                         <span className={cn("block rounded px-1 py-1 text-center font-semibold", tone[t])}>{t}</span>
                       </td>
                     );
