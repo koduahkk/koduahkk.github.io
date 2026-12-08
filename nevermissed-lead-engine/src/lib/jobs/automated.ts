@@ -12,13 +12,21 @@ import { prisma } from "@/lib/db";
 import { getSettings, recordingPermitted } from "@/lib/settings";
 import { isSuppressed } from "@/lib/suppression";
 import { getTwilio } from "@/lib/twilio/client";
-import { classifyAutomatedCall, mapLineType } from "@/lib/twilio/classify";
+import { classifyAutomatedCall } from "@/lib/twilio/classify";
+import { autoDialable, ensureLineType, twilioLineLookup } from "@/lib/twilio/linetype";
 import { recordCallOutcome } from "@/lib/jobs/scoring";
 import { audit } from "@/lib/audit";
 import { sign } from "@/lib/crypto";
 import { appUrl } from "@/lib/utils";
 
-const LOOKUP_TTL_DAYS = 90;
+/** Leave a salon untested (no human callers): cancel its scheduled calls. */
+async function skipLead(leadId: string, reason: string) {
+  await prisma.callAttempt.updateMany({ where: { leadId, status: "SCHEDULED" }, data: { status: "CANCELLED", routedReason: reason } });
+  const done = await prisma.callAttempt.count({ where: { leadId, status: "COMPLETED" } });
+  if (!done) await prisma.lead.update({ where: { id: leadId }, data: { stage: "NEW" } });
+  await audit(null, "call.skipped", { type: "Lead", id: leadId }, { reason });
+  return { placed: false, skipped: true, reason };
+}
 
 async function routeToHuman(callId: string, reason: string) {
   await prisma.callAttempt.update({ where: { id: callId }, data: { mode: "HUMAN", routedReason: reason } });
@@ -42,20 +50,14 @@ export async function placeAutomatedCall(callId: string) {
   const { client, callerId } = await getTwilio();
   if (!callerId) return routeToHuman(callId, "No Twilio caller ID configured");
 
-  // Line-type check (cached).
-  let lineType = lead.lineType;
-  const fresh = lead.lineTypeCheckedAt && Date.now() - lead.lineTypeCheckedAt.getTime() < LOOKUP_TTL_DAYS * 86400_000;
-  if (!lineType || !fresh) {
-    try {
-      const r = await client.lookups.v2.phoneNumbers(lead.phoneE164!).fetch({ fields: "line_type_intelligence" });
-      lineType = mapLineType((r.lineTypeIntelligence as { type?: string } | null)?.type);
-    } catch {
-      lineType = "UNKNOWN";
-    }
-    await prisma.lead.update({ where: { id: lead.id }, data: { lineType, lineTypeCheckedAt: new Date() } });
+  // Line-type check (cached). Mobiles and unknown types are never auto-dialed.
+  const lookup = await twilioLineLookup();
+  const lineType = lookup ? await ensureLineType(lead, lookup) : null;
+  if (!autoDialable(lineType)) {
+    const why = lineType === "MOBILE" ? "Mobile number" : lineType ? "Line type unknown" : "Line type check failed";
+    if (settings.calling.mobileNumbers === "human") return routeToHuman(callId, `${why}: human caller required`);
+    return skipLead(lead.id, `${why}: not auto-tested`);
   }
-  if (lineType === "MOBILE") return routeToHuman(callId, "Mobile number: human caller required");
-  if (lineType === "UNKNOWN") return routeToHuman(callId, "Line type unknown: human caller required");
 
   const record = recordingPermitted(settings.calling, lead.state);
   const sig = sign("call:" + callId);
@@ -118,7 +120,7 @@ export async function completeAutomatedCall(callId: string, p: Record<string, st
     durationSec: p.CallDuration ? Number(p.CallDuration) : null,
     executedAt: call.executedAt ?? new Date(),
     notes: `[auto] ${c.note}`,
-    needsReview: c.needsReview,
+    needsReview: c.needsReview && (await getSettings()).calling.reviewAutomated,
   });
   return c;
 }

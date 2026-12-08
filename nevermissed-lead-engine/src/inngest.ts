@@ -11,6 +11,7 @@ import { refreshStalePlaces } from "@/lib/jobs/places";
 import { sweepAutomatedCalls } from "@/lib/jobs/automated";
 import { pollImap } from "@/lib/jobs/imap";
 import { runSourcing } from "@/lib/jobs/sourcing";
+import { sendDailySummary } from "@/lib/jobs/summary";
 
 export const inngest = new Inngest({ id: "nevermissed-lead-engine" });
 
@@ -24,6 +25,12 @@ export const dailySourcing = inngest.createFunction(
     if (r.createdIds.length) await step.sendEvent("enrich-new-salons", r.createdIds.map((leadId) => ({ name: "nm/lead.enrich", data: { leadId } })));
     return { message: r.message, found: r.found, requests: r.requests };
   },
+);
+
+/** 7:15: email yesterday's summary to the owner (once per day; Vercel Cron may also send it). */
+export const dailySummary = inngest.createFunction(
+  { id: "daily-summary-email", triggers: [{ cron: `TZ=${TZ} 15 7 * * *` }], concurrency: { limit: 1 } },
+  async ({ step }) => step.run("send-summary", () => sendDailySummary()),
 );
 
 export const dailyPlanner = inngest.createFunction(
@@ -61,7 +68,7 @@ export const imapPoller = inngest.createFunction(
   async ({ step }) => step.run("poll", () => pollImap()),
 );
 
-export const functions = [dailySourcing, dailyPlanner, automatedCallSweeper, emailDispatcher, enrichOne, enrichBackfill, placesRefresh, imapPoller];
+export const functions = [dailySourcing, dailySummary, dailyPlanner, automatedCallSweeper, emailDispatcher, enrichOne, enrichBackfill, placesRefresh, imapPoller];
 
 /** Fire-and-forget event; returns false when Inngest isn't reachable so callers can fall back. */
 export async function trySend(name: string, data: Record<string, unknown>) {

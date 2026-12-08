@@ -81,4 +81,49 @@ describe.skipIf(!url)("after-hours-first call flow (integration)", () => {
     const a2 = await prisma.callAttempt.findFirstOrThrow({ where: { leadId: "s2", type: "A" } });
     expect((await recordCallOutcome({ callId: a2.id, outcome: "ANSWERED_HUMAN" })).tier).toBe("WARM");
   });
+
+  it("in fully automated mode, skips mobile and unknown numbers and still fills the quota", async () => {
+    const { saveSettingsSection } = await import("@/lib/settings");
+    await saveSettingsSection("calling", { automatedEnabled: true, mobileNumbers: "skip" });
+    await saveSettingsSection("general", { dailyQuota: 2 });
+    await prisma.lead.createMany({
+      data: [
+        { id: "s3", name: "Mobile Salon", phoneE164: "+16146390003", timezone: "America/New_York", openingHours: hours, hoursKnown: true, stage: "NEW", reviewCount: 900 },
+        { id: "s4", name: "Lookup Fails", phoneE164: "+16146390004", timezone: "America/New_York", openingHours: hours, hoursKnown: true, stage: "NEW", reviewCount: 800 },
+      ],
+    });
+    const types: Record<string, "MOBILE" | "LANDLINE" | "VOIP" | null> = { "+16146390001": "LANDLINE", "+16146390002": "VOIP", "+16146390003": "MOBILE", "+16146390004": null };
+    let lookups = 0;
+    const r = await runDailyPlanner({ lookup: async (n) => { lookups++; return types[n] ?? null; } });
+    expect(r.planned).toBe(2);
+    expect(r.message).toMatch(/Skipped 1 mobile/);
+    const planned = (await prisma.callAttempt.findMany()).map((c) => c.leadId).sort();
+    expect(planned).toEqual(["s1", "s2"]);
+    expect((await prisma.lead.findUniqueOrThrow({ where: { id: "s3" } })).lineType).toBe("MOBILE");
+    // A failed lookup isn't cached, so it's retried another day.
+    expect((await prisma.lead.findUniqueOrThrow({ where: { id: "s4" } })).lineType).toBeNull();
+    // Mobiles already known are excluded without another lookup.
+    await prisma.callAttempt.deleteMany();
+    await prisma.lead.updateMany({ data: { plannedFor: null } });
+    const before = lookups;
+    await runDailyPlanner({ lookup: async (n) => { lookups++; return types[n] ?? null; } });
+    expect(lookups - before).toBe(1); // only s4 again; s1/s2/s3 are cached
+  });
+});
+
+describe.skipIf(!url)("daily summary (integration)", () => {
+  it("sends once per day to the summary address", async () => {
+    const { prisma } = await import("@/lib/db");
+    const { saveSettingsSection } = await import("@/lib/settings");
+    const { sendDailySummary } = await import("@/lib/jobs/summary");
+    await prisma.auditLog.deleteMany();
+    await prisma.senderIdentity.deleteMany();
+    await prisma.settings.deleteMany();
+    expect((await sendDailySummary()).reason).toMatch(/No summary email/);
+    await saveSettingsSection("general", { summaryEmail: "owner@realsalon-test.com" });
+    expect((await sendDailySummary()).reason).toMatch(/sender/);
+    await prisma.senderIdentity.create({ data: { name: "Me", email: "me@outreach-test.com" } });
+    expect(await sendDailySummary()).toEqual({ sent: true, to: "owner@realsalon-test.com" });
+    expect((await sendDailySummary()).reason).toMatch(/Already sent/);
+  });
 });

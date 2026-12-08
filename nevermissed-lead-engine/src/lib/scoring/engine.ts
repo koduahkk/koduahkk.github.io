@@ -15,7 +15,8 @@
  *   COLD  after-hours call answered (no Call A needed), or answered in-hours
  *         AND good after-hours coverage.
  *   HOT   missed Call A (in-hours) AND no useful after-hours coverage on Call B.
- *   WARM  missed exactly one of the two, OR missed both but a basic voicemail exists.
+ *   WARM  missed exactly one of the two (or, if the setting is on, missed both
+ *         but a basic voicemail exists).
  *
  * Every outcome list below is editable in Settings → Scoring.
  */
@@ -35,8 +36,12 @@ export const scoringRulesSchema = z.object({
     .default(["ANSWERED_HUMAN", "ANSWERED_AI_OR_SERVICE", "VOICEMAIL_WITH_BOOKING_INFO"]),
   /** Outcomes that count as "has a basic voicemail" (downgrades HOT → WARM). */
   basicVoicemail: z.array(outcome).default(["VOICEMAIL_BASIC"]),
-  /** If true, missing both calls with a basic voicemail is WARM, not HOT. */
-  basicVoicemailDowngradesHot: z.boolean().default(true),
+  /**
+   * If true, missing both calls with a basic voicemail is WARM, not HOT.
+   * Off by default: a voicemail is still a missed booking, and automated
+   * calls can't hear what a greeting says.
+   */
+  basicVoicemailDowngradesHot: z.boolean().default(false),
   /** Call B (after hours) outcomes that end the test straight away as COLD: they already have coverage. */
   afterHoursAnswered: z.array(outcome).default(["ANSWERED_HUMAN", "ANSWERED_AI_OR_SERVICE"]),
   /** Outcomes that make the lead DEAD (excluded from outreach). */

@@ -10,10 +10,12 @@ import { refreshStalePlaces } from "@/lib/jobs/places";
 import { pollImap } from "@/lib/jobs/imap";
 import { sweepAutomatedCalls } from "@/lib/jobs/automated";
 import { runSourcing } from "@/lib/jobs/sourcing";
+import { sendDailySummary } from "@/lib/jobs/summary";
 import { prisma } from "@/lib/db";
 
 const jobs: Record<string, () => Promise<unknown>> = {
   sourcing: () => runSourcing({ trigger: "manual" }),
+  summary: () => sendDailySummary(),
   planner: () => runDailyPlanner(),
   emails: () => dispatchEmails(),
   enrich: () => enrichPending(25),

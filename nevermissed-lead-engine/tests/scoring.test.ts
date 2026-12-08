@@ -25,9 +25,15 @@ describe("scoreLead", () => {
     expect(scoreLead([call("A", "VOICEMAIL_WITH_BOOKING_INFO"), call("B", "BUSY")], NY)!.tier).toBe("HOT");
   });
 
-  it("WARM: missed both but a basic voicemail exists (either call)", () => {
-    expect(scoreLead([call("A", "NO_ANSWER_NO_VOICEMAIL"), call("B", "VOICEMAIL_BASIC")], NY)!.tier).toBe("WARM");
-    expect(scoreLead([call("A", "VOICEMAIL_BASIC"), call("B", "NO_ANSWER_NO_VOICEMAIL")], NY)!.tier).toBe("WARM");
+  it("HOT by default when both are missed, even with a basic voicemail (a voicemail is still a missed booking)", () => {
+    expect(scoreLead([call("A", "NO_ANSWER_NO_VOICEMAIL"), call("B", "VOICEMAIL_BASIC")], NY)!.tier).toBe("HOT");
+    expect(scoreLead([call("A", "VOICEMAIL_BASIC"), call("B", "NO_ANSWER_NO_VOICEMAIL")], NY)!.tier).toBe("HOT");
+  });
+
+  it("WARM when both are missed but a basic voicemail exists, if that setting is on", () => {
+    const r = scoringRulesSchema.parse({ basicVoicemailDowngradesHot: true });
+    expect(scoreLead([call("A", "NO_ANSWER_NO_VOICEMAIL"), call("B", "VOICEMAIL_BASIC")], NY, r)!.tier).toBe("WARM");
+    expect(scoreLead([call("A", "VOICEMAIL_BASIC"), call("B", "NO_ANSWER_NO_VOICEMAIL")], NY, r)!.tier).toBe("WARM");
   });
 
   it("WARM: missed only in-hours", () => {
@@ -57,8 +63,8 @@ describe("scoreLead", () => {
   });
 
   it("respects editable rules", () => {
-    const strict = scoringRulesSchema.parse({ basicVoicemailDowngradesHot: false });
-    expect(scoreLead([call("A", "NO_ANSWER_NO_VOICEMAIL"), call("B", "VOICEMAIL_BASIC")], NY, strict)!.tier).toBe("HOT");
+    const lenient = scoringRulesSchema.parse({ basicVoicemailDowngradesHot: true });
+    expect(scoreLead([call("A", "NO_ANSWER_NO_VOICEMAIL"), call("B", "VOICEMAIL_BASIC")], NY, lenient)!.tier).toBe("WARM");
     const aiIsMiss = scoringRulesSchema.parse({ inHoursAnswered: ["ANSWERED_HUMAN"] });
     expect(isMissed({ type: "A", outcome: "ANSWERED_AI_OR_SERVICE" }, aiIsMiss)).toBe(true);
     expect(isMissed({ type: "A", outcome: "ANSWERED_AI_OR_SERVICE" }, DEFAULT_SCORING_RULES)).toBe(false);

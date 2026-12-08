@@ -157,6 +157,22 @@ TEST_DATABASE_URL=postgresql://postgres:postgres@localhost:5432/nm_test npm test
 - HOT and WARM salons with an email are auto-enrolled in the sequence.
 - Those without one get Instagram DM and walk-in tasks with the same missed-call proof.
 
+## Running it hands-off (no human callers)
+
+With **Settings → Calling → Automated test-call mode** on and **Mobile numbers: Skip them**, nobody needs to make or review calls:
+
+1. **6:00:** salon finding adds new salons.
+2. **Planning:** the planner checks each number with Twilio Lookup and plans only landlines, business VoIP and toll-free numbers. Mobiles and unknown types are skipped; they stay **New** with their phone type shown, and aren't auto-tested. The planner keeps checking until the day's quota is full.
+3. **Call 1 (after hours) and, if unanswered, Call 2 (business hours):**
+   - Placed by the dialer every minute through Inngest.
+   - Silent: if a person answers, the call hangs up at once.
+   - Results are final and scored straight away. Turn on "Ask a person to review unclear automated results" if you want a check.
+4. **Scoring:** a voicemail counts as a missed booking. "Basic voicemail downgrades HOT" is off by default, since a machine can't hear what a greeting says.
+5. **Outreach:** Hot and Warm salons with an email get the sequence by email.
+6. **Daily summary:** an email each morning to **Settings → General → Daily summary email** covering yesterday's calls, scores, emails, replies and demos, with links to the replies waiting.
+
+**What it needs:** Twilio (3 keys and a number), Inngest (for the every-minute dialer and the 5-minute email sender), Resend with a sending domain, a demo booking link, and real sign-in. Have a lawyer review automated test calls in your target states before switching them on.
+
 ## Compliance built in
 
 - **Do-not-call and suppression list.** Checked before every call (planner, queue preflight, browser dialer, automated dialer) and every email (enroll, queue, send). Unsubscribes and complaints can never be removed.

@@ -10,6 +10,7 @@ import { timingSafeEqual } from "node:crypto";
 import { runSourcing } from "@/lib/jobs/sourcing";
 import { runDailyPlanner } from "@/lib/jobs/planner";
 import { enrichLead, enrichPending } from "@/lib/jobs/enrich";
+import { sendDailySummary } from "@/lib/jobs/summary";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -27,6 +28,7 @@ export async function GET(req: Request) {
 
   const sourcing = await runSourcing({ trigger: "schedule" }).catch((e) => ({ ran: false, message: String(e?.message ?? e), createdIds: [] as string[], found: 0 }));
   const planner = await runDailyPlanner().catch((e) => ({ message: String(e?.message ?? e) }));
+  const summary = await sendDailySummary().catch((e) => ({ sent: false, reason: String(e?.message ?? e) }));
 
   // Scan the new salons' websites after responding (4 at a time).
   const ids = sourcing.createdIds;
@@ -41,5 +43,5 @@ export async function GET(req: Request) {
       await enrichPending(60).catch(() => null);
     });
   }
-  return NextResponse.json({ sourcing: { ran: sourcing.ran, found: sourcing.found, message: sourcing.message }, planner: { message: planner.message } });
+  return NextResponse.json({ sourcing: { ran: sourcing.ran, found: sourcing.found, message: sourcing.message }, planner: { message: planner.message }, summary });
 }

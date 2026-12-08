@@ -22,7 +22,8 @@
     "jobs:automated-calls": "tsx --conditions=react-server scripts/run-job.ts automated-calls",
     "vercel-build": "prisma generate && prisma migrate deploy && tsx prisma/seed-if-empty.ts && next build",
     "jobs:sourcing": "tsx --conditions=react-server scripts/run-job.ts sourcing",
-    "jobs:planner": "tsx --conditions=react-server scripts/run-job.ts planner"
+    "jobs:planner": "tsx --conditions=react-server scripts/run-job.ts planner",
+    "jobs:summary": "tsx --conditions=react-server scripts/run-job.ts summary"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"

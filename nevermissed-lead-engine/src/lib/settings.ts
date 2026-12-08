@@ -22,6 +22,8 @@ export const generalSchema = z.object({
   senderName: z.string().default(""),
   demoLink: z.string().default(""),
   demoPhone: z.string().default(""),
+  /** Where the daily summary is emailed (empty = no summary). */
+  summaryEmail: z.string().default(""),
 });
 
 export const callingSchema = z.object({
@@ -47,6 +49,10 @@ export const callingSchema = z.object({
   /** States (2-letter) where recording is allowed. All-party-consent states are always excluded. */
   recordingAllowedStates: z.array(z.string().length(2)).default([]),
   maxRingSeconds: z.number().int().min(10).max(60).default(30),
+  /** Automated mode: mobile numbers are never auto-dialed. "skip" leaves them untested; "human" queues them for a person. */
+  mobileNumbers: z.enum(["skip", "human"]).default("skip"),
+  /** Flag unclear automated results for a person to check. Off = results are final. */
+  reviewAutomated: z.boolean().default(false),
 });
 
 export const emailSchema = z.object({

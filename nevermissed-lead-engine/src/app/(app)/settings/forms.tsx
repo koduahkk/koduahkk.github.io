@@ -102,6 +102,9 @@ export function GeneralForm({ value, territories, canEdit }: { value: AppSetting
         <Field label="Demo phone line ({{demo_phone}})">
           <Input value={v.demoPhone} onChange={(e) => set("demoPhone", e.target.value)} placeholder="(404) 555-0199" />
         </Field>
+        <Field label="Daily summary email" hint="Every morning: yesterday's calls, scores, emails, replies and demos. Leave empty to turn off.">
+          <Input type="email" value={v.summaryEmail} onChange={(e) => set("summaryEmail", e.target.value)} placeholder="you@yourdomain.com" />
+        </Field>
       </div>
       {canEdit ? <SaveBar pending={pending} onClick={() => save(() => saveSection("general", v))} /> : null}
     </div>
@@ -208,10 +211,17 @@ export function CallingForm({ value, canEdit, twilioReady }: { value: AppSetting
         <div className="flex gap-2 text-sm text-caution-ink">
           <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
           <p>
-            <strong>Automated calling rules (TCPA and state laws) vary. Confirm with a lawyer before enabling.</strong> Automated mode never plays a voice. It checks the do-not-call list and the Twilio line type before every call, and sends mobile numbers to a human caller.
+            <strong>Automated calling rules (TCPA and state laws) vary. Confirm with a lawyer before enabling.</strong> Automated mode never plays a voice. It checks the do-not-call list and the Twilio line type before every call, and never dials mobile numbers: it skips them, or sends them to a human caller if you choose.
           </p>
         </div>
         <Toggle label="Automated test-call mode" hint={twilioReady ? "Off by default. New plans use automated mode while this is on." : "Configure Twilio first (Integrations)."} checked={v.automatedEnabled} onChange={(x) => set("automatedEnabled", x)} disabled={!twilioReady && !v.automatedEnabled} />
+        <Field label="Mobile numbers" hint="Automated calls never dial mobile phones (stricter rules apply to them).">
+          <Select value={v.mobileNumbers} onChange={(e) => set("mobileNumbers", e.target.value as typeof v.mobileNumbers)} disabled={!canEdit}>
+            <option value="skip">Skip them: no human callers (fully automated)</option>
+            <option value="human">Send them to a human caller in the Call Queue</option>
+          </Select>
+        </Field>
+        <Toggle label="Ask a person to review unclear automated results" hint="Off: every automated result is final and scored straight away." checked={v.reviewAutomated} onChange={(x) => set("reviewAutomated", x)} />
         <Toggle label="Record voicemail greetings for review" hint="Never in all-party-consent states (e.g. CA, FL, IL, PA, WA). Only in the states listed below." checked={v.recordGreetings} onChange={(x) => set("recordGreetings", x)} />
         <Field label="States where recording is allowed (2-letter codes, comma separated)">
           <Input value={v.recordingAllowedStates.join(", ")} onChange={(e) => set("recordingAllowedStates", e.target.value.split(/[,\s]+/).map((s) => s.trim().toUpperCase()).filter((s) => s.length === 2))} placeholder="GA, TX, CO" />
@@ -268,7 +278,7 @@ export function ScoringForm({ value, canEdit }: { value: AppSettings["scoring"];
           </tbody>
         </table>
       </div>
-      <Toggle label="Basic voicemail downgrades HOT to WARM" hint="Spec default: missed both calls but has a basic voicemail → WARM." checked={v.basicVoicemailDowngradesHot} onChange={(x) => setV({ ...v, basicVoicemailDowngradesHot: x })} />
+      <Toggle label="Basic voicemail downgrades HOT to WARM" hint="Off (default): a voicemail is still a missed booking, so missing both calls is HOT. Automated calls can't hear what a greeting says." checked={v.basicVoicemailDowngradesHot} onChange={(x) => setV({ ...v, basicVoicemailDowngradesHot: x })} />
 
       <section>
         <h3 className="mb-2 text-sm font-medium">Live preview: tier for every Call 1 × Call 2 combination</h3>
