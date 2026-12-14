@@ -1,0 +1,5757 @@
+{
+ "title": "What If You Could Hear Everyone's Thoughts?",
+ "duration": 494.712,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.068,
+   "line": "At seven A.M. tomorrow, your neighbor says good morning to you in the hallway.",
+   "scene": "wide \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 0,
+    "cast": [
+     {
+      "who": "kim",
+      "x": 0.35,
+      "face": "smile",
+      "pose": "wave",
+      "expr": "smile"
+     },
+     {
+      "who": "you",
+      "x": 0.68,
+      "facing": -1,
+      "face": "sleepy",
+      "expr": "sleepy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.068,
+   "end": 5.447,
+   "line": "Her mouth never moved.",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 1,
+    "camera": "punch",
+    "closeup": {
+     "who": "kim",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.447,
+   "end": 6.75,
+   "line": "(Ugh. Him again.)",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 2,
+    "closeup": {
+     "who": "kim",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "kim",
+      "text": "Ugh. Him again.",
+      "think": true,
+      "at": 0.2,
+      "len": 0.953,
+      "cps": 18.51
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 6.75,
+   "end": 11.482,
+   "line": "For the next twenty four hours, you can hear what every person around you is thinking.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 3,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "24|HOURS"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s005",
+   "start": 11.482,
+   "end": 16.666,
+   "line": "Every secret. Every lie. Every single thing they really think about you.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 4,
+    "heading": "Every *secret*",
+    "icon": {
+     "kind": "crowd",
+     "color": "#e0475b"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s006",
+   "start": 16.666,
+   "end": 20.915,
+   "line": "And before midnight, you'll hear one thought that changes your whole life.",
+   "scene": "face \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 5,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s007",
+   "start": 20.915,
+   "end": 23.589,
+   "line": "And it won't come from the person you expect.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 6,
+    "title": "What if you could *hear thoughts*?"
+   },
+   "captions": false
+  },
+  {
+   "id": "s008",
+   "start": 23.589,
+   "end": 28.095,
+   "line": "You'd think you'd want this. Knowing what people really think. No more guessing.",
+   "scene": "face \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 7,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s009",
+   "start": 28.095,
+   "end": 30.911,
+   "line": "You're about to find out why nobody should have it.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 8,
+    "title": "Be *careful*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s010",
+   "start": 30.911,
+   "end": 35.134,
+   "line": "It starts at six fifty nine. You wake up to a voice in your bedroom.",
+   "scene": "wide \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 9,
+    "clock": "6:59 AM",
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.6,
+      "face": "confused",
+      "expr": "confused"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s011",
+   "start": 35.134,
+   "end": 36.334,
+   "line": "Nobody's there.",
+   "scene": "face \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 10,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "scared",
+     "expr": "scared"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s012",
+   "start": 36.334,
+   "end": 41.754,
+   "line": "You check the closet. Under the bed. Nothing. But the voice keeps going, and it sounds worried.",
+   "scene": "wide \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 11,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.45,
+      "face": "scared",
+      "pose": "crouch",
+      "expr": "scared"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s013",
+   "start": 41.754,
+   "end": 46.498,
+   "line": "It's coming through the wall. From your other neighbor, Mr. Patel, making breakfast.",
+   "scene": "wide \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 12,
+    "cast": [
+     {
+      "who": "patel",
+      "x": 0.5,
+      "face": "thinking",
+      "pose": "phone",
+      "expr": "thinking"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s014",
+   "start": 46.498,
+   "end": 49.673,
+   "line": "(Did I turn off the stove? I definitely turned off the stove.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 13,
+    "closeup": {
+     "who": "patel",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    },
+    "bubbles": [
+     {
+      "who": "patel",
+      "text": "Did I turn off the stove? I definitely turned off the stove.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.825,
+      "cps": 24.99
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s015",
+   "start": 49.673,
+   "end": 52.033,
+   "line": "By eight A.M., you've figured out the rules.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 14,
+    "heading": "The *rules*",
+    "icon": {
+     "kind": "number",
+     "text": "3|RULES"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s016",
+   "start": 52.033,
+   "end": 55.71,
+   "line": "Rule one. You hear anyone within ten steps of you.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 15,
+    "heading": "Ten *steps*",
+    "icon": {
+     "kind": "text",
+     "text": "10"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s017",
+   "start": 55.71,
+   "end": 58.049,
+   "line": "Rule two. You can't turn it off.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 16,
+    "heading": "No *off switch*",
+    "icon": {
+     "kind": "xstamp",
+     "text": "OFF"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s018",
+   "start": 58.049,
+   "end": 61.064,
+   "line": "Rule three. They have no idea you can hear them.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 17,
+    "heading": "They *don't know*",
+    "icon": "crowd"
+   },
+   "captions": false
+  },
+  {
+   "id": "s019",
+   "start": 61.064,
+   "end": 63.472,
+   "line": "Rule three is going to matter. A lot.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 18,
+    "title": "Remember *rule three*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s020",
+   "start": 63.472,
+   "end": 65.152,
+   "line": "Seven forty. The bus stop.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 19,
+    "clock": "7:40 AM",
+    "cast": [
+     {
+      "who": "kid",
+      "x": 0.2,
+      "face": "happy",
+      "expr": "happy"
+     },
+     {
+      "who": "lady",
+      "x": 0.42,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "busman",
+      "x": 0.62,
+      "face": "worried",
+      "expr": "worried"
+     },
+     {
+      "who": "you",
+      "x": 0.85,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s021",
+   "start": 65.152,
+   "end": 67.431,
+   "line": "(If I was a dinosaur, I would eat the bus.)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 20,
+    "closeup": {
+     "who": "kid",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "kid",
+      "text": "If I was a dinosaur, I would eat the bus.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.929,
+      "cps": 25.0
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s022",
+   "start": 67.431,
+   "end": 71.554,
+   "line": "The woman next to you has had the same song stuck in her head since Tuesday.",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 21,
+    "closeup": {
+     "who": "lady",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    }
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s023",
+   "start": 71.554,
+   "end": 73.445,
+   "line": "(Doo doo doo, da da, doo doo doo...)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 22,
+    "closeup": {
+     "who": "lady",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "lady",
+      "text": "Doo doo doo, da da, doo doo doo...",
+      "think": true,
+      "at": 0.2,
+      "len": 1.542,
+      "cps": 25.95
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s024",
+   "start": 73.445,
+   "end": 75.92,
+   "line": "(Late again. She's going to fire me.)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 23,
+    "closeup": {
+     "who": "busman",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    },
+    "bubbles": [
+     {
+      "who": "busman",
+      "text": "Late again. She's going to fire me.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.125,
+      "cps": 19.38
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s025",
+   "start": 75.92,
+   "end": 79.364,
+   "line": "And everyone, everyone, is thinking about food.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 24,
+    "heading": "Always *food*",
+    "icon": {
+     "kind": "text",
+     "text": "LUNCH?"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s026",
+   "start": 79.364,
+   "end": 83.593,
+   "line": "At the coffee shop, the barista gives you the biggest smile you've ever seen.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 25,
+    "cast": [
+     {
+      "who": "barista",
+      "x": 0.4,
+      "face": "joy",
+      "pose": "wave",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s027",
+   "start": 83.593,
+   "end": 84.922,
+   "line": "(Have an amazing day!)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 26,
+    "closeup": {
+     "who": "barista",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "barista",
+      "text": "Have an amazing day!",
+      "think": false,
+      "at": 0.2,
+      "len": 0.978,
+      "cps": 24.06
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s028",
+   "start": 84.922,
+   "end": 86.541,
+   "line": "(I hope you trip on the way out.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 27,
+    "closeup": {
+     "who": "barista",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "barista",
+      "text": "I hope you trip on the way out.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.269,
+      "cps": 28.73
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s029",
+   "start": 86.541,
+   "end": 89.904,
+   "line": "You don't trip. But you watch your feet the whole way to the door.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 28,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s030",
+   "start": 89.904,
+   "end": 95.421,
+   "line": "People smile at you all day long. Now you're going to find out what's behind every single one.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 29,
+    "heading": "Behind the *smile*",
+    "icon": {
+     "kind": "gauge",
+     "text": "FAKE"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s031",
+   "start": 95.421,
+   "end": 102.747,
+   "line": "And right now, you're wondering what your friends really think of you. Hold that thought. You'll find out who should be worried.",
+   "scene": "face \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 30,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s032",
+   "start": 102.747,
+   "end": 105.073,
+   "line": "Nine A.M. The Monday meeting.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 31,
+    "clock": "9:00 AM",
+    "props": [
+     {
+      "kind": "board",
+      "x": 0.36,
+      "text": "THE BIG PLAN"
+     }
+    ],
+    "cast": [
+     {
+      "who": "boss",
+      "x": 0.22,
+      "face": "happy",
+      "pose": "explain",
+      "expr": "happy"
+     },
+     {
+      "who": "mike",
+      "x": 0.48,
+      "face": "nervous",
+      "expr": "nervous"
+     },
+     {
+      "who": "dana",
+      "x": 0.66,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "you",
+      "x": 0.85,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s033",
+   "start": 105.073,
+   "end": 107.443,
+   "line": "(This plan is going to change everything!)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 32,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "This plan is going to change everything!",
+      "think": false,
+      "at": 0.2,
+      "len": 2.019,
+      "cps": 23.3
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s034",
+   "start": 107.443,
+   "end": 110.196,
+   "line": "(I have absolutely no idea what this plan is.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 33,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "I have absolutely no idea what this plan is.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.404,
+      "cps": 21.54
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s035",
+   "start": 110.196,
+   "end": 111.909,
+   "line": "(Two more weeks. Then I'm free.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 34,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "Two more weeks. Then I'm free.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.363,
+      "cps": 25.89
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s036",
+   "start": 111.909,
+   "end": 115.689,
+   "line": "Dana from marketing is quitting. Nobody knows. Except you.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 35,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "surprised",
+     "expr": "surprised"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s037",
+   "start": 115.689,
+   "end": 117.848,
+   "line": "(Please don't let him find out about the email.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 36,
+    "closeup": {
+     "who": "mike",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    },
+    "bubbles": [
+     {
+      "who": "mike",
+      "text": "Please don't let him find out about the email.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.809,
+      "cps": 29.92
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s038",
+   "start": 117.848,
+   "end": 122.971,
+   "line": "Mike from accounting is hiding something. And he's sweating straight through his shirt.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 37,
+    "camera": "push",
+    "closeup": {
+     "who": "mike",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s039",
+   "start": 122.971,
+   "end": 126.6,
+   "line": "And then the boss glances at you.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.93,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 38,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "Is he the one stealing my yogurt?",
+      "think": true,
+      "at": 1.981,
+      "len": 1.498,
+      "cps": 25.92
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s040",
+   "start": 126.6,
+   "end": 128.863,
+   "line": "You are the one stealing his yogurt.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 39,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s041",
+   "start": 128.863,
+   "end": 132.813,
+   "line": "Twelve people in that room. Eleven of them are thinking about lunch.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 40,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "11|THINKING ABOUT LUNCH"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s042",
+   "start": 132.813,
+   "end": 134.424,
+   "line": "So you try something.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 41,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s043",
+   "start": 134.424,
+   "end": 135.624,
+   "line": "(Any questions?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 42,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "Any questions?",
+      "think": false,
+      "at": 0.2,
+      "len": 0.711,
+      "cps": 23.16
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s044",
+   "start": 135.624,
+   "end": 138.219,
+   "line": "(Just one. What is the plan, exactly?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 43,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Just one. What is the plan, exactly?",
+      "think": false,
+      "at": 0.2,
+      "len": 2.246,
+      "cps": 18.86
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 138.219,
+   "end": 139.49,
+   "line": "(How does he KNOW?!)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 44,
+    "camera": "punch",
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "How does he KNOW?!",
+      "think": true,
+      "at": 0.2,
+      "len": 0.92,
+      "cps": 23.01
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 139.49,
+   "end": 143.991,
+   "line": "Ten minutes later, you're in his office, explaining his own plan to him.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 45,
+    "heading": "You *explain* it",
+    "icon": "gears"
+   },
+   "captions": false
+  },
+  {
+   "id": "s047",
+   "start": 143.991,
+   "end": 146.179,
+   "line": "By lunch, you're running the whole project.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 46,
+    "heading": "Running the *project*",
+    "icon": "chart_up"
+   },
+   "captions": false
+  },
+  {
+   "id": "s048",
+   "start": 146.179,
+   "end": 151.921,
+   "line": "On your way out, you pass Ben. The quiet guy from IT who never says a word to anyone.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 47,
+    "cast": [
+     {
+      "who": "ben",
+      "x": 0.4,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "you",
+      "x": 0.68,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s049",
+   "start": 151.921,
+   "end": 154.891,
+   "line": "(Maybe someone will ask me to lunch today. Maybe.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 48,
+    "closeup": {
+     "who": "ben",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "sad"
+    },
+    "bubbles": [
+     {
+      "who": "ben",
+      "text": "Maybe someone will ask me to lunch today. Maybe.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.62,
+      "cps": 21.55
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s050",
+   "start": 154.891,
+   "end": 158.126,
+   "line": "Three years you've sat next to Ben. You had no idea.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 49,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s051",
+   "start": 158.126,
+   "end": 159.727,
+   "line": "(Hey Ben. Want to grab lunch?)",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 50,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.4,
+      "face": "smile",
+      "pose": "wave",
+      "expr": "smile"
+     },
+     {
+      "who": "ben",
+      "x": 0.64,
+      "facing": -1,
+      "face": "surprised",
+      "expr": "surprised"
+     }
+    ],
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Hey Ben. Want to grab lunch?",
+      "think": false,
+      "at": 0.2,
+      "len": 1.251,
+      "cps": 26.33
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s052",
+   "start": 159.727,
+   "end": 162.059,
+   "line": "(Don't cry. Don't cry. Don't cry.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 51,
+    "closeup": {
+     "who": "ben",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "ben",
+      "text": "Don't cry. Don't cry. Don't cry.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.982,
+      "cps": 19.0
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s053",
+   "start": 162.059,
+   "end": 163.941,
+   "line": "Then you step outside for lunch.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 52,
+    "clock": "12:00 PM",
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s054",
+   "start": 163.941,
+   "end": 167.954,
+   "line": "Downtown. Lunch rush. Three hundred people within ten steps.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 53,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "300|VOICES"
+    },
+    "alarm": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s055",
+   "start": 167.954,
+   "end": 170.441,
+   "line": "Three hundred thoughts. All at the same time.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.0,
+     "name": "murmur",
+     "gain": -6,
+     "dur": 3.0
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 54,
+    "heading": "*Three hundred* voices",
+    "icon": {
+     "kind": "crowd",
+     "color": "#e0475b"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s056",
+   "start": 170.441,
+   "end": 176.82,
+   "line": "Someone's rent is late. Someone's mom is in the hospital. Someone just fell in love on the escalator.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 55,
+    "heading": "*Everyone's* problems",
+    "icon": {
+     "kind": "heart"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s057",
+   "start": 176.82,
+   "end": 180.132,
+   "line": "And somebody, somewhere, is still humming that same song.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 56,
+    "heading": "Doo doo *doo*",
+    "icon": {
+     "kind": "text",
+     "text": "\u266a"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s058",
+   "start": 180.132,
+   "end": 182.57,
+   "line": "It's like a stadium inside your skull.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 57,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "scared",
+     "expr": "scared"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s059",
+   "start": 182.57,
+   "end": 184.675,
+   "line": "Nobody warned you about rule four.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 58,
+    "title": "Rule *four*.",
+    "glitch": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s060",
+   "start": 184.675,
+   "end": 189.181,
+   "line": "The more people around you, the louder it gets. And it never, ever stops.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 59,
+    "heading": "*Louder*",
+    "icon": {
+     "kind": "gauge",
+     "text": "VOLUME"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s061",
+   "start": 189.181,
+   "end": 193.638,
+   "line": "You run until it's quiet. An empty park. Finally. Silence.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 60,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.55,
+      "from_x": -0.15,
+      "face": "sad",
+      "expr": "sad"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s062",
+   "start": 193.638,
+   "end": 196.443,
+   "line": "Almost silence. There's one thought nearby.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 61,
+    "cast": [
+     {
+      "who": "patel",
+      "x": 0.3,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "you",
+      "x": 0.7,
+      "facing": -1,
+      "face": "sleepy",
+      "expr": "sleepy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s063",
+   "start": 196.443,
+   "end": 200.689,
+   "line": "Mr. Patel, from next door, on his lunch walk.",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.65,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 62,
+    "closeup": {
+     "who": "patel",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "patel",
+      "text": "I'm sure I turned off the stove.",
+      "think": true,
+      "at": 2.703,
+      "len": 1.394,
+      "cps": 27.01
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s064",
+   "start": 200.689,
+   "end": 202.502,
+   "line": "He did not turn off the stove.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 63,
+    "title": "He did *not*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s065",
+   "start": 202.502,
+   "end": 205.737,
+   "line": "You run home faster than you have ever run in your life.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -10
+    },
+    {
+     "at": 0.7,
+     "name": "footstep",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 64,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.6,
+      "from_x": -0.2,
+      "face": "determined",
+      "expr": "determined"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s066",
+   "start": 205.737,
+   "end": 207.914,
+   "line": "There's smoke coming out from under his door.",
+   "scene": "wide \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.5
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 65,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.55,
+      "face": "shocked",
+      "expr": "shocked"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s067",
+   "start": 207.914,
+   "end": 211.305,
+   "line": "Two minutes later, the fire's out. His apartment is fine.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 66,
+    "heading": "Fire's *out*",
+    "icon": {
+     "kind": "number",
+     "text": "2|MINUTES"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s068",
+   "start": 211.305,
+   "end": 212.509,
+   "line": "(How did you KNOW?)",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 67,
+    "cast": [
+     {
+      "who": "patel",
+      "x": 0.38,
+      "face": "shocked",
+      "pose": "handsOnHead",
+      "expr": "shocked"
+     },
+     {
+      "who": "you",
+      "x": 0.65,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ],
+    "bubbles": [
+     {
+      "who": "patel",
+      "text": "How did you KNOW?",
+      "think": false,
+      "at": 0.2,
+      "len": 0.855,
+      "cps": 23.4
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s069",
+   "start": 212.509,
+   "end": 213.709,
+   "line": "(Lucky guess.)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 68,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Lucky guess.",
+      "think": false,
+      "at": 0.2,
+      "len": 0.72,
+      "cps": 19.59
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s070",
+   "start": 213.709,
+   "end": 216.185,
+   "line": "(I'm going to bake this kid a cake. A big one.)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 69,
+    "closeup": {
+     "who": "patel",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "patel",
+      "text": "I'm going to bake this kid a cake. A big one.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.126,
+      "cps": 24.9
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s071",
+   "start": 216.185,
+   "end": 220.035,
+   "line": "Rule three. They have no idea. And you'd better keep it that way.",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 70,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    }
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s072",
+   "start": 220.035,
+   "end": 225.205,
+   "line": "Three P.M. You go to meet the one person whose thoughts you actually want to hear.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 71,
+    "clock": "3:00 PM",
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s073",
+   "start": 225.205,
+   "end": 227.286,
+   "line": "Riley. Your girlfriend of two years.",
+   "scene": "photo \u00b7 bedroom",
+   "set": "bedroom",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "photo",
+    "idx": 72,
+    "icon": {
+     "kind": "photo",
+     "text": "Our first date",
+     "who": [
+      "you",
+      "riley"
+     ],
+     "adult": true
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s074",
+   "start": 227.286,
+   "end": 229.955,
+   "line": "She's waiting outside the bakery. She waves.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 73,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.3,
+      "face": "joy",
+      "pose": "wave",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.75,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s075",
+   "start": 229.955,
+   "end": 234.83,
+   "line": "You step closer. Ten steps. Five steps. Two. And you hear...",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 74,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s076",
+   "start": 234.83,
+   "end": 236.03,
+   "line": "Nothing.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 75,
+    "camera": "punch",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s077",
+   "start": 236.03,
+   "end": 237.23,
+   "line": "Nothing at all.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 76,
+    "title": "*Silence*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s078",
+   "start": 237.23,
+   "end": 243.971,
+   "line": "She's smiling. Talking. Laughing at your jokes. And inside her head, there is no sound at all.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 77,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.4,
+      "face": "joy",
+      "pose": "explain",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.62,
+      "facing": -1,
+      "face": "confused",
+      "expr": "confused"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s079",
+   "start": 243.971,
+   "end": 248.377,
+   "line": "Every other person on Earth is loud. Riley is completely silent.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 78,
+    "heading": "Only *Riley*",
+    "icon": {
+     "kind": "text",
+     "text": "0"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s080",
+   "start": 248.377,
+   "end": 250.643,
+   "line": "Why can you hear everyone except her?",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 79,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "confused",
+     "expr": "confused"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s081",
+   "start": 250.643,
+   "end": 252.723,
+   "line": "(You okay? You look weird.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 80,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "confused",
+     "expr": "confused"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "You okay? You look weird.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.73,
+      "cps": 17.0
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s082",
+   "start": 252.723,
+   "end": 254.14,
+   "line": "(Yeah. Just tired.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 81,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Yeah. Just tired.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.067,
+      "cps": 18.75
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s083",
+   "start": 254.14,
+   "end": 256.697,
+   "line": "And she looks at you like she knows you're lying.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 82,
+    "camera": "push",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s084",
+   "start": 256.697,
+   "end": 262.416,
+   "line": "Two years together, and you've never once wondered what she was thinking. She always just... knew.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 83,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s085",
+   "start": 262.416,
+   "end": 268.195,
+   "line": "So you listen to the people around her instead. Six P.M. Dinner at her parents' house.",
+   "scene": "wide \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 84,
+    "clock": "6:00 PM",
+    "props": [
+     {
+      "kind": "dinner_table",
+      "x": 0.5,
+      "layer": "front"
+     }
+    ],
+    "cast": [
+     {
+      "who": "linda",
+      "x": 0.2,
+      "face": "happy",
+      "expr": "happy"
+     },
+     {
+      "who": "frank",
+      "x": 0.4,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "riley",
+      "x": 0.6,
+      "face": "smile",
+      "expr": "smile"
+     },
+     {
+      "who": "you",
+      "x": 0.8,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s086",
+   "start": 268.195,
+   "end": 269.808,
+   "line": "(So good to see you, sweetheart!)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 85,
+    "closeup": {
+     "who": "linda",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "linda",
+      "text": "So good to see you, sweetheart!",
+      "think": false,
+      "at": 0.2,
+      "len": 1.263,
+      "cps": 28.88
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s087",
+   "start": 269.808,
+   "end": 272.035,
+   "line": "(Poor thing. He still doesn't know.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 86,
+    "closeup": {
+     "who": "linda",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "linda",
+      "text": "Poor thing. He still doesn't know.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.877,
+      "cps": 21.31
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s088",
+   "start": 272.035,
+   "end": 275.002,
+   "line": "(She has to tell him tonight. She can't keep hiding it.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 87,
+    "closeup": {
+     "who": "frank",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "frank",
+      "text": "She has to tell him tonight. She can't keep hiding it.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.618,
+      "cps": 24.27
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s089",
+   "start": 275.002,
+   "end": 277.914,
+   "line": "(He seems nice. Much nicer than the last one.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 88,
+    "closeup": {
+     "who": "frank",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "frank",
+      "text": "He seems nice. Much nicer than the last one.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.562,
+      "cps": 20.21
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s090",
+   "start": 277.914,
+   "end": 279.978,
+   "line": "Doesn't know what? Hiding what?",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 89,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s091",
+   "start": 279.978,
+   "end": 282.791,
+   "line": "Then her best friend Tasha shows up with dessert.",
+   "scene": "wide \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 90,
+    "cast": [
+     {
+      "who": "tasha",
+      "x": 0.3,
+      "from_x": -0.1,
+      "face": "happy",
+      "pose": "holdFront",
+      "expr": "happy"
+     },
+     {
+      "who": "you",
+      "x": 0.7,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s092",
+   "start": 282.791,
+   "end": 285.381,
+   "line": "(Did she tell him yet? He's going to freak out.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 91,
+    "closeup": {
+     "who": "tasha",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    },
+    "bubbles": [
+     {
+      "who": "tasha",
+      "text": "Did she tell him yet? He's going to freak out.",
+      "think": true,
+      "at": 0.2,
+      "len": 2.24,
+      "cps": 24.16
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s093",
+   "start": 285.381,
+   "end": 289.97,
+   "line": "Everyone in that house knows a secret about Riley. Everyone except you.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 92,
+    "heading": "*Everyone* knows",
+    "icon": {
+     "kind": "crowd",
+     "color": "#e0475b"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s094",
+   "start": 289.97,
+   "end": 292.268,
+   "line": "A secret they've kept for her whole life.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 93,
+    "heading": "A *secret*",
+    "icon": {
+     "kind": "xstamp",
+     "text": "TELL HIM"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s095",
+   "start": 292.268,
+   "end": 294.038,
+   "line": "And you start putting it together.",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 94,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s096",
+   "start": 294.038,
+   "end": 296.662,
+   "line": "She always knows you're sad before you say a word.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 95,
+    "heading": "She *always* knows",
+    "icon": {
+     "kind": "heart"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s097",
+   "start": 296.662,
+   "end": 300.08,
+   "line": "She always orders your food before you've decided what you want.",
+   "scene": "phone \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 96,
+    "icon": {
+     "kind": "phone",
+     "from": "Riley",
+     "text": "Ordered your usual. Extra pickles."
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s098",
+   "start": 300.08,
+   "end": 303.628,
+   "line": "Once, she answered a question you never asked out loud.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 97,
+    "heading": "She *answers*",
+    "icon": {
+     "kind": "text",
+     "text": "?!"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s099",
+   "start": 303.628,
+   "end": 305.086,
+   "line": "Something is very wrong.",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 98,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s100",
+   "start": 305.086,
+   "end": 306.677,
+   "line": "Or very, very right.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 99,
+    "title": "Or very *right*?"
+   },
+   "captions": false
+  },
+  {
+   "id": "s101",
+   "start": 306.677,
+   "end": 310.087,
+   "line": "On the drive home, Riley holds your hand. Silent.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 100,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.42,
+      "face": "neutral",
+      "expr": "neutral"
+     },
+     {
+      "who": "you",
+      "x": 0.6,
+      "facing": -1,
+      "face": "worried",
+      "expr": "worried"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s102",
+   "start": 310.087,
+   "end": 312.443,
+   "line": "(Can we talk tonight? Before midnight.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 101,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Can we talk tonight? Before midnight.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.006,
+      "cps": 21.7
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s103",
+   "start": 312.443,
+   "end": 315.95,
+   "line": "Before midnight. Exactly when your twenty four hours run out.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 102,
+    "heading": "Before *midnight*",
+    "icon": {
+     "kind": "number",
+     "text": "12:00|AM"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s104",
+   "start": 315.95,
+   "end": 317.729,
+   "line": "How does she know about midnight?",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 103,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s105",
+   "start": 317.729,
+   "end": 321.907,
+   "line": "You never told anyone about the twenty four hours. Not one person.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 104,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s106",
+   "start": 321.907,
+   "end": 324.418,
+   "line": "While you wait, your phone buzzes. It's Mike.",
+   "scene": "phone \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 105,
+    "icon": {
+     "kind": "phone",
+     "from": "Mike",
+     "text": "The boss found my email. The one where I called him a potato."
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s107",
+   "start": 324.418,
+   "end": 326.284,
+   "line": "He made it his profile picture.",
+   "scene": "phone \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 106,
+    "icon": {
+     "kind": "phone",
+     "from": "Mike",
+     "text": "He made it his profile picture. \ud83e\udd54"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s108",
+   "start": 326.284,
+   "end": 327.484,
+   "line": "Then Dana.",
+   "scene": "phone \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 107,
+    "icon": {
+     "kind": "phone",
+     "from": "Dana",
+     "text": "Quit today. Opening a bakery. You're the first to know."
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s109",
+   "start": 327.484,
+   "end": 328.684,
+   "line": "Then your boss.",
+   "scene": "phone \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 108,
+    "icon": {
+     "kind": "phone",
+     "from": "Boss",
+     "text": "You saved my job today. I owe you."
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s110",
+   "start": 328.684,
+   "end": 331.741,
+   "line": "Every secret you heard today turned out fine.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 109,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s111",
+   "start": 331.741,
+   "end": 332.941,
+   "line": "Except one.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 110,
+    "title": "Except *one*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s112",
+   "start": 332.941,
+   "end": 335.89,
+   "line": "Eleven P.M. Riley sits down across from you.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 111,
+    "clock": "11:00 PM",
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.38,
+      "face": "nervous",
+      "expr": "neutral"
+     },
+     {
+      "who": "you",
+      "x": 0.62,
+      "facing": -1,
+      "face": "nervous",
+      "expr": "nervous"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s113",
+   "start": 335.89,
+   "end": 339.036,
+   "line": "(I need to tell you something. You'll think I'm crazy.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 112,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "I need to tell you something. You'll think I'm crazy.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.796,
+      "cps": 22.3
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s114",
+   "start": 339.036,
+   "end": 340.252,
+   "line": "You hold your breath.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 113,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "worried"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s115",
+   "start": 340.252,
+   "end": 341.669,
+   "line": "(I can hear what people think.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 114,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "I can hear what people think.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.067,
+      "cps": 31.99
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s116",
+   "start": 341.669,
+   "end": 342.969,
+   "line": "She can hear thoughts.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 115,
+    "title": "She hears *thoughts*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s117",
+   "start": 342.969,
+   "end": 345.47,
+   "line": "(I always could. Since I was a little girl.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 116,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "I always could. Since I was a little girl.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.151,
+      "cps": 22.97
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s118",
+   "start": 345.47,
+   "end": 350.171,
+   "line": "Her parents know. Tasha knows. They've kept it secret her whole life.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 117,
+    "heading": "Her *secret*",
+    "icon": "crowd"
+   },
+   "captions": false
+  },
+  {
+   "id": "s119",
+   "start": 350.171,
+   "end": 355.05,
+   "line": "(When I was seven, I heard what my teacher really thought of me. I never told anyone again.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 118,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "When I was seven, I heard what my teacher really thought of me. I never told anyone again.",
+      "think": false,
+      "at": 0.2,
+      "len": 4.529,
+      "cps": 23.38
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s120",
+   "start": 355.05,
+   "end": 363.233,
+   "line": "It explains everything. Why she hates malls. Why she never goes to concerts. Why she always wants to stay home, just the two of you.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 119,
+    "heading": "It *explains* everything",
+    "icon": {
+     "kind": "xstamp",
+     "text": "CONCERTS"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s121",
+   "start": 363.233,
+   "end": 366.123,
+   "line": "(But this morning, at six fifty nine, it just stopped.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 120,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "But this morning, at six fifty nine, it just stopped.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.539,
+      "cps": 24.56
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s122",
+   "start": 366.123,
+   "end": 369.354,
+   "line": "(And at the bakery, you looked at me like you'd never seen me before.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 121,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "And at the bakery, you looked at me like you'd never seen me before.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.881,
+      "cps": 27.76
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s123",
+   "start": 369.354,
+   "end": 373.053,
+   "line": "Six fifty nine. The exact second yours started.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 122,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s124",
+   "start": 373.053,
+   "end": 377.803,
+   "line": "It didn't start in you. It moved. From her, to you. For one day.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 123,
+    "heading": "It *moved*",
+    "icon": {
+     "kind": "loop",
+     "a": "RILEY",
+     "b": "YOU"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s125",
+   "start": 377.803,
+   "end": 382.081,
+   "line": "(It happened once before. To my mom. Exactly twenty four hours.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 124,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "It happened once before. To my mom. Exactly twenty four hours.",
+      "think": false,
+      "at": 0.2,
+      "len": 3.927,
+      "cps": 18.57
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s126",
+   "start": 382.081,
+   "end": 386.818,
+   "line": "That's how she knew about midnight. And why her mom kept thinking, poor thing.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 125,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "surprised",
+     "expr": "surprised"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s127",
+   "start": 386.818,
+   "end": 390.947,
+   "line": "That's why she's the only one you can't hear. You're holding her gift.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 126,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s128",
+   "start": 390.947,
+   "end": 392.572,
+   "line": "(You can hear them now. Can't you?)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 127,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "You can hear them now. Can't you?",
+      "think": false,
+      "at": 0.2,
+      "len": 1.275,
+      "cps": 30.45
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s129",
+   "start": 392.572,
+   "end": 394.41,
+   "line": "(All day. Everyone.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 128,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "sad"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "All day. Everyone.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.487,
+      "cps": 14.24
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s130",
+   "start": 394.41,
+   "end": 395.938,
+   "line": "(Then you know how loud it is.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 129,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Then you know how loud it is.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.178,
+      "cps": 28.95
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s131",
+   "start": 395.938,
+   "end": 402.56,
+   "line": "Every fake smile. Every 'I hope you trip'. Every crowded street. Every day of her life.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 130,
+    "heading": "*Every* day",
+    "icon": {
+     "kind": "gauge",
+     "text": "NOISE"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s132",
+   "start": 402.56,
+   "end": 405.052,
+   "line": "(Being near you was the only time it felt quiet.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 131,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Being near you was the only time it felt quiet.",
+      "think": false,
+      "at": 0.2,
+      "len": 2.142,
+      "cps": 25.81
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s133",
+   "start": 405.052,
+   "end": 409.669,
+   "line": "Which means, for two years, she's heard every thought you've had about her.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 132,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s134",
+   "start": 409.669,
+   "end": 411.156,
+   "line": "Every. Single. One.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 133,
+    "title": "*Every* thought."
+   },
+   "captions": false
+  },
+  {
+   "id": "s135",
+   "start": 411.156,
+   "end": 413.567,
+   "line": "Including the one about her cooking.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 134,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "expr": "nervous"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s136",
+   "start": 413.567,
+   "end": 415.405,
+   "line": "(Especially the one about my cooking.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 135,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Especially the one about my cooking.",
+      "think": false,
+      "at": 0.2,
+      "len": 1.489,
+      "cps": 28.45
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s137",
+   "start": 415.405,
+   "end": 419.382,
+   "line": "But everything else you thought about her, for two years, was kind.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 136,
+    "heading": "*Kind*. Every time.",
+    "icon": {
+     "kind": "heart"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s138",
+   "start": 419.382,
+   "end": 420.595,
+   "line": "(That's why I stayed.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 137,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "That's why I stayed.",
+      "think": false,
+      "at": 0.2,
+      "len": 0.863,
+      "cps": 27.27
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s139",
+   "start": 420.595,
+   "end": 426.199,
+   "line": "All day you heard people say one thing and think another. She's lived with that since she was seven.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 138,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "sad"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s140",
+   "start": 426.199,
+   "end": 430.928,
+   "line": "Eleven fifty eight. Two minutes until her gift goes back to her.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 139,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "11:58|PM"
+    },
+    "alarm": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s141",
+   "start": 430.928,
+   "end": 433.861,
+   "line": "You spent all day hearing what people really think.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 140,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s142",
+   "start": 433.861,
+   "end": 439.449,
+   "line": "Some people would use a day like this to get rich. You used it to find out who people really are.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 141,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s143",
+   "start": 439.449,
+   "end": 445.698,
+   "line": "And most people aren't cruel. They're tired, and hungry, and scared, and not sure they turned off the stove.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 142,
+    "heading": "People are just *people*",
+    "icon": "crowd"
+   },
+   "captions": false
+  },
+  {
+   "id": "s144",
+   "start": 445.698,
+   "end": 451.544,
+   "line": "In two minutes, she'll hear your thoughts again. So you think one thing. As loud as you can.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 143,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "determined",
+     "expr": "determined"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s145",
+   "start": 451.544,
+   "end": 452.744,
+   "line": "(Will you marry me?)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    },
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 144,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "determined",
+     "expr": "determined"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Will you marry me?",
+      "think": true,
+      "at": 0.2,
+      "len": 0.783,
+      "cps": 27.03
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s146",
+   "start": 452.744,
+   "end": 453.944,
+   "line": "Midnight.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 145,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "12:00|AM"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s147",
+   "start": 453.944,
+   "end": 455.53,
+   "line": "Riley's eyes go wide.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 146,
+    "camera": "punch",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s148",
+   "start": 455.53,
+   "end": 457.227,
+   "line": "(Yes! Obviously, yes!)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 147,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Yes! Obviously, yes!",
+      "think": false,
+      "at": 0.2,
+      "len": 1.347,
+      "cps": 17.47
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s149",
+   "start": 457.227,
+   "end": 458.427,
+   "line": "()",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "cheer",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 148,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.42,
+      "face": "joy",
+      "pose": "cheer",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.6,
+      "facing": -1,
+      "face": "joy",
+      "pose": "cheer",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s150",
+   "start": 458.427,
+   "end": 465.254,
+   "line": "The next morning, you close your door quietly. Mrs. Kim smiles at you. You'll never know what she's thinking. And that's fine.",
+   "scene": "wide \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 149,
+    "cast": [
+     {
+      "who": "kim",
+      "x": 0.35,
+      "face": "smile",
+      "expr": "smile"
+     },
+     {
+      "who": "you",
+      "x": 0.68,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s151",
+   "start": 465.254,
+   "end": 467.599,
+   "line": "You leave the barista a twenty dollar tip.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 150,
+    "cast": [
+     {
+      "who": "barista",
+      "x": 0.4,
+      "face": "shocked",
+      "expr": "shocked"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "smile",
+      "expr": "smile"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s152",
+   "start": 467.599,
+   "end": 470.193,
+   "line": "And you have lunch with Ben. Every Monday.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 151,
+    "cast": [
+     {
+      "who": "ben",
+      "x": 0.4,
+      "face": "joy",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.62,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s153",
+   "start": 470.193,
+   "end": 476.162,
+   "line": "But at exactly midnight, as the voices fade out of your head, you hear one last thought.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 152,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "surprised",
+     "expr": "surprised"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s154",
+   "start": 476.162,
+   "end": 478.458,
+   "line": "Not Riley's. Not anyone in the room.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 153,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "scared",
+     "expr": "scared"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s155",
+   "start": 478.458,
+   "end": 480.775,
+   "line": "It's coming from the street outside.",
+   "scene": "wide \u00b7 cityNight",
+   "set": "cityNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.5
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 154,
+    "cast": [
+     {
+      "who": "stranger",
+      "x": 0.5,
+      "face": "neutral",
+      "facing": -1,
+      "expr": "neutral"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s156",
+   "start": 480.775,
+   "end": 482.625,
+   "line": "(Two of them now. Interesting.)",
+   "scene": "face \u00b7 cityNight",
+   "set": "cityNight",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "shimmer",
+     "gain": -20
+    },
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 155,
+    "closeup": {
+     "who": "stranger",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "stranger",
+      "text": "Two of them now. Interesting.",
+      "think": true,
+      "at": 0.2,
+      "len": 1.5,
+      "cps": 22.74
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s157",
+   "start": 482.625,
+   "end": 484.026,
+   "line": "So who else can hear?",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "title",
+    "idx": 156,
+    "title": "Who *else*?",
+    "glitch": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s158",
+   "start": 484.026,
+   "end": 489.179,
+   "line": "If you could hear one person's thoughts for a day, whose would you pick? Tell me in the comments.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 157,
+    "title": "Whose *thoughts*?"
+   },
+   "captions": false
+  },
+  {
+   "id": "s159",
+   "start": 489.179,
+   "end": 494.712,
+   "line": "And subscribe. Because next week, we find out who was listening.",
+   "scene": "end \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "end",
+    "idx": 158,
+    "title": "Part *two*?",
+    "cast": [
+     "you",
+     "riley",
+     "patel",
+     "mike",
+     "dana",
+     "ben",
+     "boss",
+     "stranger"
+    ]
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 63.472
+  },
+  {
+   "start": 63.472,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 162.059
+  },
+  {
+   "start": 162.059,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 189.181
+  },
+  {
+   "start": 189.181,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 202.502
+  },
+  {
+   "start": 202.502,
+   "mood": "action",
+   "intensity": 0.45,
+   "end": 216.185
+  },
+  {
+   "start": 216.185,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 220.035
+  },
+  {
+   "start": 220.035,
+   "mood": "hopeful",
+   "intensity": 0.35,
+   "end": 234.83
+  },
+  {
+   "start": 234.83,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 262.416
+  },
+  {
+   "start": 262.416,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 306.677
+  },
+  {
+   "start": 306.677,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 332.941
+  },
+  {
+   "start": 332.941,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 395.938
+  },
+  {
+   "start": 395.938,
+   "mood": "sad",
+   "intensity": 0.35,
+   "end": 426.199
+  },
+  {
+   "start": 426.199,
+   "mood": "hopeful",
+   "intensity": 0.4,
+   "end": 455.53
+  },
+  {
+   "start": 455.53,
+   "mood": "triumph",
+   "intensity": 0.45,
+   "end": 470.193
+  },
+  {
+   "start": 470.193,
+   "mood": "dark",
+   "intensity": 0.5,
+   "end": 484.026
+  },
+  {
+   "start": 484.026,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 494.712
+  }
+ ],
+ "sfx": []
+}

@@ -1,0 +1,20 @@
+// cast.js — one signature colour per character, identical in every shot.
+export const CAST = {
+  you:      { top: 'tshirt', color: '#3a6ea5', head: 'curly' },                                  // YOU — blue tee
+  riley:    { top: 'dress', color: '#f2b31a', head: 'ponytail' },                                // Riley — yellow dress
+  kim:      { top: 'tracksuit', color: '#5aa6a0', color2: '#d8f0ec', head: 'bun' },             // Mrs. Kim, hallway neighbor — teal
+  patel:    { top: 'tshirt', color: '#c27c3a', face: 'glasses', head: 'none' },                  // Mr. Patel, stove neighbor — ochre
+  kid:      { top: 'tshirt', color: '#6bc46b', head: 'spiky', kid: true },                       // dinosaur kid
+  lady:     { top: 'dress', color: '#d86aa8', head: 'bun' },                                     // song-stuck lady — pink
+  busman:   { top: 'tshirt', color: '#7a7a8a', head: 'cap', headColor: '#3a7ae0' },             // late man — grey, blue cap
+  barista:  { top: 'labcoat', head: 'ponytail' },                                                // barista — white apron
+  boss:     { top: 'suit', color: '#24222c', color2: '#d64a33', face: 'glasses', head: 'none' }, // boss — dark suit, red tie
+  mike:     { top: 'tshirt', color: '#3fb950', head: 'none' },                                   // Mike — green tee
+  dana:     { top: 'tracksuit', color: '#8a5ad6', color2: '#e8dcff', head: 'bun' },             // Dana — purple
+  ben:      { top: 'hoodie', color: '#8b5e3c', face: 'glasses', head: 'none' },                  // Ben from IT — brown hoodie
+  linda:    { top: 'dress', color: '#f29ac0', face: 'glasses', head: 'bun' },                    // Riley's mom — pink
+  frank:    { top: 'suit', color: '#2f6b4f', color2: '#f2c21a', head: 'none' },                  // Riley's dad — dark green
+  tasha:    { top: 'hoodie', color: '#e84393', head: 'ponytail' },                               // Tasha — magenta hoodie
+  stranger: { top: 'trench', color: '#2a2a33', head: 'fedora', headColor: '#2a2a33' },          // the stranger — dark trench, fedora
+};
+export const outfit = (id) => CAST[id] || { top: 'none' };

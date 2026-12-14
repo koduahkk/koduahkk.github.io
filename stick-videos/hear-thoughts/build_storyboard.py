@@ -159,7 +159,7 @@ card("It explains everything. Why she hates malls. Why she never goes to concert
 face("riley", "worried", "night", bubbles=[B("riley", "But this morning, at six fifty nine, it just stopped.")])
 face("riley", "sad", "night", bubbles=[B("riley", "And at the bakery, you looked at me like you'd never seen me before.")])
 face("you", "shocked", "night", "Six fifty nine. The exact second yours started.", camera="punch")
-card("It didn't start in you. It moved. From her, to you. For one day.", "It *moved*", "loop")
+card("It didn't start in you. It moved. From her, to you. For one day.", "It *moved*", {"kind": "loop", "a": "RILEY", "b": "YOU"})
 face("riley", "worried", "night", bubbles=[B("riley", "It happened once before. To my mom. Exactly twenty four hours.")])
 face("you", "surprised", "night", "That's how she knew about midnight. And why her mom kept thinking, poor thing.")
 face("you", "thinking", "night", "That's why she's the only one you can't hear. You're holding her gift.")
@@ -187,7 +187,7 @@ card("Midnight.", "", {"kind": "number", "text": "12:00|AM"}, sfx=[(0.2, "clock"
 face("riley", "shocked", "night", "Riley's eyes go wide.", camera="punch")
 face("riley", "joy", "night", bubbles=[B("riley", "Yes! Obviously, yes!")], mood=("triumph", 0.45))
 shot("", scene="night", cast=[C("riley", 0.42, face="joy", pose="cheer"), C("you", 0.6, facing=-1, face="joy", pose="cheer")], sfx=[(0.0, "cheer", -12)])
-shot("The next morning, you close your door quietly. Mrs. Kim smiles at you. You'll never know what she's thinking. And that's fine.", scene="night", set="hallway", cast=[C("kim", 0.35, face="smile"), C("you", 0.68, facing=-1, face="happy")], mood=("calm", 0.35))
+shot("The next morning, you close your door quietly. Mrs. Kim smiles at you. You'll never know what she's thinking. And that's fine.", scene="night", set="hallway", cast=[C("kim", 0.35, face="smile"), C("you", 0.68, facing=-1, face="happy")])
 shot("You leave the barista a twenty dollar tip.", scene="city", cast=[C("barista", 0.4, face="shocked"), C("you", 0.66, facing=-1, face="smile")])
 shot("And you have lunch with Ben. Every Monday.", scene="office", cast=[C("ben", 0.4, face="joy"), C("you", 0.62, facing=-1, face="happy")])
 
