@@ -4,2837 +4,2837 @@
   {
    "word": "Tomorrow,",
    "start": 0.05,
-   "end": 0.442
+   "end": 0.483
   },
   {
    "word": "you",
-   "start": 0.476,
-   "end": 0.655
+   "start": 0.52,
+   "end": 0.717
   },
   {
    "word": "wake",
-   "start": 0.67,
-   "end": 0.884
+   "start": 0.734,
+   "end": 0.97
   },
   {
    "word": "up",
-   "start": 0.903,
-   "end": 1.045
+   "start": 0.991,
+   "end": 1.148
   },
   {
    "word": "with",
-   "start": 1.058,
-   "end": 1.272
+   "start": 1.162,
+   "end": 1.398
   },
   {
    "word": "a",
-   "start": 1.29,
-   "end": 1.397
+   "start": 1.418,
+   "end": 1.536
   },
   {
    "word": "number",
-   "start": 1.406,
-   "end": 1.692
+   "start": 1.546,
+   "end": 1.861
   },
   {
    "word": "floating",
-   "start": 1.716,
-   "end": 2.073
+   "start": 1.888,
+   "end": 2.282
   },
   {
    "word": "above",
-   "start": 2.104,
-   "end": 2.354
+   "start": 2.316,
+   "end": 2.591
   },
   {
    "word": "your",
-   "start": 2.375,
-   "end": 2.589
+   "start": 2.615,
+   "end": 2.851
   },
   {
    "word": "head.",
-   "start": 2.608,
-   "end": 2.857
+   "start": 2.872,
+   "end": 3.147
   },
   {
    "word": "It",
-   "start": 3.079,
-   "end": 3.247
+   "start": 3.371,
+   "end": 3.555
   },
   {
    "word": "shows",
-   "start": 3.261,
-   "end": 3.554
+   "start": 3.571,
+   "end": 3.892
   },
   {
    "word": "exactly",
-   "start": 3.58,
-   "end": 3.957
+   "start": 3.92,
+   "end": 4.333
   },
   {
    "word": "how",
-   "start": 3.989,
-   "end": 4.199
+   "start": 4.369,
+   "end": 4.599
   },
   {
    "word": "many",
-   "start": 4.217,
-   "end": 4.468
+   "start": 4.619,
+   "end": 4.894
   },
   {
    "word": "people",
-   "start": 4.49,
-   "end": 4.825
+   "start": 4.918,
+   "end": 5.286
   },
   {
    "word": "secretly",
-   "start": 4.854,
-   "end": 5.273
+   "start": 5.318,
+   "end": 5.777
   },
   {
    "word": "hate",
-   "start": 5.31,
-   "end": 5.561
+   "start": 5.817,
+   "end": 6.093
   },
   {
    "word": "you.",
-   "start": 5.583,
-   "end": 5.834
+   "start": 6.116,
+   "end": 6.392
   },
   {
    "word": "Yours",
-   "start": 6.056,
-   "end": 6.333
+   "start": 6.616,
+   "end": 6.905
   },
   {
    "word": "says",
-   "start": 6.357,
-   "end": 6.594
+   "start": 6.931,
+   "end": 7.179
   },
   {
    "word": "three.",
-   "start": 6.615,
-   "end": 6.931
+   "start": 7.2,
+   "end": 7.531
   },
   {
    "word": "By",
-   "start": 7.256,
-   "end": 7.409
+   "start": 7.816,
+   "end": 7.971
   },
   {
    "word": "the",
-   "start": 7.423,
-   "end": 7.614
+   "start": 7.985,
+   "end": 8.179
   },
   {
    "word": "end",
-   "start": 7.631,
-   "end": 7.823
+   "start": 8.196,
+   "end": 8.391
   },
   {
    "word": "of",
-   "start": 7.839,
-   "end": 7.993
+   "start": 8.408,
+   "end": 8.563
   },
   {
    "word": "this",
-   "start": 8.006,
-   "end": 8.236
+   "start": 8.577,
+   "end": 8.81
   },
   {
    "word": "video,",
-   "start": 8.256,
-   "end": 8.562
+   "start": 8.83,
+   "end": 9.141
   },
   {
    "word": "you'll",
-   "start": 8.589,
-   "end": 8.896
+   "start": 9.168,
+   "end": 9.479
   },
   {
    "word": "know",
-   "start": 8.922,
-   "end": 9.152
+   "start": 9.506,
+   "end": 9.739
   },
   {
    "word": "all",
-   "start": 9.172,
-   "end": 9.364
+   "start": 9.76,
+   "end": 9.954
   },
   {
    "word": "three.",
-   "start": 9.381,
-   "end": 9.687
+   "start": 9.971,
+   "end": 10.282
   },
   {
    "word": "The",
-   "start": 9.714,
-   "end": 9.906
+   "start": 10.309,
+   "end": 10.503
   },
   {
    "word": "last",
-   "start": 9.922,
-   "end": 10.152
+   "start": 10.52,
+   "end": 10.754
   },
   {
    "word": "one",
-   "start": 10.172,
-   "end": 10.364
+   "start": 10.774,
+   "end": 10.968
   },
   {
    "word": "hurts",
-   "start": 10.38,
-   "end": 10.649
+   "start": 10.985,
+   "end": 11.257
   },
   {
    "word": "the",
-   "start": 10.672,
-   "end": 10.864
+   "start": 11.281,
+   "end": 11.475
   },
   {
    "word": "most.",
-   "start": 10.88,
-   "end": 11.149
+   "start": 11.492,
+   "end": 11.764
   },
   {
    "word": "Monday,",
-   "start": 11.372,
-   "end": 11.835
+   "start": 11.988,
+   "end": 12.422
   },
   {
    "word": "seven",
-   "start": 11.876,
-   "end": 12.236
+   "start": 12.46,
+   "end": 12.798
   },
   {
    "word": "A.M.",
-   "start": 12.267,
-   "end": 12.576
+   "start": 12.827,
+   "end": 13.117
   },
   {
    "word": "Everyone",
-   "start": 12.603,
-   "end": 13.118
+   "start": 13.142,
+   "end": 13.625
   },
   {
    "word": "wakes",
-   "start": 13.163,
-   "end": 13.523
+   "start": 13.667,
+   "end": 14.005
   },
   {
    "word": "up",
-   "start": 13.554,
-   "end": 13.76
+   "start": 14.034,
+   "end": 14.227
   },
   {
    "word": "to",
-   "start": 13.778,
-   "end": 13.984
+   "start": 14.244,
+   "end": 14.437
   },
   {
    "word": "it.",
-   "start": 14.002,
-   "end": 14.26
+   "start": 14.454,
+   "end": 14.695
   },
   {
    "word": "Every",
-   "start": 14.482,
-   "end": 14.818
+   "start": 14.916,
+   "end": 15.289
   },
   {
    "word": "person",
-   "start": 14.848,
-   "end": 15.232
+   "start": 15.322,
+   "end": 15.748
   },
   {
    "word": "on",
-   "start": 15.266,
-   "end": 15.458
+   "start": 15.785,
+   "end": 15.999
   },
   {
    "word": "Earth.",
-   "start": 15.475,
-   "end": 15.859
+   "start": 16.017,
+   "end": 16.444
   },
   {
    "word": "No",
-   "start": 15.893,
-   "end": 16.085
+   "start": 16.481,
+   "end": 16.694
   },
   {
    "word": "exceptions.",
-   "start": 16.102,
-   "end": 16.727
+   "start": 16.713,
+   "end": 17.406
   },
   {
    "word": "It",
-   "start": 16.981,
-   "end": 17.16
+   "start": 17.666,
+   "end": 17.839
   },
   {
    "word": "doesn't",
-   "start": 17.176,
-   "end": 17.578
+   "start": 17.854,
+   "end": 18.243
   },
   {
    "word": "tell",
-   "start": 17.613,
-   "end": 17.882
+   "start": 18.277,
+   "end": 18.536
   },
   {
    "word": "you",
-   "start": 17.905,
-   "end": 18.129
+   "start": 18.559,
+   "end": 18.775
   },
   {
    "word": "who.",
-   "start": 18.149,
-   "end": 18.417
+   "start": 18.794,
+   "end": 19.053
   },
   {
    "word": "Only",
-   "start": 18.44,
-   "end": 18.709
+   "start": 19.076,
+   "end": 19.335
   },
   {
    "word": "how",
-   "start": 18.732,
-   "end": 18.956
+   "start": 19.358,
+   "end": 19.574
   },
   {
    "word": "many.",
-   "start": 18.975,
-   "end": 19.289
+   "start": 19.593,
+   "end": 19.896
   },
   {
    "word": "Not",
-   "start": 19.516,
-   "end": 19.78
+   "start": 20.122,
+   "end": 20.36
   },
   {
    "word": "annoyed.",
-   "start": 19.803,
-   "end": 20.332
+   "start": 20.381,
+   "end": 20.858
   },
   {
    "word": "Not",
-   "start": 20.378,
-   "end": 20.642
+   "start": 20.9,
+   "end": 21.138
   },
   {
    "word": "jealous.",
-   "start": 20.665,
-   "end": 21.194
+   "start": 21.159,
+   "end": 21.636
   },
   {
    "word": "Only",
-   "start": 21.24,
-   "end": 21.557
+   "start": 21.677,
+   "end": 21.963
   },
   {
    "word": "real,",
-   "start": 21.584,
-   "end": 21.954
+   "start": 21.988,
+   "end": 22.322
   },
   {
    "word": "quiet",
-   "start": 21.987,
-   "end": 22.357
+   "start": 22.351,
+   "end": 22.685
   },
   {
    "word": "hate.",
-   "start": 22.389,
-   "end": 22.759
+   "start": 22.714,
+   "end": 23.048
   },
   {
    "word": "And",
-   "start": 22.991,
-   "end": 23.199
+   "start": 23.277,
+   "end": 23.512
   },
   {
    "word": "it",
-   "start": 23.218,
-   "end": 23.384
+   "start": 23.533,
+   "end": 23.721
   },
   {
    "word": "updates",
-   "start": 23.399,
-   "end": 23.774
+   "start": 23.737,
+   "end": 24.16
   },
   {
    "word": "live.",
-   "start": 23.807,
-   "end": 24.099
+   "start": 24.197,
+   "end": 24.526
   },
   {
    "word": "And",
-   "start": 24.324,
-   "end": 24.508
+   "start": 24.755,
+   "end": 24.935
   },
   {
    "word": "you",
-   "start": 24.524,
-   "end": 24.708
+   "start": 24.951,
+   "end": 25.131
   },
   {
    "word": "can't",
-   "start": 24.724,
-   "end": 24.982
+   "start": 25.147,
+   "end": 25.399
   },
   {
    "word": "hide",
-   "start": 25.005,
-   "end": 25.226
+   "start": 25.421,
+   "end": 25.637
   },
   {
    "word": "it.",
-   "start": 25.245,
-   "end": 25.429
+   "start": 25.656,
+   "end": 25.836
   },
   {
    "word": "You",
-   "start": 25.645,
-   "end": 25.841
+   "start": 26.052,
+   "end": 26.266
   },
   {
    "word": "step",
-   "start": 25.858,
-   "end": 26.093
+   "start": 26.284,
+   "end": 26.541
   },
   {
    "word": "outside.",
-   "start": 26.114,
-   "end": 26.506
+   "start": 26.563,
+   "end": 26.99
   },
   {
    "word": "And",
-   "start": 26.54,
-   "end": 26.736
+   "start": 27.027,
+   "end": 27.241
   },
   {
    "word": "right",
-   "start": 26.753,
-   "end": 27.027
+   "start": 27.259,
+   "end": 27.558
   },
   {
    "word": "now,",
-   "start": 27.051,
-   "end": 27.287
+   "start": 27.584,
+   "end": 27.841
   },
   {
    "word": "you're",
-   "start": 27.307,
-   "end": 27.621
+   "start": 27.863,
+   "end": 28.205
   },
   {
    "word": "guessing",
-   "start": 27.648,
-   "end": 28.04
+   "start": 28.235,
+   "end": 28.662
   },
   {
    "word": "what",
-   "start": 28.074,
-   "end": 28.309
+   "start": 28.699,
+   "end": 28.955
   },
   {
    "word": "your",
-   "start": 28.33,
-   "end": 28.565
+   "start": 28.977,
+   "end": 29.234
   },
   {
    "word": "own",
-   "start": 28.586,
-   "end": 28.782
+   "start": 29.256,
+   "end": 29.47
   },
   {
    "word": "number",
-   "start": 28.799,
-   "end": 29.112
+   "start": 29.488,
+   "end": 29.83
   },
   {
    "word": "would",
-   "start": 29.14,
-   "end": 29.414
+   "start": 29.86,
+   "end": 30.159
   },
   {
    "word": "be.",
-   "start": 29.438,
-   "end": 29.634
+   "start": 30.185,
+   "end": 30.398
   },
   {
    "word": "Your",
-   "start": 29.851,
-   "end": 30.13
+   "start": 30.617,
+   "end": 30.907
   },
   {
    "word": "neighbor,",
-   "start": 30.154,
-   "end": 30.665
+   "start": 30.932,
+   "end": 31.464
   },
   {
    "word": "who",
-   "start": 30.709,
-   "end": 30.942
+   "start": 31.51,
+   "end": 31.752
   },
   {
    "word": "mows",
-   "start": 30.962,
-   "end": 31.241
+   "start": 31.773,
+   "end": 32.063
   },
   {
    "word": "his",
-   "start": 31.265,
-   "end": 31.497
+   "start": 32.088,
+   "end": 32.33
   },
   {
    "word": "lawn",
-   "start": 31.518,
-   "end": 31.796
+   "start": 32.351,
+   "end": 32.641
   },
   {
    "word": "at",
-   "start": 31.821,
-   "end": 32.006
+   "start": 32.666,
+   "end": 32.859
   },
   {
    "word": "six",
-   "start": 32.023,
-   "end": 32.255
+   "start": 32.876,
+   "end": 33.118
   },
   {
    "word": "A.M.?",
-   "start": 32.275,
-   "end": 32.6
+   "start": 33.139,
+   "end": 33.477
   },
   {
    "word": "Zero.",
-   "start": 32.628,
-   "end": 32.954
+   "start": 33.506,
+   "end": 33.845
   },
   {
    "word": "But",
-   "start": 33.182,
-   "end": 33.395
+   "start": 34.074,
+   "end": 34.311
   },
   {
    "word": "the",
-   "start": 33.413,
-   "end": 33.626
+   "start": 34.331,
+   "end": 34.568
   },
   {
    "word": "sweet",
-   "start": 33.644,
-   "end": 33.942
+   "start": 34.589,
+   "end": 34.92
   },
   {
    "word": "old",
-   "start": 33.968,
-   "end": 34.181
+   "start": 34.949,
+   "end": 35.186
   },
   {
    "word": "lady",
-   "start": 34.199,
-   "end": 34.455
+   "start": 35.207,
+   "end": 35.491
   },
   {
    "word": "who",
-   "start": 34.477,
-   "end": 34.69
+   "start": 35.516,
+   "end": 35.753
   },
   {
    "word": "bakes",
-   "start": 34.708,
-   "end": 35.006
+   "start": 35.773,
+   "end": 36.105
   },
   {
    "word": "cookies",
-   "start": 35.032,
-   "end": 35.415
+   "start": 36.134,
+   "end": 36.56
   },
   {
    "word": "for",
-   "start": 35.448,
-   "end": 35.661
+   "start": 36.597,
+   "end": 36.834
   },
   {
    "word": "the",
-   "start": 35.679,
-   "end": 35.892
+   "start": 36.854,
+   "end": 37.091
   },
   {
    "word": "whole",
-   "start": 35.91,
-   "end": 36.208
+   "start": 37.112,
+   "end": 37.443
   },
   {
    "word": "street?",
-   "start": 36.234,
-   "end": 36.617
+   "start": 37.472,
+   "end": 37.899
   },
   {
    "word": "Forty",
-   "start": 36.65,
-   "end": 36.948
+   "start": 37.936,
+   "end": 38.267
   },
   {
    "word": "seven.",
-   "start": 36.974,
-   "end": 37.314
+   "start": 38.296,
+   "end": 38.675
   },
   {
    "word": "Nobody",
-   "start": 37.544,
-   "end": 37.982
+   "start": 38.908,
+   "end": 39.302
   },
   {
    "word": "knows",
-   "start": 38.02,
-   "end": 38.402
+   "start": 39.337,
+   "end": 39.682
   },
   {
    "word": "why.",
-   "start": 38.436,
-   "end": 38.764
+   "start": 39.712,
+   "end": 40.008
   },
   {
    "word": "Yet.",
-   "start": 38.792,
-   "end": 39.12
+   "start": 40.033,
+   "end": 40.329
   },
   {
    "word": "By",
-   "start": 39.349,
-   "end": 39.505
+   "start": 40.555,
+   "end": 40.746
   },
   {
    "word": "eight,",
-   "start": 39.519,
-   "end": 39.831
+   "start": 40.763,
+   "end": 41.146
   },
   {
    "word": "an",
-   "start": 39.859,
-   "end": 40.015
+   "start": 41.179,
+   "end": 41.37
   },
   {
    "word": "influencer",
-   "start": 40.028,
-   "end": 40.497
+   "start": 41.387,
+   "end": 41.961
   },
   {
    "word": "with",
-   "start": 40.538,
-   "end": 40.772
+   "start": 42.011,
+   "end": 42.298
   },
   {
    "word": "forty",
-   "start": 40.793,
-   "end": 41.066
+   "start": 42.323,
+   "end": 42.658
   },
   {
    "word": "million",
-   "start": 41.09,
-   "end": 41.441
+   "start": 42.687,
+   "end": 43.118
   },
   {
    "word": "followers",
-   "start": 41.472,
-   "end": 41.902
+   "start": 43.155,
+   "end": 43.681
   },
   {
    "word": "checks",
-   "start": 41.939,
-   "end": 42.252
+   "start": 43.727,
+   "end": 44.11
   },
   {
    "word": "hers.",
-   "start": 42.279,
-   "end": 42.552
+   "start": 44.143,
+   "end": 44.478
   },
   {
    "word": "Two",
-   "start": 42.776,
-   "end": 42.94
+   "start": 44.707,
+   "end": 44.914
   },
   {
    "word": "million.",
-   "start": 42.954,
-   "end": 43.282
+   "start": 44.932,
+   "end": 45.345
   },
   {
    "word": "A",
-   "start": 43.976,
-   "end": 44.099
+   "start": 45.907,
+   "end": 46.037
   },
   {
    "word": "presidential",
-   "start": 44.109,
-   "end": 44.682
+   "start": 46.048,
+   "end": 46.653
   },
   {
    "word": "candidate's",
-   "start": 44.732,
-   "end": 45.264
+   "start": 46.705,
+   "end": 47.267
   },
   {
    "word": "number",
-   "start": 45.31,
-   "end": 45.637
+   "start": 47.316,
+   "end": 47.661
   },
   {
    "word": "barely",
-   "start": 45.666,
-   "end": 45.993
+   "start": 47.691,
+   "end": 48.037
   },
   {
    "word": "fits",
-   "start": 46.021,
-   "end": 46.267
+   "start": 48.067,
+   "end": 48.326
   },
   {
    "word": "above",
-   "start": 46.288,
-   "end": 46.575
+   "start": 48.349,
+   "end": 48.651
   },
   {
    "word": "his",
-   "start": 46.599,
-   "end": 46.804
+   "start": 48.678,
+   "end": 48.894
   },
   {
    "word": "head.",
-   "start": 46.822,
-   "end": 47.108
+   "start": 48.912,
+   "end": 49.215
   },
   {
    "word": "Because",
-   "start": 47.333,
-   "end": 47.699
+   "start": 49.441,
+   "end": 49.793
   },
   {
    "word": "the",
-   "start": 47.731,
-   "end": 47.934
+   "start": 49.823,
+   "end": 50.019
   },
   {
    "word": "world",
-   "start": 47.952,
-   "end": 48.237
+   "start": 50.036,
+   "end": 50.309
   },
   {
    "word": "runs",
-   "start": 48.262,
-   "end": 48.506
+   "start": 50.333,
+   "end": 50.568
   },
   {
    "word": "on",
-   "start": 48.527,
-   "end": 48.69
+   "start": 50.588,
+   "end": 50.745
   },
   {
    "word": "one",
-   "start": 48.704,
-   "end": 48.907
+   "start": 50.758,
+   "end": 50.954
   },
   {
    "word": "thing.",
-   "start": 48.925,
-   "end": 49.251
+   "start": 50.971,
+   "end": 51.283
   },
   {
    "word": "Pretending",
-   "start": 49.279,
-   "end": 49.767
+   "start": 51.31,
+   "end": 51.78
   },
   {
    "word": "we",
-   "start": 49.81,
-   "end": 49.972
+   "start": 51.82,
+   "end": 51.977
   },
   {
    "word": "like",
-   "start": 49.987,
-   "end": 50.231
+   "start": 51.99,
+   "end": 52.225
   },
   {
    "word": "each",
-   "start": 50.252,
-   "end": 50.496
+   "start": 52.245,
+   "end": 52.48
   },
   {
    "word": "other.",
-   "start": 50.517,
-   "end": 50.843
+   "start": 52.5,
+   "end": 52.813
   },
   {
    "word": "I",
-   "start": 51.221,
-   "end": 51.34
+   "start": 53.19,
+   "end": 53.306
   },
   {
    "word": "LOVE",
-   "start": 51.35,
-   "end": 51.588
+   "start": 53.316,
+   "end": 53.548
   },
   {
    "word": "your",
-   "start": 51.608,
-   "end": 51.846
+   "start": 53.568,
+   "end": 53.8
   },
   {
    "word": "haircut!",
-   "start": 51.867,
-   "end": 52.263
+   "start": 53.82,
+   "end": 54.206
   },
   {
    "word": "So",
-   "start": 52.647,
-   "end": 52.789
+   "start": 54.59,
+   "end": 54.726
   },
   {
    "word": "good",
-   "start": 52.801,
-   "end": 53.014
+   "start": 54.738,
+   "end": 54.943
   },
   {
    "word": "to",
-   "start": 53.033,
-   "end": 53.175
+   "start": 54.96,
+   "end": 55.097
   },
   {
    "word": "see",
-   "start": 53.187,
-   "end": 53.364
+   "start": 55.109,
+   "end": 55.279
   },
   {
    "word": "you!",
-   "start": 53.38,
-   "end": 53.592
+   "start": 55.294,
+   "end": 55.498
   },
   {
    "word": "Great",
-   "start": 53.961,
-   "end": 54.378
+   "start": 55.866,
+   "end": 56.14
   },
   {
    "word": "idea,",
-   "start": 54.415,
-   "end": 54.832
+   "start": 56.163,
+   "end": 56.437
   },
   {
    "word": "boss!",
-   "start": 54.868,
-   "end": 55.286
+   "start": 56.461,
+   "end": 56.734
   },
   {
    "word": "And",
-   "start": 55.522,
-   "end": 55.732
+   "start": 56.958,
+   "end": 57.17
   },
   {
    "word": "in",
-   "start": 55.751,
-   "end": 55.919
+   "start": 57.188,
+   "end": 57.357
   },
   {
    "word": "one",
-   "start": 55.934,
-   "end": 56.144
+   "start": 57.372,
+   "end": 57.583
   },
   {
    "word": "morning,",
-   "start": 56.162,
-   "end": 56.583
+   "start": 57.602,
+   "end": 58.025
   },
   {
    "word": "pretending",
-   "start": 56.62,
-   "end": 57.125
+   "start": 58.061,
+   "end": 58.569
   },
   {
    "word": "is",
-   "start": 57.169,
-   "end": 57.337
+   "start": 58.613,
+   "end": 58.782
   },
   {
    "word": "over.",
-   "start": 57.352,
-   "end": 57.646
+   "start": 58.797,
+   "end": 59.093
   },
   {
    "word": "But",
-   "start": 57.872,
-   "end": 58.121
+   "start": 59.319,
+   "end": 59.534
   },
   {
    "word": "then,",
-   "start": 58.142,
-   "end": 58.491
+   "start": 59.553,
+   "end": 59.854
   },
   {
    "word": "something",
-   "start": 58.521,
-   "end": 59.068
+   "start": 59.88,
+   "end": 60.353
   },
   {
    "word": "nobody",
-   "start": 59.116,
-   "end": 59.514
+   "start": 60.395,
+   "end": 60.739
   },
   {
    "word": "expected.",
-   "start": 59.548,
-   "end": 60.095
+   "start": 60.769,
+   "end": 61.242
   },
   {
    "word": "A",
-   "start": 60.343,
-   "end": 60.475
+   "start": 61.483,
+   "end": 61.624
   },
   {
    "word": "man",
-   "start": 60.487,
-   "end": 60.708
+   "start": 61.636,
+   "end": 61.87
   },
   {
    "word": "yells",
-   "start": 60.727,
-   "end": 61.036
+   "start": 61.891,
+   "end": 62.219
   },
   {
    "word": "at",
-   "start": 61.063,
-   "end": 61.239
+   "start": 62.247,
+   "end": 62.435
   },
   {
    "word": "a",
-   "start": 61.254,
-   "end": 61.387
+   "start": 62.451,
+   "end": 62.592
   },
   {
    "word": "waiter.",
-   "start": 61.398,
-   "end": 61.796
+   "start": 62.604,
+   "end": 63.026
   },
   {
    "word": "His",
-   "start": 61.83,
-   "end": 62.051
+   "start": 63.062,
+   "end": 63.297
   },
   {
    "word": "number",
-   "start": 62.07,
-   "end": 62.423
+   "start": 63.317,
+   "end": 63.692
   },
   {
    "word": "goes",
-   "start": 62.454,
-   "end": 62.719
+   "start": 63.725,
+   "end": 64.006
   },
   {
    "word": "from",
-   "start": 62.742,
-   "end": 63.006
+   "start": 64.03,
+   "end": 64.311
   },
   {
    "word": "five,",
-   "start": 63.029,
-   "end": 63.338
+   "start": 64.336,
+   "end": 64.664
   },
   {
    "word": "to",
-   "start": 63.365,
-   "end": 63.542
+   "start": 64.693,
+   "end": 64.88
   },
   {
    "word": "six.",
-   "start": 63.557,
-   "end": 63.822
+   "start": 64.896,
+   "end": 65.178
   },
   {
    "word": "Within",
-   "start": 64.045,
-   "end": 64.398
+   "start": 65.402,
+   "end": 65.762
   },
   {
    "word": "an",
-   "start": 64.428,
-   "end": 64.605
+   "start": 65.793,
+   "end": 65.973
   },
   {
    "word": "hour,",
-   "start": 64.62,
-   "end": 64.929
+   "start": 65.988,
+   "end": 66.303
   },
   {
    "word": "people",
-   "start": 64.956,
-   "end": 65.308
+   "start": 66.33,
+   "end": 66.69
   },
   {
    "word": "figure",
-   "start": 65.339,
-   "end": 65.692
+   "start": 66.721,
+   "end": 67.081
   },
   {
    "word": "it",
-   "start": 65.722,
-   "end": 65.899
+   "start": 67.112,
+   "end": 67.292
   },
   {
    "word": "out.",
-   "start": 65.914,
-   "end": 66.179
+   "start": 67.308,
+   "end": 67.577
   },
   {
    "word": "Be",
-   "start": 66.202,
-   "end": 66.378
+   "start": 67.601,
+   "end": 67.78
   },
   {
    "word": "kind,",
-   "start": 66.393,
-   "end": 66.702
+   "start": 67.796,
+   "end": 68.111
   },
   {
    "word": "and",
-   "start": 66.729,
-   "end": 66.949
+   "start": 68.138,
+   "end": 68.363
   },
   {
    "word": "it",
-   "start": 66.968,
-   "end": 67.145
+   "start": 68.382,
+   "end": 68.562
   },
   {
    "word": "goes",
-   "start": 67.16,
-   "end": 67.425
+   "start": 68.578,
+   "end": 68.848
   },
   {
    "word": "down.",
-   "start": 67.448,
-   "end": 67.756
+   "start": 68.871,
+   "end": 69.186
   },
   {
    "word": "At",
-   "start": 67.983,
-   "end": 68.148
+   "start": 69.413,
+   "end": 69.6
   },
   {
    "word": "work,",
-   "start": 68.163,
-   "end": 68.452
+   "start": 69.617,
+   "end": 69.944
   },
   {
    "word": "your",
-   "start": 68.477,
-   "end": 68.725
+   "start": 69.973,
+   "end": 70.254
   },
   {
    "word": "boss",
-   "start": 68.747,
-   "end": 68.995
+   "start": 70.278,
+   "end": 70.559
   },
   {
    "word": "gives",
-   "start": 69.016,
-   "end": 69.306
+   "start": 70.584,
+   "end": 70.911
   },
   {
    "word": "his",
-   "start": 69.331,
-   "end": 69.538
+   "start": 70.94,
+   "end": 71.174
   },
   {
    "word": "usual",
-   "start": 69.556,
-   "end": 69.845
+   "start": 71.194,
+   "end": 71.522
   },
   {
    "word": "Monday",
-   "start": 69.87,
-   "end": 70.201
+   "start": 71.551,
+   "end": 71.925
   },
   {
    "word": "speech.",
-   "start": 70.23,
-   "end": 70.602
+   "start": 71.958,
+   "end": 72.379
   },
   {
    "word": "His",
-   "start": 70.834,
-   "end": 71.05
+   "start": 72.616,
+   "end": 72.884
   },
   {
    "word": "number",
-   "start": 71.069,
-   "end": 71.414
+   "start": 72.907,
+   "end": 73.336
   },
   {
    "word": "is",
-   "start": 71.444,
-   "end": 71.617
+   "start": 73.373,
+   "end": 73.587
   },
   {
    "word": "two",
-   "start": 71.632,
-   "end": 71.848
+   "start": 73.606,
+   "end": 73.874
   },
   {
    "word": "hundred",
-   "start": 71.867,
-   "end": 72.256
+   "start": 73.897,
+   "end": 74.379
   },
   {
    "word": "and",
-   "start": 72.29,
-   "end": 72.506
+   "start": 74.421,
+   "end": 74.689
   },
   {
    "word": "twelve.",
-   "start": 72.524,
-   "end": 72.913
+   "start": 74.712,
+   "end": 75.194
   },
   {
    "word": "Then",
-   "start": 73.147,
-   "end": 73.398
+   "start": 75.436,
+   "end": 75.681
   },
   {
    "word": "you",
-   "start": 73.42,
-   "end": 73.629
+   "start": 75.702,
+   "end": 75.907
   },
   {
    "word": "notice.",
-   "start": 73.647,
-   "end": 74.023
+   "start": 75.925,
+   "end": 76.292
   },
   {
    "word": "Everyone",
-   "start": 74.056,
-   "end": 74.474
+   "start": 76.324,
+   "end": 76.733
   },
   {
    "word": "is",
-   "start": 74.51,
-   "end": 74.677
+   "start": 76.768,
+   "end": 76.932
   },
   {
    "word": "staring",
-   "start": 74.692,
-   "end": 75.068
+   "start": 76.946,
+   "end": 77.314
   },
   {
    "word": "at",
-   "start": 75.101,
-   "end": 75.268
+   "start": 77.346,
+   "end": 77.509
   },
   {
    "word": "you.",
-   "start": 75.282,
-   "end": 75.533
+   "start": 77.524,
+   "end": 77.769
   },
   {
    "word": "You're",
-   "start": 75.755,
-   "end": 76.044
+   "start": 77.99,
+   "end": 78.325
   },
   {
    "word": "the",
-   "start": 76.069,
-   "end": 76.25
+   "start": 78.354,
+   "end": 78.563
   },
   {
    "word": "nice",
-   "start": 76.265,
-   "end": 76.482
+   "start": 78.581,
+   "end": 78.832
   },
   {
    "word": "one.",
-   "start": 76.501,
-   "end": 76.717
+   "start": 78.854,
+   "end": 79.105
   },
   {
    "word": "And",
-   "start": 76.736,
-   "end": 76.917
+   "start": 79.127,
+   "end": 79.336
   },
   {
    "word": "your",
-   "start": 76.933,
-   "end": 77.149
+   "start": 79.354,
+   "end": 79.605
   },
   {
    "word": "number",
-   "start": 77.168,
-   "end": 77.457
+   "start": 79.627,
+   "end": 79.961
   },
   {
    "word": "is",
-   "start": 77.482,
-   "end": 77.626
+   "start": 79.99,
+   "end": 80.158
   },
   {
    "word": "three.",
-   "start": 77.639,
-   "end": 77.928
+   "start": 80.172,
+   "end": 80.507
   },
   {
    "word": "So",
-   "start": 78.153,
-   "end": 78.301
+   "start": 80.736,
+   "end": 80.902
   },
   {
    "word": "who",
-   "start": 78.314,
-   "end": 78.498
+   "start": 80.917,
+   "end": 81.125
   },
   {
    "word": "here",
-   "start": 78.514,
-   "end": 78.736
+   "start": 81.143,
+   "end": 81.392
   },
   {
    "word": "hates",
-   "start": 78.755,
-   "end": 79.014
+   "start": 81.414,
+   "end": 81.705
   },
   {
    "word": "you?",
-   "start": 79.036,
-   "end": 79.258
+   "start": 81.73,
+   "end": 81.979
   },
   {
    "word": "Mike,",
-   "start": 79.477,
-   "end": 79.774
+   "start": 82.201,
+   "end": 82.497
   },
   {
    "word": "from",
-   "start": 79.8,
-   "end": 80.055
+   "start": 82.523,
+   "end": 82.776
   },
   {
    "word": "accounting,",
-   "start": 80.077,
-   "end": 80.629
+   "start": 82.798,
+   "end": 83.348
   },
   {
    "word": "won't",
-   "start": 80.677,
-   "end": 80.974
+   "start": 83.395,
+   "end": 83.691
   },
   {
    "word": "look",
-   "start": 81.0,
-   "end": 81.254
+   "start": 83.717,
+   "end": 83.971
   },
   {
    "word": "at",
-   "start": 81.277,
-   "end": 81.446
+   "start": 83.993,
+   "end": 84.162
   },
   {
    "word": "you.",
-   "start": 81.461,
-   "end": 81.716
+   "start": 84.176,
+   "end": 84.43
   },
   {
    "word": "Last",
-   "start": 81.938,
-   "end": 82.238
+   "start": 84.652,
+   "end": 84.937
   },
   {
    "word": "year,",
-   "start": 82.264,
-   "end": 82.615
+   "start": 84.961,
+   "end": 85.293
   },
   {
    "word": "Mike",
-   "start": 82.645,
-   "end": 82.946
+   "start": 85.322,
+   "end": 85.607
   },
   {
    "word": "pitched",
-   "start": 82.972,
-   "end": 83.422
+   "start": 85.631,
+   "end": 86.058
   },
   {
    "word": "an",
-   "start": 83.462,
-   "end": 83.662
+   "start": 86.095,
+   "end": 86.285
   },
   {
    "word": "idea.",
-   "start": 83.679,
-   "end": 84.03
+   "start": 86.301,
+   "end": 86.633
   },
   {
    "word": "You",
-   "start": 84.06,
-   "end": 84.311
+   "start": 86.662,
+   "end": 86.899
   },
   {
    "word": "presented",
-   "start": 84.332,
-   "end": 84.883
+   "start": 86.92,
+   "end": 87.441
   },
   {
    "word": "it.",
-   "start": 84.931,
-   "end": 85.181
+   "start": 87.487,
+   "end": 87.724
   },
   {
    "word": "As",
-   "start": 85.203,
-   "end": 85.403
+   "start": 87.745,
+   "end": 87.934
   },
   {
    "word": "yours.",
-   "start": 85.421,
-   "end": 85.821
+   "start": 87.951,
+   "end": 88.33
   },
   {
    "word": "You",
-   "start": 86.056,
-   "end": 86.303
+   "start": 88.563,
+   "end": 88.742
   },
   {
    "word": "got",
-   "start": 86.324,
-   "end": 86.571
+   "start": 88.757,
+   "end": 88.936
   },
   {
    "word": "promoted.",
-   "start": 86.593,
-   "end": 87.136
+   "start": 88.952,
+   "end": 89.345
   },
   {
    "word": "He",
-   "start": 87.183,
-   "end": 87.381
+   "start": 89.379,
+   "end": 89.522
   },
   {
    "word": "didn't.",
-   "start": 87.398,
-   "end": 87.842
+   "start": 89.534,
+   "end": 89.856
   },
   {
    "word": "So",
-   "start": 88.081,
-   "end": 88.224
+   "start": 90.084,
+   "end": 90.257
   },
   {
    "word": "you",
-   "start": 88.236,
-   "end": 88.415
+   "start": 90.272,
+   "end": 90.489
   },
   {
    "word": "finally",
-   "start": 88.43,
-   "end": 88.752
+   "start": 90.508,
+   "end": 90.898
   },
   {
    "word": "say",
-   "start": 88.78,
-   "end": 88.958
+   "start": 90.932,
+   "end": 91.149
   },
   {
    "word": "it.",
-   "start": 88.974,
-   "end": 89.152
+   "start": 91.167,
+   "end": 91.384
   },
   {
    "word": "It",
-   "start": 89.368,
-   "end": 89.567
+   "start": 91.603,
+   "end": 91.797
   },
   {
    "word": "was",
-   "start": 89.585,
-   "end": 89.834
+   "start": 91.814,
+   "end": 92.056
   },
   {
    "word": "your",
-   "start": 89.856,
-   "end": 90.155
+   "start": 92.077,
+   "end": 92.368
   },
   {
    "word": "idea.",
-   "start": 90.181,
-   "end": 90.53
+   "start": 92.393,
+   "end": 92.732
   },
   {
    "word": "I'm",
-   "start": 90.56,
-   "end": 90.81
+   "start": 92.761,
+   "end": 93.004
   },
   {
    "word": "sorry.",
-   "start": 90.831,
-   "end": 91.23
+   "start": 93.025,
+   "end": 93.412
   },
   {
    "word": "He",
-   "start": 91.465,
-   "end": 91.609
+   "start": 93.646,
+   "end": 93.797
   },
   {
    "word": "stares",
-   "start": 91.621,
-   "end": 91.908
+   "start": 93.81,
+   "end": 94.112
   },
   {
    "word": "at",
-   "start": 91.933,
-   "end": 92.077
+   "start": 94.139,
+   "end": 94.29
   },
   {
    "word": "you",
-   "start": 92.089,
-   "end": 92.268
+   "start": 94.303,
+   "end": 94.492
   },
   {
    "word": "for",
-   "start": 92.284,
-   "end": 92.463
+   "start": 94.508,
+   "end": 94.697
   },
   {
    "word": "a",
-   "start": 92.479,
-   "end": 92.587
+   "start": 94.713,
+   "end": 94.827
   },
   {
    "word": "long",
-   "start": 92.596,
-   "end": 92.811
+   "start": 94.836,
+   "end": 95.063
   },
   {
    "word": "time.",
-   "start": 92.83,
-   "end": 93.081
+   "start": 95.083,
+   "end": 95.347
   },
   {
    "word": "Thanks.",
-   "start": 93.303,
-   "end": 93.888
+   "start": 95.57,
+   "end": 95.929
   },
   {
    "word": "Then",
-   "start": 94.139,
-   "end": 94.449
+   "start": 96.16,
+   "end": 96.426
   },
   {
    "word": "your",
-   "start": 94.476,
-   "end": 94.785
+   "start": 96.45,
+   "end": 96.716
   },
   {
    "word": "number",
-   "start": 94.812,
-   "end": 95.225
+   "start": 96.739,
+   "end": 97.094
   },
   {
    "word": "flips.",
-   "start": 95.261,
-   "end": 95.674
+   "start": 97.125,
+   "end": 97.48
   },
   {
    "word": "Three.",
-   "start": 95.71,
-   "end": 96.123
+   "start": 97.511,
+   "end": 97.867
   },
   {
    "word": "Two.",
-   "start": 96.159,
-   "end": 96.469
+   "start": 97.897,
+   "end": 98.164
   },
   {
    "word": "One",
-   "start": 96.696,
-   "end": 96.968
+   "start": 98.387,
+   "end": 98.605
   },
   {
    "word": "down.",
-   "start": 96.992,
-   "end": 97.373
+   "start": 98.624,
+   "end": 98.93
   },
   {
    "word": "Two",
-   "start": 97.406,
-   "end": 97.678
+   "start": 98.956,
+   "end": 99.174
   },
   {
    "word": "to",
-   "start": 97.702,
-   "end": 97.919
+   "start": 99.193,
+   "end": 99.368
   },
   {
    "word": "go.",
-   "start": 97.938,
-   "end": 98.21
+   "start": 99.383,
+   "end": 99.601
   },
   {
    "word": "At",
-   "start": 98.434,
-   "end": 98.599
+   "start": 99.82,
+   "end": 100.011
   },
   {
    "word": "lunch,",
-   "start": 98.613,
-   "end": 98.942
+   "start": 100.028,
+   "end": 100.411
   },
   {
    "word": "you",
-   "start": 98.971,
-   "end": 99.176
+   "start": 100.444,
+   "end": 100.683
   },
   {
    "word": "find",
-   "start": 99.194,
-   "end": 99.441
+   "start": 100.704,
+   "end": 100.991
   },
   {
    "word": "out",
-   "start": 99.463,
-   "end": 99.668
+   "start": 101.016,
+   "end": 101.256
   },
   {
    "word": "why",
-   "start": 99.686,
-   "end": 99.892
+   "start": 101.276,
+   "end": 101.516
   },
   {
    "word": "the",
-   "start": 99.91,
-   "end": 100.116
+   "start": 101.536,
+   "end": 101.776
   },
   {
    "word": "cookie",
-   "start": 100.133,
-   "end": 100.463
+   "start": 101.797,
+   "end": 102.179
   },
   {
    "word": "lady",
-   "start": 100.491,
-   "end": 100.738
+   "start": 102.213,
+   "end": 102.5
   },
   {
    "word": "has",
-   "start": 100.76,
-   "end": 100.965
+   "start": 102.525,
+   "end": 102.764
   },
   {
    "word": "forty",
-   "start": 100.983,
-   "end": 101.271
+   "start": 102.785,
+   "end": 103.12
   },
   {
    "word": "seven.",
-   "start": 101.296,
-   "end": 101.625
+   "start": 103.149,
+   "end": 103.532
   },
   {
    "word": "She",
-   "start": 101.854,
-   "end": 102.044
+   "start": 103.765,
+   "end": 103.981
   },
   {
    "word": "runs",
-   "start": 102.061,
-   "end": 102.289
+   "start": 104.0,
+   "end": 104.259
   },
   {
    "word": "the",
-   "start": 102.308,
-   "end": 102.499
+   "start": 104.282,
+   "end": 104.498
   },
   {
    "word": "neighborhood",
-   "start": 102.515,
-   "end": 103.047
+   "start": 104.517,
+   "end": 105.122
   },
   {
    "word": "association.",
-   "start": 103.094,
-   "end": 103.626
+   "start": 105.175,
+   "end": 105.78
   },
   {
    "word": "Your",
-   "start": 103.872,
-   "end": 104.107
+   "start": 106.033,
+   "end": 106.246
   },
   {
    "word": "grass",
-   "start": 104.127,
-   "end": 104.4
+   "start": 106.264,
+   "end": 106.513
   },
   {
    "word": "is",
-   "start": 104.424,
-   "end": 104.581
+   "start": 106.534,
+   "end": 106.676
   },
   {
    "word": "too",
-   "start": 104.594,
-   "end": 104.79
+   "start": 106.688,
+   "end": 106.866
   },
   {
    "word": "tall.",
-   "start": 104.807,
-   "end": 105.08
+   "start": 106.881,
+   "end": 107.129
   },
   {
    "word": "But",
-   "start": 105.304,
-   "end": 105.487
+   "start": 107.351,
+   "end": 107.535
   },
   {
    "word": "who",
-   "start": 105.502,
-   "end": 105.685
+   "start": 107.551,
+   "end": 107.735
   },
   {
    "word": "else",
-   "start": 105.701,
-   "end": 105.92
+   "start": 107.751,
+   "end": 107.972
   },
   {
    "word": "hates",
-   "start": 105.939,
-   "end": 106.195
+   "start": 107.992,
+   "end": 108.249
   },
   {
    "word": "you?",
-   "start": 106.217,
-   "end": 106.436
+   "start": 108.272,
+   "end": 108.493
   },
   {
    "word": "Your",
-   "start": 106.655,
-   "end": 106.992
+   "start": 108.712,
+   "end": 108.975
   },
   {
    "word": "mom.",
-   "start": 107.021,
-   "end": 107.359
+   "start": 108.997,
+   "end": 109.26
   },
   {
    "word": "Your",
-   "start": 107.388,
-   "end": 107.725
+   "start": 109.283,
+   "end": 109.545
   },
   {
    "word": "sister.",
-   "start": 107.754,
-   "end": 108.26
+   "start": 109.568,
+   "end": 109.962
   },
   {
    "word": "Your",
-   "start": 108.304,
-   "end": 108.641
+   "start": 109.996,
+   "end": 110.259
   },
   {
    "word": "best",
-   "start": 108.671,
-   "end": 109.008
+   "start": 110.282,
+   "end": 110.544
   },
   {
    "word": "friend,",
-   "start": 109.037,
-   "end": 109.543
+   "start": 110.567,
+   "end": 110.961
   },
   {
    "word": "Sam.",
-   "start": 109.587,
-   "end": 109.924
+   "start": 110.995,
+   "end": 111.258
   },
   {
    "word": "Your",
-   "start": 109.953,
-   "end": 110.29
+   "start": 111.281,
+   "end": 111.543
   },
   {
    "word": "ex.",
-   "start": 110.32,
-   "end": 110.601
+   "start": 111.566,
+   "end": 111.785
   },
   {
    "word": "You",
-   "start": 110.825,
-   "end": 111.018
+   "start": 112.004,
+   "end": 112.2
   },
   {
    "word": "and",
-   "start": 111.034,
-   "end": 111.227
+   "start": 112.217,
+   "end": 112.413
   },
   {
    "word": "Jordan",
-   "start": 111.244,
-   "end": 111.552
+   "start": 112.43,
+   "end": 112.743
   },
   {
    "word": "dated",
-   "start": 111.579,
-   "end": 111.849
+   "start": 112.77,
+   "end": 113.045
   },
   {
    "word": "for",
-   "start": 111.872,
-   "end": 112.065
+   "start": 113.069,
+   "end": 113.264
   },
   {
    "word": "two",
-   "start": 112.082,
-   "end": 112.274
+   "start": 113.281,
+   "end": 113.477
   },
   {
    "word": "years.",
-   "start": 112.291,
-   "end": 112.599
+   "start": 113.494,
+   "end": 113.808
   },
   {
    "word": "Then",
-   "start": 112.826,
-   "end": 113.073
+   "start": 114.035,
+   "end": 114.256
   },
   {
    "word": "one",
-   "start": 113.095,
-   "end": 113.301
+   "start": 114.276,
+   "end": 114.46
   },
   {
    "word": "night,",
-   "start": 113.319,
-   "end": 113.648
+   "start": 114.476,
+   "end": 114.771
   },
   {
    "word": "you",
-   "start": 113.677,
-   "end": 113.883
+   "start": 114.797,
+   "end": 114.981
   },
   {
    "word": "just",
-   "start": 113.901,
-   "end": 114.148
-  },
-  {
-   "word": "vanished.",
-   "start": 114.169,
-   "end": 114.623
-  },
-  {
-   "word": "So",
-   "start": 114.862,
-   "end": 115.015
-  },
-  {
-   "word": "you",
-   "start": 115.028,
+   "start": 114.997,
    "end": 115.219
   },
   {
+   "word": "vanished.",
+   "start": 115.238,
+   "end": 115.644
+  },
+  {
+   "word": "So",
+   "start": 115.879,
+   "end": 116.056
+  },
+  {
+   "word": "you",
+   "start": 116.071,
+   "end": 116.292
+  },
+  {
    "word": "call,",
-   "start": 115.235,
-   "end": 115.502
+   "start": 116.311,
+   "end": 116.62
   },
   {
    "word": "for",
-   "start": 115.525,
-   "end": 115.716
+   "start": 116.647,
+   "end": 116.868
   },
   {
    "word": "the",
-   "start": 115.733,
-   "end": 115.924
+   "start": 116.887,
+   "end": 117.108
   },
   {
    "word": "first",
-   "start": 115.94,
-   "end": 116.207
+   "start": 117.127,
+   "end": 117.437
   },
   {
    "word": "time",
-   "start": 116.23,
-   "end": 116.459
+   "start": 117.464,
+   "end": 117.729
   },
   {
    "word": "in",
-   "start": 116.479,
-   "end": 116.632
+   "start": 117.752,
+   "end": 117.928
   },
   {
    "word": "three",
-   "start": 116.645,
-   "end": 116.912
+   "start": 117.944,
+   "end": 118.253
   },
   {
    "word": "years.",
-   "start": 116.935,
-   "end": 117.24
+   "start": 118.28,
+   "end": 118.633
   },
   {
    "word": "Jordan.",
-   "start": 117.467,
-   "end": 118.042
+   "start": 118.864,
+   "end": 119.251
   },
   {
    "word": "It's",
-   "start": 118.092,
-   "end": 118.475
+   "start": 119.284,
+   "end": 119.542
   },
   {
    "word": "me.",
-   "start": 118.508,
-   "end": 118.827
+   "start": 119.564,
+   "end": 119.779
   },
   {
    "word": "Silence.",
-   "start": 119.055,
-   "end": 119.543
+   "start": 119.998,
+   "end": 120.63
   },
   {
    "word": "Three",
-   "start": 120.405,
-   "end": 120.753
+   "start": 121.348,
+   "end": 121.65
   },
   {
    "word": "years.",
-   "start": 120.783,
-   "end": 121.181
+   "start": 121.677,
+   "end": 122.022
   },
   {
    "word": "And",
-   "start": 121.216,
-   "end": 121.464
+   "start": 122.052,
+   "end": 122.268
   },
   {
    "word": "you",
-   "start": 121.486,
-   "end": 121.735
+   "start": 122.287,
+   "end": 122.503
   },
   {
    "word": "call",
-   "start": 121.756,
-   "end": 122.055
+   "start": 122.522,
+   "end": 122.781
   },
   {
    "word": "NOW?",
-   "start": 122.081,
-   "end": 122.379
+   "start": 122.803,
+   "end": 123.062
   },
   {
    "word": "You",
-   "start": 122.605,
-   "end": 122.778
+   "start": 123.285,
+   "end": 123.461
   },
   {
    "word": "tell",
-   "start": 122.794,
-   "end": 123.002
+   "start": 123.477,
+   "end": 123.688
   },
   {
    "word": "the",
-   "start": 123.02,
-   "end": 123.193
+   "start": 123.707,
+   "end": 123.883
   },
   {
    "word": "truth.",
-   "start": 123.208,
-   "end": 123.486
+   "start": 123.898,
+   "end": 124.18
   },
   {
    "word": "I",
-   "start": 123.71,
-   "end": 123.869
+   "start": 124.405,
+   "end": 124.558
   },
   {
    "word": "was",
-   "start": 123.883,
-   "end": 124.147
+   "start": 124.572,
+   "end": 124.827
   },
   {
    "word": "scared.",
-   "start": 124.17,
-   "end": 124.647
+   "start": 124.849,
+   "end": 125.309
   },
   {
    "word": "I'm",
-   "start": 124.688,
-   "end": 124.953
+   "start": 125.349,
+   "end": 125.605
   },
   {
    "word": "sorry.",
-   "start": 124.976,
-   "end": 125.399
+   "start": 125.627,
+   "end": 126.035
   },
   {
    "word": "Jordan",
-   "start": 125.636,
-   "end": 125.987
+   "start": 126.271,
+   "end": 126.582
   },
   {
    "word": "hangs",
-   "start": 126.018,
-   "end": 126.326
+   "start": 126.609,
+   "end": 126.881
   },
   {
    "word": "up.",
-   "start": 126.352,
-   "end": 126.572
+   "start": 126.905,
+   "end": 127.099
   },
   {
    "word": "You",
-   "start": 126.836,
-   "end": 127.07
+   "start": 127.471,
+   "end": 127.698
   },
   {
    "word": "look",
-   "start": 127.091,
-   "end": 127.372
+   "start": 127.717,
+   "end": 127.989
   },
   {
    "word": "up.",
-   "start": 127.396,
-   "end": 127.631
+   "start": 128.013,
+   "end": 128.239
   },
   {
    "word": "Still",
-   "start": 127.651,
-   "end": 127.979
+   "start": 128.259,
+   "end": 128.576
   },
   {
    "word": "two.",
-   "start": 128.007,
-   "end": 128.289
+   "start": 128.604,
+   "end": 128.875
   },
   {
    "word": "Some",
-   "start": 128.513,
-   "end": 128.775
+   "start": 129.099,
+   "end": 129.358
   },
   {
    "word": "people",
-   "start": 128.798,
-   "end": 129.148
+   "start": 129.38,
+   "end": 129.725
   },
   {
    "word": "don't",
-   "start": 129.178,
-   "end": 129.484
+   "start": 129.755,
+   "end": 130.057
   },
   {
    "word": "forgive.",
-   "start": 129.511,
-   "end": 129.948
+   "start": 130.083,
+   "end": 130.514
   },
   {
    "word": "But",
-   "start": 129.986,
-   "end": 130.205
+   "start": 130.552,
+   "end": 130.767
   },
   {
    "word": "that",
-   "start": 130.224,
-   "end": 130.486
+   "start": 130.786,
+   "end": 131.044
   },
   {
    "word": "still",
-   "start": 130.509,
-   "end": 130.815
+   "start": 131.067,
+   "end": 131.369
   },
   {
    "word": "leaves",
-   "start": 130.842,
-   "end": 131.191
+   "start": 131.395,
+   "end": 131.74
   },
   {
    "word": "one",
-   "start": 131.222,
-   "end": 131.44
+   "start": 131.77,
+   "end": 131.985
   },
   {
    "word": "more.",
-   "start": 131.459,
-   "end": 131.765
+   "start": 132.004,
+   "end": 132.306
   },
   {
    "word": "That",
-   "start": 131.992,
-   "end": 132.25
+   "start": 132.532,
+   "end": 132.792
   },
   {
    "word": "night,",
-   "start": 132.272,
-   "end": 132.616
+   "start": 132.815,
+   "end": 133.162
   },
   {
    "word": "your",
-   "start": 132.646,
-   "end": 132.904
+   "start": 133.192,
+   "end": 133.452
   },
   {
    "word": "best",
-   "start": 132.926,
-   "end": 133.184
+   "start": 133.475,
+   "end": 133.735
   },
   {
    "word": "friend",
-   "start": 133.206,
-   "end": 133.55
+   "start": 133.757,
+   "end": 134.104
   },
   {
    "word": "Sam",
-   "start": 133.58,
-   "end": 133.795
+   "start": 134.134,
+   "end": 134.351
   },
   {
    "word": "comes",
-   "start": 133.813,
-   "end": 134.114
+   "start": 134.37,
+   "end": 134.674
   },
   {
    "word": "over.",
-   "start": 134.14,
-   "end": 134.441
+   "start": 134.7,
+   "end": 135.004
   },
   {
    "word": "You",
-   "start": 134.667,
-   "end": 134.886
+   "start": 135.23,
+   "end": 135.438
   },
   {
    "word": "can't",
-   "start": 134.905,
-   "end": 135.211
+   "start": 135.456,
+   "end": 135.747
   },
   {
    "word": "take",
-   "start": 135.238,
-   "end": 135.501
+   "start": 135.773,
+   "end": 136.022
   },
   {
    "word": "it",
-   "start": 135.523,
-   "end": 135.699
+   "start": 136.044,
+   "end": 136.211
   },
   {
    "word": "anymore.",
-   "start": 135.714,
-   "end": 136.152
+   "start": 136.225,
+   "end": 136.641
   },
   {
    "word": "You",
-   "start": 136.19,
-   "end": 136.408
+   "start": 136.677,
+   "end": 136.886
   },
   {
    "word": "ask.",
-   "start": 136.428,
-   "end": 136.69
+   "start": 136.904,
+   "end": 137.153
   },
   {
    "word": "Be",
-   "start": 136.913,
-   "end": 137.113
+   "start": 137.375,
+   "end": 137.529
   },
   {
    "word": "honest.",
-   "start": 137.131,
-   "end": 137.581
+   "start": 137.542,
+   "end": 137.888
   },
   {
    "word": "Is",
-   "start": 137.62,
-   "end": 137.821
+   "start": 137.918,
+   "end": 138.072
   },
   {
    "word": "it",
-   "start": 137.838,
-   "end": 138.038
+   "start": 138.085,
+   "end": 138.239
   },
   {
    "word": "you?",
-   "start": 138.056,
-   "end": 138.356
+   "start": 138.252,
+   "end": 138.483
   },
   {
    "word": "Sam",
-   "start": 138.582,
-   "end": 138.803
+   "start": 138.703,
+   "end": 139.072
   },
   {
    "word": "laughs.",
-   "start": 138.823,
-   "end": 139.221
+   "start": 139.104,
+   "end": 139.767
   },
   {
    "word": "Never.",
-   "start": 139.456,
-   "end": 139.932
+   "start": 140.025,
+   "end": 140.466
   },
   {
    "word": "Not",
-   "start": 139.974,
-   "end": 140.271
+   "start": 140.504,
+   "end": 140.78
   },
   {
    "word": "even",
-   "start": 140.297,
-   "end": 140.654
+   "start": 140.803,
+   "end": 141.134
   },
   {
    "word": "once.",
-   "start": 140.685,
-   "end": 141.102
+   "start": 141.163,
+   "end": 141.548
   },
   {
    "word": "And",
-   "start": 141.338,
-   "end": 141.536
+   "start": 141.782,
+   "end": 142.001
   },
   {
    "word": "you",
-   "start": 141.554,
-   "end": 141.752
+   "start": 142.02,
+   "end": 142.239
   },
   {
    "word": "believe",
-   "start": 141.769,
-   "end": 142.126
+   "start": 142.258,
+   "end": 142.652
   },
   {
    "word": "it.",
-   "start": 142.157,
-   "end": 142.356
+   "start": 142.686,
+   "end": 142.905
   },
   {
    "word": "Sam",
-   "start": 142.373,
-   "end": 142.571
+   "start": 142.924,
+   "end": 143.143
   },
   {
    "word": "has",
-   "start": 142.589,
-   "end": 142.787
+   "start": 143.162,
+   "end": 143.381
   },
   {
    "word": "never",
-   "start": 142.804,
-   "end": 143.082
+   "start": 143.4,
+   "end": 143.707
   },
   {
    "word": "lied",
-   "start": 143.106,
-   "end": 143.344
+   "start": 143.733,
+   "end": 143.996
   },
   {
    "word": "to",
-   "start": 143.365,
-   "end": 143.523
+   "start": 144.019,
+   "end": 144.194
   },
   {
    "word": "you.",
-   "start": 143.537,
-   "end": 143.775
+   "start": 144.209,
+   "end": 144.472
   },
   {
    "word": "So",
-   "start": 143.996,
-   "end": 144.161
+   "start": 144.695,
+   "end": 144.87
   },
   {
    "word": "who",
-   "start": 144.176,
-   "end": 144.383
+   "start": 144.885,
+   "end": 145.104
   },
   {
    "word": "is",
-   "start": 144.401,
-   "end": 144.566
+   "start": 145.123,
+   "end": 145.299
   },
   {
    "word": "it?",
-   "start": 144.58,
-   "end": 144.787
+   "start": 145.314,
+   "end": 145.533
   },
   {
    "word": "You've",
-   "start": 144.805,
-   "end": 145.136
+   "start": 145.552,
+   "end": 145.902
   },
   {
    "word": "checked",
-   "start": 145.165,
-   "end": 145.537
+   "start": 145.933,
+   "end": 146.327
   },
   {
    "word": "everyone.",
-   "start": 145.569,
-   "end": 146.024
+   "start": 146.361,
+   "end": 146.843
   },
   {
    "word": "Almost",
-   "start": 146.264,
-   "end": 146.636
+   "start": 147.085,
+   "end": 147.537
   },
   {
    "word": "everyone.",
-   "start": 146.669,
-   "end": 147.18
+   "start": 147.576,
+   "end": 148.197
   },
   {
    "word": "At",
-   "start": 147.464,
-   "end": 147.603
+   "start": 148.451,
+   "end": 148.601
   },
   {
    "word": "midnight,",
-   "start": 147.616,
-   "end": 147.999
+   "start": 148.614,
+   "end": 149.028
   },
   {
    "word": "you",
-   "start": 148.032,
-   "end": 148.207
+   "start": 149.064,
+   "end": 149.251
   },
   {
    "word": "brush",
-   "start": 148.222,
-   "end": 148.466
+   "start": 149.268,
+   "end": 149.531
   },
   {
    "word": "your",
-   "start": 148.487,
-   "end": 148.696
+   "start": 149.554,
+   "end": 149.779
   },
   {
    "word": "teeth",
-   "start": 148.714,
-   "end": 148.958
+   "start": 149.799,
+   "end": 150.062
   },
   {
    "word": "and",
-   "start": 148.979,
-   "end": 149.154
+   "start": 150.085,
+   "end": 150.272
   },
   {
    "word": "look",
-   "start": 149.169,
-   "end": 149.378
+   "start": 150.289,
+   "end": 150.514
   },
   {
    "word": "in",
-   "start": 149.396,
-   "end": 149.536
+   "start": 150.534,
+   "end": 150.684
   },
   {
    "word": "the",
-   "start": 149.548,
-   "end": 149.722
+   "start": 150.697,
+   "end": 150.885
   },
   {
    "word": "mirror.",
-   "start": 149.737,
-   "end": 150.051
+   "start": 150.901,
+   "end": 151.24
   },
   {
    "word": "And",
-   "start": 150.278,
-   "end": 150.465
+   "start": 151.469,
+   "end": 151.674
   },
   {
    "word": "you",
-   "start": 150.481,
-   "end": 150.668
+   "start": 151.692,
+   "end": 151.897
   },
   {
    "word": "start",
-   "start": 150.684,
-   "end": 150.945
+   "start": 151.915,
+   "end": 152.203
   },
   {
    "word": "listing",
-   "start": 150.968,
-   "end": 151.304
+   "start": 152.228,
+   "end": 152.597
   },
   {
    "word": "everything",
-   "start": 151.333,
-   "end": 151.781
+   "start": 152.629,
+   "end": 153.122
   },
   {
    "word": "you",
-   "start": 151.82,
-   "end": 152.007
+   "start": 153.165,
+   "end": 153.37
   },
   {
    "word": "hate",
-   "start": 152.023,
-   "end": 152.247
+   "start": 153.388,
+   "end": 153.634
   },
   {
    "word": "about",
-   "start": 152.267,
-   "end": 152.528
+   "start": 153.656,
+   "end": 153.943
   },
   {
    "word": "the",
-   "start": 152.551,
-   "end": 152.738
+   "start": 153.968,
+   "end": 154.173
   },
   {
    "word": "person",
-   "start": 152.754,
-   "end": 153.053
+   "start": 154.191,
+   "end": 154.519
   },
   {
    "word": "staring",
-   "start": 153.079,
-   "end": 153.415
+   "start": 154.548,
+   "end": 154.918
   },
   {
    "word": "back.",
-   "start": 153.444,
-   "end": 153.705
+   "start": 154.95,
+   "end": 155.237
   },
   {
    "word": "Not",
-   "start": 153.928,
-   "end": 154.158
+   "start": 155.462,
+   "end": 155.705
   },
   {
    "word": "smart",
-   "start": 154.178,
-   "end": 154.501
+   "start": 155.726,
+   "end": 156.065
   },
   {
    "word": "enough.",
-   "start": 154.529,
-   "end": 154.943
+   "start": 156.095,
+   "end": 156.532
   },
   {
    "word": "Not",
-   "start": 154.979,
-   "end": 155.209
+   "start": 156.57,
+   "end": 156.812
   },
   {
    "word": "brave",
-   "start": 155.229,
-   "end": 155.552
+   "start": 156.833,
+   "end": 157.173
   },
   {
    "word": "enough.",
-   "start": 155.58,
-   "end": 155.994
+   "start": 157.202,
+   "end": 157.639
   },
   {
    "word": "And",
-   "start": 156.23,
-   "end": 156.411
+   "start": 157.877,
+   "end": 158.088
   },
   {
    "word": "it",
-   "start": 156.427,
-   "end": 156.572
+   "start": 158.107,
+   "end": 158.275
   },
   {
    "word": "hits",
-   "start": 156.584,
-   "end": 156.802
+   "start": 158.29,
+   "end": 158.544
   },
   {
    "word": "you.",
-   "start": 156.821,
-   "end": 157.038
+   "start": 158.566,
+   "end": 158.819
   },
   {
    "word": "The",
-   "start": 157.43,
-   "end": 157.64
+   "start": 159.077,
+   "end": 159.319
   },
   {
    "word": "third",
-   "start": 157.659,
-   "end": 157.953
+   "start": 159.34,
+   "end": 159.678
   },
   {
    "word": "person",
-   "start": 157.979,
-   "end": 158.315
+   "start": 159.708,
+   "end": 160.094
   },
   {
    "word": "who",
-   "start": 158.344,
-   "end": 158.555
+   "start": 160.128,
+   "end": 160.37
   },
   {
    "word": "secretly",
-   "start": 158.573,
-   "end": 158.994
+   "start": 160.391,
+   "end": 160.874
   },
   {
    "word": "hates",
-   "start": 159.03,
-   "end": 159.325
+   "start": 160.916,
+   "end": 161.255
   },
   {
    "word": "you,",
-   "start": 159.35,
-   "end": 159.603
+   "start": 161.284,
+   "end": 161.574
   },
   {
    "word": "is",
-   "start": 159.625,
-   "end": 159.793
+   "start": 161.599,
+   "end": 161.793
   },
   {
    "word": "you.",
-   "start": 159.808,
-   "end": 160.06
+   "start": 161.81,
+   "end": 162.1
   },
   {
    "word": "So",
-   "start": 160.282,
-   "end": 160.432
+   "start": 162.325,
+   "end": 162.475
   },
   {
    "word": "you",
-   "start": 160.445,
-   "end": 160.632
+   "start": 162.488,
+   "end": 162.675
   },
   {
    "word": "say",
-   "start": 160.649,
-   "end": 160.836
+   "start": 162.692,
+   "end": 162.879
   },
   {
    "word": "the",
-   "start": 160.852,
-   "end": 161.04
+   "start": 162.896,
+   "end": 163.083
   },
   {
    "word": "only",
-   "start": 161.056,
-   "end": 161.281
+   "start": 163.099,
+   "end": 163.324
   },
   {
    "word": "thing",
-   "start": 161.3,
-   "end": 161.563
+   "start": 163.344,
+   "end": 163.606
   },
   {
    "word": "that's",
-   "start": 161.585,
-   "end": 161.885
+   "start": 163.629,
+   "end": 163.929
   },
   {
    "word": "worked",
-   "start": 161.911,
-   "end": 162.211
+   "start": 163.955,
+   "end": 164.255
   },
   {
    "word": "today.",
-   "start": 162.237,
-   "end": 162.537
+   "start": 164.281,
+   "end": 164.581
   },
   {
    "word": "I'm",
-   "start": 162.763,
-   "end": 162.998
+   "start": 164.807,
+   "end": 165.015
   },
   {
    "word": "sorry.",
-   "start": 163.018,
-   "end": 163.393
+   "start": 165.033,
+   "end": 165.366
   },
   {
    "word": "And",
-   "start": 163.626,
-   "end": 163.906
+   "start": 165.595,
+   "end": 165.853
   },
   {
    "word": "the",
-   "start": 163.93,
-   "end": 164.21
+   "start": 165.875,
+   "end": 166.133
   },
   {
    "word": "number",
-   "start": 164.234,
-   "end": 164.682
+   "start": 166.156,
+   "end": 166.568
   },
   {
    "word": "drops.",
-   "start": 164.721,
-   "end": 165.168
+   "start": 166.604,
+   "end": 167.016
   },
   {
    "word": "Two.",
-   "start": 165.207,
-   "end": 165.543
+   "start": 167.052,
+   "end": 167.362
   },
   {
    "word": "One.",
-   "start": 165.572,
-   "end": 165.908
+   "start": 167.389,
+   "end": 167.698
   },
   {
    "word": "One",
-   "start": 166.137,
-   "end": 166.372
+   "start": 167.925,
+   "end": 168.105
   },
   {
    "word": "left.",
-   "start": 166.392,
-   "end": 166.721
+   "start": 168.121,
+   "end": 168.373
   },
   {
    "word": "Jordan.",
-   "start": 166.75,
-   "end": 167.172
+   "start": 168.395,
+   "end": 168.719
   },
   {
    "word": "And",
-   "start": 167.209,
-   "end": 167.444
+   "start": 168.747,
+   "end": 168.927
   },
   {
    "word": "you",
-   "start": 167.464,
-   "end": 167.699
+   "start": 168.943,
+   "end": 169.123
   },
   {
    "word": "can",
-   "start": 167.72,
-   "end": 167.955
+   "start": 169.139,
+   "end": 169.319
   },
   {
    "word": "live",
-   "start": 167.975,
-   "end": 168.257
+   "start": 169.334,
+   "end": 169.55
   },
   {
    "word": "with",
-   "start": 168.281,
-   "end": 168.563
+   "start": 169.569,
+   "end": 169.785
   },
   {
    "word": "that.",
-   "start": 168.588,
-   "end": 168.916
+   "start": 169.804,
+   "end": 170.056
   },
   {
    "word": "You",
-   "start": 169.145,
-   "end": 169.311
+   "start": 170.278,
+   "end": 170.482
   },
   {
    "word": "go",
-   "start": 169.325,
-   "end": 169.458
+   "start": 170.5,
+   "end": 170.663
   },
   {
    "word": "to",
-   "start": 169.47,
-   "end": 169.603
+   "start": 170.677,
+   "end": 170.84
   },
   {
    "word": "bed",
-   "start": 169.614,
-   "end": 169.78
+   "start": 170.855,
+   "end": 171.059
   },
   {
    "word": "lighter",
-   "start": 169.795,
-   "end": 170.093
+   "start": 171.076,
+   "end": 171.444
   },
   {
    "word": "than",
-   "start": 170.119,
-   "end": 170.318
+   "start": 171.476,
+   "end": 171.72
   },
   {
    "word": "you've",
-   "start": 170.336,
-   "end": 170.601
+   "start": 171.742,
+   "end": 172.068
   },
   {
    "word": "felt",
-   "start": 170.624,
-   "end": 170.824
+   "start": 172.097,
+   "end": 172.341
   },
   {
    "word": "in",
-   "start": 170.841,
-   "end": 170.974
+   "start": 172.363,
+   "end": 172.526
   },
   {
    "word": "years.",
-   "start": 170.985,
-   "end": 171.251
+   "start": 172.54,
+   "end": 172.867
   },
   {
    "word": "Then,",
-   "start": 171.474,
-   "end": 171.814
+   "start": 173.095,
+   "end": 173.466
   },
   {
    "word": "at",
-   "start": 171.844,
-   "end": 172.038
+   "start": 173.498,
+   "end": 173.71
   },
   {
    "word": "eleven",
-   "start": 172.055,
-   "end": 172.443
+   "start": 173.728,
+   "end": 174.152
   },
   {
    "word": "fifty",
-   "start": 172.477,
-   "end": 172.817
+   "start": 174.189,
+   "end": 174.56
   },
   {
    "word": "nine,",
-   "start": 172.846,
-   "end": 173.186
+   "start": 174.592,
+   "end": 174.963
   },
   {
    "word": "the",
-   "start": 173.416,
-   "end": 173.63
+   "start": 175.195,
+   "end": 175.432
   },
   {
    "word": "number",
-   "start": 173.649,
-   "end": 173.992
+   "start": 175.453,
+   "end": 175.833
   },
   {
    "word": "above",
-   "start": 174.021,
-   "end": 174.321
+   "start": 175.866,
+   "end": 176.199
   },
   {
    "word": "your",
-   "start": 174.347,
-   "end": 174.604
+   "start": 176.228,
+   "end": 176.512
   },
   {
    "word": "head",
-   "start": 174.627,
-   "end": 174.884
+   "start": 176.537,
+   "end": 176.822
   },
   {
    "word": "changes.",
-   "start": 174.906,
-   "end": 175.334
+   "start": 176.847,
+   "end": 177.322
   },
   {
    "word": "Two.",
-   "start": 175.372,
-   "end": 175.629
+   "start": 177.363,
+   "end": 177.648
   },
   {
    "word": "Someone",
-   "start": 175.851,
-   "end": 176.206
+   "start": 177.873,
+   "end": 178.316
   },
   {
    "word": "new",
-   "start": 176.237,
-   "end": 176.434
+   "start": 178.355,
+   "end": 178.601
   },
   {
    "word": "just",
-   "start": 176.451,
-   "end": 176.688
+   "start": 178.622,
+   "end": 178.918
   },
   {
    "word": "started",
-   "start": 176.709,
-   "end": 177.064
+   "start": 178.943,
+   "end": 179.386
   },
   {
    "word": "hating",
-   "start": 177.095,
-   "end": 177.41
+   "start": 179.425,
+   "end": 179.819
   },
   {
    "word": "you.",
-   "start": 177.438,
-   "end": 177.674
+   "start": 179.853,
+   "end": 180.148
   },
   {
    "word": "And",
-   "start": 177.895,
-   "end": 178.094
+   "start": 180.374,
+   "end": 180.577
   },
   {
    "word": "whoever",
-   "start": 178.111,
-   "end": 178.469
+   "start": 180.595,
+   "end": 180.961
   },
   {
    "word": "it",
-   "start": 178.5,
-   "end": 178.66
+   "start": 180.992,
+   "end": 181.155
   },
   {
    "word": "is,",
-   "start": 178.673,
-   "end": 178.872
+   "start": 181.169,
+   "end": 181.372
   },
   {
    "word": "just",
-   "start": 178.89,
-   "end": 179.128
+   "start": 181.39,
+   "end": 181.634
   },
   {
    "word": "knocked",
-   "start": 179.149,
-   "end": 179.507
+   "start": 181.655,
+   "end": 182.021
   },
   {
    "word": "on",
-   "start": 179.538,
-   "end": 179.697
+   "start": 182.053,
+   "end": 182.215
   },
   {
    "word": "your",
-   "start": 179.711,
-   "end": 179.95
+   "start": 182.229,
+   "end": 182.473
   },
   {
    "word": "front",
-   "start": 179.971,
-   "end": 180.249
+   "start": 182.495,
+   "end": 182.779
   },
   {
    "word": "door.",
-   "start": 180.273,
-   "end": 180.552
+   "start": 182.804,
+   "end": 183.088
   },
   {
    "word": "What",
-   "start": 180.776,
-   "end": 181.026
+   "start": 183.313,
+   "end": 183.542
   },
   {
    "word": "would",
-   "start": 181.048,
-   "end": 181.34
+   "start": 183.562,
+   "end": 183.83
   },
   {
    "word": "your",
-   "start": 181.366,
-   "end": 181.616
+   "start": 183.853,
+   "end": 184.082
   },
   {
    "word": "number",
-   "start": 181.638,
-   "end": 181.972
+   "start": 184.102,
+   "end": 184.408
   },
   {
    "word": "say?",
-   "start": 182.001,
-   "end": 182.251
+   "start": 184.434,
+   "end": 184.663
   },
   {
    "word": "Be",
-   "start": 182.273,
-   "end": 182.44
+   "start": 184.683,
+   "end": 184.836
   },
   {
    "word": "honest.",
-   "start": 182.454,
-   "end": 182.83
+   "start": 184.849,
+   "end": 185.193
   },
   {
    "word": "Tell",
-   "start": 182.862,
-   "end": 183.113
+   "start": 185.223,
+   "end": 185.452
   },
   {
    "word": "me",
-   "start": 183.134,
-   "end": 183.301
+   "start": 185.472,
+   "end": 185.625
   },
   {
    "word": "in",
-   "start": 183.316,
-   "end": 183.483
+   "start": 185.638,
+   "end": 185.791
   },
   {
    "word": "the",
-   "start": 183.497,
-   "end": 183.706
+   "start": 185.805,
+   "end": 185.996
   },
   {
    "word": "comments.",
-   "start": 183.724,
-   "end": 184.183
+   "start": 186.012,
+   "end": 186.432
   },
   {
    "word": "Want",
-   "start": 184.423,
-   "end": 184.709
+   "start": 186.669,
+   "end": 186.915
   },
   {
    "word": "to",
-   "start": 184.734,
-   "end": 184.925
+   "start": 186.937,
+   "end": 187.101
   },
   {
    "word": "know",
-   "start": 184.942,
-   "end": 185.228
+   "start": 187.115,
+   "end": 187.362
   },
   {
    "word": "who's",
-   "start": 185.253,
-   "end": 185.587
+   "start": 187.383,
+   "end": 187.67
   },
   {
    "word": "at",
-   "start": 185.616,
-   "end": 185.806
+   "start": 187.695,
+   "end": 187.86
   },
   {
    "word": "the",
-   "start": 185.823,
-   "end": 186.062
+   "start": 187.874,
+   "end": 188.079
   },
   {
    "word": "door?",
-   "start": 186.082,
-   "end": 186.416
+   "start": 188.097,
+   "end": 188.384
   },
   {
    "word": "Subscribe.",
-   "start": 186.445,
-   "end": 187.018
+   "start": 188.409,
+   "end": 188.902
   },
   {
    "word": "Part",
-   "start": 187.068,
-   "end": 187.354
+   "start": 188.945,
+   "end": 189.191
   },
   {
    "word": "two",
-   "start": 187.379,
-   "end": 187.617
+   "start": 189.213,
+   "end": 189.418
   },
   {
    "word": "is",
-   "start": 187.638,
-   "end": 187.829
+   "start": 189.436,
+   "end": 189.6
   },
   {
    "word": "coming.",
-   "start": 187.845,
-   "end": 188.275
+   "start": 189.614,
+   "end": 189.984
   }
  ]
 }

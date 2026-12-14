@@ -61,9 +61,11 @@ FEMALE_HAIR = ("long", "bun", "ponytail")
 ESPEAK_CAST = {"f": [("en-us+f3", 62), ("en-us+f4", 72), ("en-us+f2", 55)],
                "m": [("en-us+m2", 62), ("en-us+m1", 70), ("en-us+m4", 58), ("en-us+m7", 75)],
                "kid": [("en-us+m3", 95), ("en-us+f5", 90)]}
-ELEVEN_CAST = {"f": ["21m00Tcm4TlvDq8ikWAM", "EXAVITQu4vr4xnAQxEPg", "MF3mGyEYCl7XYWbV9V6O"],
-               "m": ["ErXwobaYiN019PkySvjV", "TxGEqnHWrfWFTfGW9XjX", "VR6AewLTigWG4xSOukaG", "yoZ06aMxZJJ28mfd3POQ"],
-               "kid": ["jBpfuIE2acCO8z3wKNLl", "MF3mGyEYCl7XYWbV9V6O"]}
+# ElevenLabs built-in ("default") voices: usable via the API on every plan, including free.
+# Voice Library voices need a paid plan. Override per storyboard with "voice": {"cast": {"m": [...], "f": [...]}}.
+ELEVEN_CAST = {"f": ["cgSgspJ2msm6clMCkdW9", "EXAVITQu4vr4xnSDxMaL", "FGY2WhTYpPnrIDTdsKH5"],   # Jessica, Sarah, Laura
+               "m": ["TX3LPaxmHKxFdv7VOQHJ", "IKne3meq5aSn9XLyUdCD", "nPczCjzI2devNBz1zQrb", "cjVigY5qzO86Huf0OWal"],  # Liam, Charlie, Brian, Eric
+               "kid": ["pFZP5JQG7iQjIQuC4Bku", "Xb7hH8MSUJpSbSDYk0k2"]}   # Lily, Alice
 
 
 def cast_voices(characters, narrator):
@@ -79,7 +81,8 @@ def cast_voices(characters, narrator):
         ev, pitch = ESPEAK_CAST[g][i % len(ESPEAK_CAST[g])]
         v.setdefault("espeak_voice", ev); v.setdefault("pitch", pitch)
         v.setdefault("wpm", 185 if g == "kid" else 175)
-        v.setdefault("voice_id", ELEVEN_CAST[g][i % len(ELEVEN_CAST[g])])
+        pool = (narrator.get("cast") or {}).get(g) or ELEVEN_CAST[g]
+        v.setdefault("voice_id", pool[i % len(pool)])
         for k in ("model_id",):
             if k in narrator:
                 v.setdefault(k, narrator[k])

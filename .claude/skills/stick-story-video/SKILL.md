@@ -109,8 +109,15 @@ Chromium differs from the kit's pinned Playwright build.
    Requirements: `pip install pycairo numpy pillow`, `ffmpeg`, plus `espeak-ng` for the
    offline draft voice. A 65 s video renders in about 30 s at 1080p.
 5. **Voice**: draft with `--voice espeak` (robotic, for timing only). For the real deadpan
-   narrator use `--voice elevenlabs` with `ELEVENLABS_API_KEY` set (default voice "Adam":
-   deep, calm, low pitch around 120 Hz, stability ~0.55, little style). Or record per-shot
+   narrator use `--voice elevenlabs`. **House cast: narrator Alice (`Xb7hH8MSUJpSbSDYk0k2`),
+   all male characters Liam (`TX3LPaxmHKxFdv7VOQHJ`), all female characters Jessica
+   (`cgSgspJ2msm6clMCkdW9`)**. Set them in the storyboard:
+   `"voice": {"engine": "elevenlabs", "voice_id": "Xb7hH8MSUJpSbSDYk0k2", "cast": {"m": ["TX3LPaxmHKxFdv7VOQHJ"], "f": ["cgSgspJ2msm6clMCkdW9"]}}`.
+   The account is on the free plan, so only ElevenLabs *built-in* voices work through the API.
+   Voice Library voices (e.g. "Jeanette – Audiobook") return 402 until the plan is upgraded.
+   In the cloud container the key is saved as a network secret on the environment and the proxy
+   injects it, so run with `ELEVENLABS_API_KEY=proxy-injected`. The key cannot list voices
+   (no `voices_read` permission), so use the known IDs. Or record per-shot
    lines and use `--voice files` with `"audio": "vo/03.wav"` on each shot. Shot lengths always
    follow the narration.
    Characters who speak get their own voices automatically (see *Character voices*).

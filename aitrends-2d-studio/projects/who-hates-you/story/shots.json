@@ -1,11 +1,11 @@
 {
  "title": "What If You Could See Who Secretly Hates You?",
- "duration": 189.962,
+ "duration": 191.666,
  "shots": [
   {
    "id": "s001",
    "start": 0.0,
-   "end": 3.029,
+   "end": 3.321,
    "line": "Tomorrow, you wake up with a number floating above your head.",
    "scene": "title \u00b7 bedroom",
    "set": "bedroom",
@@ -42,8 +42,8 @@
   },
   {
    "id": "s002",
-   "start": 3.029,
-   "end": 6.006,
+   "start": 3.321,
+   "end": 6.566,
    "line": "It shows exactly how many people secretly hate you.",
    "scene": "face \u00b7 bedroom",
    "set": "bedroom",
@@ -86,8 +86,8 @@
   },
   {
    "id": "s003",
-   "start": 6.006,
-   "end": 7.206,
+   "start": 6.566,
+   "end": 7.766,
    "line": "Yours says three.",
    "scene": "face \u00b7 bedroom",
    "set": "bedroom",
@@ -126,8 +126,8 @@
   },
   {
    "id": "s004",
-   "start": 7.206,
-   "end": 11.322,
+   "start": 7.766,
+   "end": 11.938,
    "line": "By the end of this video, you'll know all three. The last one hurts the most.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -165,8 +165,8 @@
   },
   {
    "id": "s005",
-   "start": 11.322,
-   "end": 14.432,
+   "start": 11.938,
+   "end": 14.866,
    "line": "Monday, seven A.M. Everyone wakes up to it.",
    "scene": "wide \u00b7 city",
    "set": "city",
@@ -198,8 +198,8 @@
   },
   {
    "id": "s006",
-   "start": 14.432,
-   "end": 16.931,
+   "start": 14.866,
+   "end": 17.616,
    "line": "Every person on Earth. No exceptions.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -229,8 +229,8 @@
   },
   {
    "id": "s007",
-   "start": 16.931,
-   "end": 19.466,
+   "start": 17.616,
+   "end": 20.072,
    "line": "It doesn't tell you who. Only how many.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -263,8 +263,8 @@
   },
   {
    "id": "s008",
-   "start": 19.466,
-   "end": 22.941,
+   "start": 20.072,
+   "end": 23.227,
    "line": "Not annoyed. Not jealous. Only real, quiet hate.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -297,8 +297,8 @@
   },
   {
    "id": "s009",
-   "start": 22.941,
-   "end": 24.274,
+   "start": 23.227,
+   "end": 24.705,
    "line": "And it updates live.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -336,8 +336,8 @@
   },
   {
    "id": "s010",
-   "start": 24.274,
-   "end": 25.595,
+   "start": 24.705,
+   "end": 26.002,
    "line": "And you can't hide it.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -370,8 +370,8 @@
   },
   {
    "id": "s011",
-   "start": 25.595,
-   "end": 29.801,
+   "start": 26.002,
+   "end": 30.567,
    "line": "You step outside. And right now, you're guessing what your own number would be.",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -402,8 +402,8 @@
   },
   {
    "id": "s012",
-   "start": 29.801,
-   "end": 33.132,
+   "start": 30.567,
+   "end": 34.024,
    "line": "Your neighbor, who mows his lawn at six A.M.? Zero.",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -441,8 +441,8 @@
   },
   {
    "id": "s013",
-   "start": 33.132,
-   "end": 37.494,
+   "start": 34.024,
+   "end": 38.858,
    "line": "But the sweet old lady who bakes cookies for the whole street? Forty seven.",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -485,8 +485,8 @@
   },
   {
    "id": "s014",
-   "start": 37.494,
-   "end": 39.299,
+   "start": 38.858,
+   "end": 40.505,
    "line": "Nobody knows why. Yet.",
    "scene": "face \u00b7 street",
    "set": "street",
@@ -514,8 +514,8 @@
   },
   {
    "id": "s015",
-   "start": 39.299,
-   "end": 42.726,
+   "start": 40.505,
+   "end": 44.657,
    "line": "By eight, an influencer with forty million followers checks hers.",
    "scene": "wide \u00b7 city",
    "set": "city",
@@ -551,8 +551,8 @@
   },
   {
    "id": "s016",
-   "start": 42.726,
-   "end": 43.926,
+   "start": 44.657,
+   "end": 45.857,
    "line": "Two million.",
    "scene": "face \u00b7 city",
    "set": "city",
@@ -586,8 +586,8 @@
   },
   {
    "id": "s017",
-   "start": 43.926,
-   "end": 47.283,
+   "start": 45.857,
+   "end": 49.391,
    "line": "A presidential candidate's number barely fits above his head.",
    "scene": "face \u00b7 cityNight",
    "set": "cityNight",
@@ -621,8 +621,8 @@
   },
   {
    "id": "s018",
-   "start": 47.283,
-   "end": 51.021,
+   "start": 49.391,
+   "end": 52.99,
    "line": "Because the world runs on one thing. Pretending we like each other.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -652,8 +652,8 @@
   },
   {
    "id": "s019",
-   "start": 51.021,
-   "end": 52.447,
+   "start": 52.99,
+   "end": 54.39,
    "line": "(I LOVE your haircut!)",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -682,8 +682,8 @@
       "who": "coworker",
       "text": "I LOVE your haircut!",
       "at": 0.2,
-      "len": 1.076,
-      "cps": 21.88
+      "len": 1.05,
+      "cps": 22.4
      }
     ]
    },
@@ -694,8 +694,8 @@
   },
   {
    "id": "s020",
-   "start": 52.447,
-   "end": 53.761,
+   "start": 54.39,
+   "end": 55.666,
    "line": "(So good to see you!)",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -734,8 +734,8 @@
       "who": "neighbor",
       "text": "So good to see you!",
       "at": 0.2,
-      "len": 0.964,
-      "cps": 23.18
+      "len": 0.926,
+      "cps": 24.14
      }
     ]
    },
@@ -746,8 +746,8 @@
   },
   {
    "id": "s021",
-   "start": 53.761,
-   "end": 55.472,
+   "start": 55.666,
+   "end": 56.908,
    "line": "(Great idea, boss!)",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -777,8 +777,8 @@
       "who": "mike",
       "text": "Great idea, boss!",
       "at": 0.2,
-      "len": 1.361,
-      "cps": 14.7
+      "len": 0.892,
+      "cps": 22.43
      }
     ]
    },
@@ -789,8 +789,8 @@
   },
   {
    "id": "s022",
-   "start": 55.472,
-   "end": 57.822,
+   "start": 56.908,
+   "end": 59.269,
    "line": "And in one morning, pretending is over.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -823,8 +823,8 @@
   },
   {
    "id": "s023",
-   "start": 57.822,
-   "end": 60.293,
+   "start": 59.269,
+   "end": 61.433,
    "line": "But then, something nobody expected.",
    "scene": "title \u00b7 street",
    "set": "street",
@@ -853,8 +853,8 @@
   },
   {
    "id": "s024",
-   "start": 60.293,
-   "end": 63.995,
+   "start": 61.433,
+   "end": 65.352,
    "line": "A man yells at a waiter. His number goes from five, to six.",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -905,8 +905,8 @@
   },
   {
    "id": "s025",
-   "start": 63.995,
-   "end": 67.933,
+   "start": 65.352,
+   "end": 69.363,
    "line": "Within an hour, people figure it out. Be kind, and it goes down.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -941,8 +941,8 @@
   },
   {
    "id": "s026",
-   "start": 67.933,
-   "end": 70.784,
+   "start": 69.363,
+   "end": 72.566,
    "line": "At work, your boss gives his usual Monday speech.",
    "scene": "wide \u00b7 office",
    "set": "office",
@@ -994,8 +994,8 @@
   },
   {
    "id": "s027",
-   "start": 70.784,
-   "end": 73.097,
+   "start": 72.566,
+   "end": 75.386,
    "line": "His number is two hundred and twelve.",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -1023,8 +1023,8 @@
   },
   {
    "id": "s028",
-   "start": 73.097,
-   "end": 75.705,
+   "start": 75.386,
+   "end": 77.94,
    "line": "Then you notice. Everyone is staring at you.",
    "scene": "wide \u00b7 office",
    "set": "office",
@@ -1075,8 +1075,8 @@
   },
   {
    "id": "s029",
-   "start": 75.705,
-   "end": 78.103,
+   "start": 77.94,
+   "end": 80.686,
    "line": "You're the nice one. And your number is three.",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -1105,8 +1105,8 @@
   },
   {
    "id": "s030",
-   "start": 78.103,
-   "end": 79.427,
+   "start": 80.686,
+   "end": 82.151,
    "line": "So who here hates you?",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -1140,8 +1140,8 @@
   },
   {
    "id": "s031",
-   "start": 79.427,
-   "end": 81.888,
+   "start": 82.151,
+   "end": 84.602,
    "line": "Mike, from accounting, won't look at you.",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -1169,8 +1169,8 @@
   },
   {
    "id": "s032",
-   "start": 81.888,
-   "end": 86.006,
+   "start": 84.602,
+   "end": 88.513,
    "line": "Last year, Mike pitched an idea. You presented it. As yours.",
    "scene": "wide \u00b7 office",
    "set": "office",
@@ -1213,8 +1213,8 @@
   },
   {
    "id": "s033",
-   "start": 86.006,
-   "end": 88.031,
+   "start": 88.513,
+   "end": 90.034,
    "line": "You got promoted. He didn't.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -1244,8 +1244,8 @@
   },
   {
    "id": "s034",
-   "start": 88.031,
-   "end": 91.415,
+   "start": 90.034,
+   "end": 93.596,
    "line": "So you finally say it.",
    "scene": "wide \u00b7 office",
    "set": "office",
@@ -1255,7 +1255,7 @@
    },
    "sfx": [
     {
-     "at": 1.29,
+     "at": 1.52,
      "name": "pop",
      "gain": -15
     },
@@ -1288,9 +1288,9 @@
      {
       "who": "you",
       "text": "It was your idea. I'm sorry.",
-      "at": 1.336,
-      "len": 1.898,
-      "cps": 17.36
+      "at": 1.569,
+      "len": 1.843,
+      "cps": 17.87
      }
     ]
    },
@@ -1301,8 +1301,8 @@
   },
   {
    "id": "s035",
-   "start": 91.415,
-   "end": 94.089,
+   "start": 93.596,
+   "end": 96.11,
    "line": "He stares at you for a long time.",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -1312,7 +1312,7 @@
    },
    "sfx": [
     {
-     "at": 1.84,
+     "at": 1.92,
      "name": "pop",
      "gain": -15
     }
@@ -1332,9 +1332,9 @@
      {
       "who": "mike",
       "text": "...thanks.",
-      "at": 1.888,
-      "len": 0.636,
-      "cps": 18.51
+      "at": 1.974,
+      "len": 0.39,
+      "cps": 30.17
      }
     ]
    },
@@ -1345,8 +1345,8 @@
   },
   {
    "id": "s036",
-   "start": 94.089,
-   "end": 96.646,
+   "start": 96.11,
+   "end": 98.337,
    "line": "Then your number flips. Three. Two.",
    "scene": "face \u00b7 office",
    "set": "office",
@@ -1383,8 +1383,8 @@
   },
   {
    "id": "s037",
-   "start": 96.646,
-   "end": 98.384,
+   "start": 98.337,
+   "end": 99.77,
    "line": "One down. Two to go.",
    "scene": "number \u00b7 card",
    "set": "card",
@@ -1417,8 +1417,8 @@
   },
   {
    "id": "s038",
-   "start": 98.384,
-   "end": 101.804,
+   "start": 99.77,
+   "end": 103.715,
    "line": "At lunch, you find out why the cookie lady has forty seven.",
    "scene": "wide \u00b7 street",
    "set": "street",
@@ -1463,8 +1463,8 @@
   },
   {
    "id": "s039",
-   "start": 101.804,
-   "end": 105.254,
+   "start": 103.715,
+   "end": 107.301,
    "line": "She runs the neighborhood association.",
    "scene": "face \u00b7 street",
    "set": "street",
@@ -1474,7 +1474,7 @@
    },
    "sfx": [
     {
-     "at": 2.02,
+     "at": 2.27,
      "name": "pop",
      "gain": -15
     }
@@ -1493,9 +1493,9 @@
      {
       "who": "grandma",
       "text": "Your grass is too tall.",
-      "at": 2.068,
-      "len": 1.232,
-      "cps": 21.97
+      "at": 2.318,
+      "len": 1.118,
+      "cps": 24.21
      }
     ]
    },
@@ -1506,8 +1506,8 @@
   },
   {
    "id": "s040",
-   "start": 105.254,
-   "end": 106.605,
+   "start": 107.301,
+   "end": 108.662,
    "line": "But who else hates you?",
    "scene": "title \u00b7 street",
    "set": "street",
@@ -1535,8 +1535,8 @@
   },
   {
    "id": "s041",
-   "start": 106.605,
-   "end": 110.775,
+   "start": 108.662,
+   "end": 111.954,
    "line": "Your mom. Your sister. Your best friend, Sam. Your ex.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -1574,8 +1574,8 @@
   },
   {
    "id": "s042",
-   "start": 110.775,
-   "end": 112.776,
+   "start": 111.954,
+   "end": 113.985,
    "line": "You and Jordan dated for two years.",
    "scene": "photo \u00b7 bedroom",
    "set": "bedroom",
@@ -1600,8 +1600,8 @@
   },
   {
    "id": "s043",
-   "start": 112.776,
-   "end": 114.812,
+   "start": 113.985,
+   "end": 115.829,
    "line": "Then one night, you just vanished.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -1639,8 +1639,8 @@
   },
   {
    "id": "s044",
-   "start": 114.812,
-   "end": 119.005,
+   "start": 115.829,
+   "end": 119.948,
    "line": "So you call, for the first time in three years.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -1650,7 +1650,7 @@
    },
    "sfx": [
     {
-     "at": 2.6,
+     "at": 2.99,
      "name": "pop",
      "gain": -15
     },
@@ -1675,9 +1675,9 @@
      {
       "who": "you",
       "text": "Jordan... it's me.",
-      "at": 2.655,
-      "len": 1.388,
-      "cps": 15.26
+      "at": 3.035,
+      "len": 0.934,
+      "cps": 22.68
      }
     ]
    },
@@ -1688,8 +1688,8 @@
   },
   {
    "id": "s045",
-   "start": 119.005,
-   "end": 120.205,
+   "start": 119.948,
+   "end": 121.148,
    "line": "Silence.",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
@@ -1718,8 +1718,8 @@
   },
   {
    "id": "s046",
-   "start": 120.205,
-   "end": 122.555,
+   "start": 121.148,
+   "end": 123.235,
    "line": "(Three years. And you call NOW?)",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
@@ -1749,8 +1749,8 @@
       "who": "jordan",
       "text": "Three years. And you call NOW?",
       "at": 0.2,
-      "len": 2.0,
-      "cps": 17.65
+      "len": 1.737,
+      "cps": 20.32
      }
     ]
    },
@@ -1761,8 +1761,8 @@
   },
   {
    "id": "s047",
-   "start": 122.555,
-   "end": 125.586,
+   "start": 123.235,
+   "end": 126.221,
    "line": "You tell the truth.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -1772,7 +1772,7 @@
    },
    "sfx": [
     {
-     "at": 1.1,
+     "at": 1.12,
      "name": "pop",
      "gain": -15
     }
@@ -1790,9 +1790,9 @@
      {
       "who": "you",
       "text": "I was scared. I'm sorry.",
-      "at": 1.155,
-      "len": 1.726,
-      "cps": 16.36
+      "at": 1.171,
+      "len": 1.666,
+      "cps": 16.95
      }
     ]
    },
@@ -1803,8 +1803,8 @@
   },
   {
    "id": "s048",
-   "start": 125.586,
-   "end": 126.786,
+   "start": 126.221,
+   "end": 127.421,
    "line": "Jordan hangs up.",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
@@ -1838,8 +1838,8 @@
   },
   {
    "id": "s049",
-   "start": 126.786,
-   "end": 128.463,
+   "start": 127.421,
+   "end": 129.049,
    "line": "You look up. Still two.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -1867,8 +1867,8 @@
   },
   {
    "id": "s050",
-   "start": 128.463,
-   "end": 131.942,
+   "start": 129.049,
+   "end": 132.482,
    "line": "Some people don't forgive. But that still leaves one more.",
    "scene": "title \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -1896,8 +1896,8 @@
   },
   {
    "id": "s051",
-   "start": 131.942,
-   "end": 134.617,
+   "start": 132.482,
+   "end": 135.18,
    "line": "That night, your best friend Sam comes over.",
    "scene": "wide \u00b7 kitchen",
    "set": "kitchen",
@@ -1950,8 +1950,8 @@
   },
   {
    "id": "s052",
-   "start": 134.617,
-   "end": 138.532,
+   "start": 135.18,
+   "end": 138.653,
    "line": "You can't take it anymore. You ask.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
@@ -1961,7 +1961,7 @@
    },
    "sfx": [
     {
-     "at": 2.25,
+     "at": 2.15,
      "name": "pop",
      "gain": -15
     }
@@ -1981,9 +1981,9 @@
      {
       "who": "you",
       "text": "Be honest. Is it you?",
-      "at": 2.295,
-      "len": 1.469,
-      "cps": 16.82
+      "at": 2.195,
+      "len": 1.128,
+      "cps": 21.89
      }
     ]
    },
@@ -1994,8 +1994,8 @@
   },
   {
    "id": "s053",
-   "start": 138.532,
-   "end": 141.288,
+   "start": 138.653,
+   "end": 141.732,
    "line": "Sam laughs.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
@@ -2005,7 +2005,7 @@
    },
    "sfx": [
     {
-     "at": 0.88,
+     "at": 1.32,
      "name": "pop",
      "gain": -15
     }
@@ -2024,9 +2024,9 @@
      {
       "who": "sam",
       "text": "Never. Not even once.",
-      "at": 0.925,
-      "len": 1.682,
-      "cps": 14.69
+      "at": 1.372,
+      "len": 1.556,
+      "cps": 15.87
      }
     ]
    },
@@ -2037,8 +2037,8 @@
   },
   {
    "id": "s054",
-   "start": 141.288,
-   "end": 143.946,
+   "start": 141.732,
+   "end": 144.645,
    "line": "And you believe it. Sam has never lied to you.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
@@ -2066,8 +2066,8 @@
   },
   {
    "id": "s055",
-   "start": 143.946,
-   "end": 146.214,
+   "start": 144.645,
+   "end": 147.035,
    "line": "So who is it? You've checked everyone.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -2100,8 +2100,8 @@
   },
   {
    "id": "s056",
-   "start": 146.214,
-   "end": 147.414,
+   "start": 147.035,
+   "end": 148.401,
    "line": "Almost everyone.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
@@ -2129,8 +2129,8 @@
   },
   {
    "id": "s057",
-   "start": 147.414,
-   "end": 150.228,
+   "start": 148.401,
+   "end": 151.419,
    "line": "At midnight, you brush your teeth and look in the mirror.",
    "scene": "mirror \u00b7 bathroom",
    "set": "bathroom",
@@ -2182,8 +2182,8 @@
   },
   {
    "id": "s058",
-   "start": 150.228,
-   "end": 153.878,
+   "start": 151.419,
+   "end": 155.412,
    "line": "And you start listing everything you hate about the person staring back.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
@@ -2211,8 +2211,8 @@
   },
   {
    "id": "s059",
-   "start": 153.878,
-   "end": 156.18,
+   "start": 155.412,
+   "end": 157.827,
    "line": "Not smart enough. Not brave enough.",
    "scene": "card \u00b7 card",
    "set": "card",
@@ -2255,8 +2255,8 @@
   },
   {
    "id": "s060",
-   "start": 156.18,
-   "end": 157.38,
+   "start": 157.827,
+   "end": 159.027,
    "line": "And it hits you.",
    "scene": "mirror \u00b7 bathroom",
    "set": "bathroom",
@@ -2319,8 +2319,8 @@
   },
   {
    "id": "s061",
-   "start": 157.38,
-   "end": 160.232,
+   "start": 159.027,
+   "end": 162.275,
    "line": "The third person who secretly hates you, is you.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
@@ -2349,8 +2349,8 @@
   },
   {
    "id": "s062",
-   "start": 160.232,
-   "end": 163.576,
+   "start": 162.275,
+   "end": 165.545,
    "line": "So you say the only thing that's worked today.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
@@ -2379,9 +2379,9 @@
      {
       "who": "you",
       "text": "I'm sorry.",
-      "at": 2.53,
-      "len": 0.663,
-      "cps": 17.75
+      "at": 2.532,
+      "len": 0.588,
+      "cps": 20.02
      }
     ]
    },
@@ -2392,8 +2392,8 @@
   },
   {
    "id": "s063",
-   "start": 163.576,
-   "end": 166.087,
+   "start": 165.545,
+   "end": 167.875,
    "line": "And the number drops. Two. One.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
@@ -2435,8 +2435,8 @@
   },
   {
    "id": "s064",
-   "start": 166.087,
-   "end": 169.095,
+   "start": 167.875,
+   "end": 170.228,
    "line": "One left. Jordan. And you can live with that.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
@@ -2469,8 +2469,8 @@
   },
   {
    "id": "s065",
-   "start": 169.095,
-   "end": 171.424,
+   "start": 170.228,
+   "end": 173.045,
    "line": "You go to bed lighter than you've felt in years.",
    "scene": "wide \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -2506,8 +2506,8 @@
   },
   {
    "id": "s066",
-   "start": 171.424,
-   "end": 173.366,
+   "start": 173.045,
+   "end": 175.145,
    "line": "Then, at eleven fifty nine,",
    "scene": "number \u00b7 card",
    "set": "card",
@@ -2545,8 +2545,8 @@
   },
   {
    "id": "s067",
-   "start": 173.366,
-   "end": 175.801,
+   "start": 175.145,
+   "end": 177.823,
    "line": "the number above your head changes. Two.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
@@ -2593,8 +2593,8 @@
   },
   {
    "id": "s068",
-   "start": 175.801,
-   "end": 177.845,
+   "start": 177.823,
+   "end": 180.324,
    "line": "Someone new just started hating you.",
    "scene": "title \u00b7 hallway",
    "set": "hallway",
@@ -2628,8 +2628,8 @@
   },
   {
    "id": "s069",
-   "start": 177.845,
-   "end": 180.726,
+   "start": 180.324,
+   "end": 183.263,
    "line": "And whoever it is, just knocked on your front door.",
    "scene": "wide \u00b7 hallway",
    "set": "hallway",
@@ -2688,8 +2688,8 @@
   },
   {
    "id": "s070",
-   "start": 180.726,
-   "end": 184.373,
+   "start": 183.263,
+   "end": 186.619,
    "line": "What would your number say? Be honest. Tell me in the comments.",
    "scene": "title \u00b7 cityNight",
    "set": "cityNight",
@@ -2722,8 +2722,8 @@
   },
   {
    "id": "s071",
-   "start": 184.373,
-   "end": 189.962,
+   "start": 186.619,
+   "end": 191.666,
    "line": "Want to know who's at the door? Subscribe. Part two is coming.",
    "scene": "end \u00b7 end",
    "set": "end",
@@ -2749,55 +2749,55 @@
  "music": [
   {
    "start": 0,
-   "end": 25.595,
+   "end": 26.002,
    "mood": "mystery",
    "intensity": 0.35
   },
   {
-   "start": 25.595,
-   "end": 57.822,
+   "start": 26.002,
+   "end": 56.908,
    "mood": "playful",
    "intensity": 0.4
   },
   {
-   "start": 57.822,
-   "end": 98.384,
+   "start": 56.908,
+   "end": 98.337,
    "mood": "tension",
    "intensity": 0.45
   },
   {
-   "start": 98.384,
-   "end": 105.254,
+   "start": 98.337,
+   "end": 103.715,
    "mood": "playful",
    "intensity": 0.35
   },
   {
-   "start": 105.254,
-   "end": 131.942,
+   "start": 103.715,
+   "end": 132.482,
    "mood": "sad",
    "intensity": 0.35
   },
   {
-   "start": 131.942,
-   "end": 146.214,
+   "start": 132.482,
+   "end": 147.035,
    "mood": "calm",
    "intensity": 0.3
   },
   {
-   "start": 146.214,
-   "end": 160.232,
+   "start": 147.035,
+   "end": 159.027,
    "mood": "dark",
    "intensity": 0.5
   },
   {
-   "start": 160.232,
-   "end": 171.424,
+   "start": 159.027,
+   "end": 170.228,
    "mood": "hopeful",
    "intensity": 0.4
   },
   {
-   "start": 171.424,
-   "end": 189.962,
+   "start": 170.228,
+   "end": 191.666,
    "mood": "tension",
    "intensity": 0.6
   }

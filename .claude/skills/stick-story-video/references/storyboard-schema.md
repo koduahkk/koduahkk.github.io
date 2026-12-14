@@ -9,7 +9,8 @@
     "engine": "espeak",        // espeak | elevenlabs | files | none (CLI --voice overrides)
     "espeak_voice": "en-us+m3", "wpm": 170, "pitch": 30,
     "voice_id": "pNInz6obpgDQGcFmaJgB", "model_id": "eleven_multilingual_v2",
-    "stability": 0.55, "style": 0.15
+    "stability": 0.55, "style": 0.15,
+    "cast": {"m": ["TX3LPaxmHKxFdv7VOQHJ"], "f": ["cgSgspJ2msm6clMCkdW9"]}  // optional: character voice pools per group (m / f / kid)
   },
   "music": "auto",
   "speak_bubbles": false,      // true = every bubble is voiced unless it says "speak": false             // auto | none | path/to/track.mp3

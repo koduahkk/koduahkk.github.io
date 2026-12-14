@@ -90,7 +90,9 @@ paper("Want to know who's at the door? Subscribe. Part two is coming.", "Part *t
 sb = {
   "title": "What if you could see who secretly hates you?",
   "res": "1920x1080", "fps": 30,
-  "voice": {"engine": "espeak", "espeak_voice": "en-us+m3", "wpm": 180, "pitch": 30},
+  "voice": {"engine": "elevenlabs", "voice_id": "Xb7hH8MSUJpSbSDYk0k2", "stability": 0.55, "style": 0.15,  # narrator: Alice
+            "cast": {"m": ["TX3LPaxmHKxFdv7VOQHJ"], "f": ["cgSgspJ2msm6clMCkdW9"]},  # characters: Liam (male), Jessica (female)
+            "espeak_voice": "en-us+m3", "wpm": 180, "pitch": 30},
   "music": "auto", "pad": 0.15,
   "characters": {
     "you": {"hair": "curly", "shirt": "#8fb3e0"},

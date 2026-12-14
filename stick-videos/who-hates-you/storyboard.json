@@ -3,7 +3,18 @@
  "res": "1920x1080",
  "fps": 30,
  "voice": {
-  "engine": "espeak",
+  "engine": "elevenlabs",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "stability": 0.55,
+  "style": 0.15,
+  "cast": {
+   "m": [
+    "TX3LPaxmHKxFdv7VOQHJ"
+   ],
+   "f": [
+    "cgSgspJ2msm6clMCkdW9"
+   ]
+  },
   "espeak_voice": "en-us+m3",
   "wpm": 180,
   "pitch": 30
