@@ -5,24 +5,24 @@
 - **Handle:** @stickpothesis (fallbacks: @stickpothesis.tv, @stickpothesisstories)
 - Backup names if it's taken: **What If You** · **Inkling Stories** · **The What-If Room** · **Tiny Hypotheticals**
 
-## Description (paste into YouTube Studio → Customization → Basic info; 949 characters)
+## Description (paste into YouTube Studio → Customization → Basic info; 979 characters, limit 1,000)
 
-What if everyone could see a number above your head... showing how many people secretly hate you?
+What if one rule of reality changed tomorrow... and it happened to YOU?
 
-Stickpothesis turns one simple "what if" into a story that happens to YOU. One rule of reality changes, and we follow it hour by hour: from the funny, to the chaotic, to the moment that hits a little too close to home.
+Stickpothesis is a channel of animated "what if" stories. Each video takes one impossible idea (nobody can lie, everyone's bank balance is public, you can hear people's thoughts) and plays it out as a stick-figure story where you're the main character.
 
-Every video is a short animated stick-figure story with:
-• a "what if" you've never thought about
-• real consequences, from your office to your ex to your best friend
-• a twist you won't see coming (and a few you will)
+We follow it from the first hour to the last: the funny chaos, the people who get exposed, the choices you'd have to make, and the twist at the end that makes you rethink everything.
 
-No lectures, no filler. Just a great question and a story that makes you think "...wait, what would I do?"
+Every story is:
+• about you: your job, your friends, your family, your secrets
+• fast: a new scene every few seconds, no filler
+• honest: funny on the surface, and usually about something real underneath
 
-🎬 New stick-figure stories every week
-💬 Every video ends with a question: tell us your answer in the comments
-🔔 Subscribe so you don't miss what happens next (some stories have a part two...)
+Watch one, and you'll end up asking yourself the same question every time: "...what would I do?"
 
-What would YOUR number say?
+🎬 New stories every week
+💬 Every video ends with a question. Answer it in the comments
+🔔 Subscribe, and send us your own "what if" ideas. The best ones become videos
 
 ## Channel keywords (YouTube Studio → Settings → Channel → Keywords)
 what if, what if stories, stick figure animation, stick figure story, animated stories, hypothetical scenarios, what would you do, animated explainer, storytime animation, thought experiment, what if scenarios, 2D animation
