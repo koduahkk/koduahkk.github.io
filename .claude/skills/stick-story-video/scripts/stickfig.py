@@ -167,7 +167,7 @@ class Character:
     # -------------------------------------------------------------- draw
     def draw(self, ctx, x, y, u, t=0.0, pose="stand", face="neutral", facing=1,
              talking=False, walk=0.0, sweat=False, mark=None, sitting=False,
-             blink=True, crop_body=False):
+             blink=True, crop_body=False, tag=None, tag_to=None, tag_at=1.0):
         """x, y = feet position in px. u = px per unit (head radius = 42u)."""
         ctx.new_path()
         bob = math.sin(t * 2.2 + self.seed) * 1.2 * u
@@ -189,8 +189,37 @@ class Character:
             ctx.curve_to(-7 * u, 8 * u, -7 * u, 0, 0, -11 * u)
             ctx.fill()
             ctx.restore()
+        top = hy - 70 * u
+        if tag is not None:
+            self._tag(ctx, hx, hy - 78 * u, u, str(tag), None if tag_to is None else str(tag_to), tag_at, t)
+            top = hy - 150 * u
         if mark:
-            self._mark(ctx, hx, hy - 70 * u, u, mark, t)
+            self._mark(ctx, hx, top, u, mark, t)
+
+    def _tag(self, ctx, x, y, u, a, b, at, t):
+        """Floating number tag above the head; flips from a to b at time `at` (shot-relative)."""
+        ctx.new_path()
+        H = ctx.get_target().get_height()
+        k = min(u, H / 1000 * 2.6)            # don't let close-ups blow the tag up too far
+        val = a if (b is None or t < at) else b
+        flip = 1.0 if b is None else max(0.03, min(1.0, abs(t - at) / 0.18))
+        try:
+            n = float(val.replace(",", "").rstrip("MK+"))
+        except ValueError:
+            n = 1
+        glow = GREEN if n == 0 else (RED if (n > 2 or val.endswith(("M", "K"))) else YELLOW)
+        font(ctx, 30 * k)
+        w = text_w(ctx, val) + 34 * k
+        h = 46 * k
+        ctx.save(); ctx.translate(x, y - h / 2)
+        ctx.scale(pop(t, 0.35), pop(t, 0.35) * flip)
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, w * 0.9)
+        g.add_color_stop_rgba(0, *glow, 0.45); g.add_color_stop_rgba(1, *glow, 0)
+        ctx.set_source(g); ctx.arc(0, 0, w * 0.9, 0, 7); ctx.fill()
+        ctx.set_source_rgb(*hexc("#16182a")); rrect(ctx, -w / 2, -h / 2, w, h, h / 2); ctx.fill_preserve()
+        ctx.set_source_rgb(*glow); ctx.set_line_width(3 * k); ctx.stroke()
+        ctx.set_source_rgb(*WHITE); ctx.move_to(-text_w(ctx, val) / 2, 11 * k); sf_show(ctx, val)
+        ctx.restore()
 
     def _mark(self, ctx, x, y, u, mark, t):
         ctx.new_path()
@@ -640,6 +669,19 @@ def prop(ctx, kind, x, y, u, t=0.0, text=None):
         ctx.set_source_rgb(*hexc("#ffffff"))
         for s in (-150, 0, 150):
             ctx.save(); ctx.translate(x + s * u, y - 112 * u); ctx.scale(30 * u, 6 * u); ctx.arc(0, 0, 1, 0, 7); ctx.restore(); ctx.fill()
+    elif kind == "mirror":
+        w, h = 200 * u, 420 * u
+        ctx.set_source_rgb(*hexc("#c9a46a")); rrect(ctx, x - w / 2 - 12 * u, y - h - 12 * u, w + 24 * u, h + 24 * u, 14 * u); ctx.fill()
+        g = cairo.LinearGradient(x - w / 2, y - h, x + w / 2, y)
+        g.add_color_stop_rgb(0, *hexc("#a9c4d8")); g.add_color_stop_rgb(1, *hexc("#6f8fa8"))
+        ctx.set_source(g); rrect(ctx, x - w / 2, y - h, w, h, 8 * u); ctx.fill()
+        ctx.set_source_rgba(1, 1, 1, 0.25); ctx.move_to(x - w * 0.3, y - h); ctx.line_to(x - w * 0.1, y - h)
+        ctx.line_to(x - w * 0.45, y - h * 0.4); ctx.line_to(x - w / 2, y - h * 0.4); ctx.close_path(); ctx.fill()
+    elif kind == "bed":
+        ctx.set_source_rgb(*hexc("#6b4a33")); ctx.rectangle(x - 230 * u, y - 170 * u, 18 * u, 170 * u); ctx.fill()
+        ctx.set_source_rgb(*hexc("#f2ede3")); rrect(ctx, x - 215 * u, y - 95 * u, 440 * u, 45 * u, 10 * u); ctx.fill()
+        ctx.set_source_rgb(*hexc("#5c7fb5")); rrect(ctx, x - 120 * u, y - 100 * u, 345 * u, 55 * u, 14 * u); ctx.fill()
+        ctx.set_source_rgb(*hexc("#6b4a33")); ctx.rectangle(x - 215 * u, y - 50 * u, 440 * u, 50 * u); ctx.fill()
     elif kind == "door":
         ctx.set_source_rgb(*hexc("#8a5a3b")); ctx.rectangle(x - 45 * u, y - 230 * u, 90 * u, 230 * u); ctx.fill()
         ctx.set_source_rgb(*hexc("#e9c46a")); ctx.arc(x + 30 * u, y - 115 * u, 5 * u, 0, 7); ctx.fill()
@@ -760,9 +802,9 @@ def icon(ctx, kind, cx, cy, s, t, text=None, color=None):
         ctx.set_source_rgb(*hexc("#1b1d26")); rrect(ctx, -s * 0.22, -s * 0.45, s * 0.44, s * 0.9, s * 0.06); ctx.fill()
         ctx.set_source_rgb(*hexc("#eef2fb")); rrect(ctx, -s * 0.19, -s * 0.4, s * 0.38, s * 0.8, s * 0.04); ctx.fill()
         if text:
-            ctx.set_source_rgb(*INK); font(ctx, s * 0.06)
-            for i, ln in enumerate(wrap(ctx, text, s * 0.32)[:6]):
-                ctx.move_to(-s * 0.16, -s * 0.28 + i * s * 0.09); sf_show(ctx, ln)
+            ctx.set_source_rgb(*INK); font(ctx, s * 0.05)
+            for i, ln in enumerate(wrap(ctx, text, s * 0.32)[:8]):
+                ctx.move_to(-s * 0.16, -s * 0.26 + i * s * 0.075); sf_show(ctx, ln)
     elif kind == "photo":
         ctx.rotate(0.06)
         ctx.set_source_rgba(0, 0, 0, 0.25); ctx.rectangle(-s * 0.48, -s * 0.52, s * 1.0, s * 1.12); ctx.fill()

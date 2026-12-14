@@ -176,7 +176,8 @@ def draw_shot(ctx, shot, t, dur, W, H, chars, title, bg, gtime):
         talking = c.get("talk", False) or (typing and b_who == c["who"])
         ch.draw(ctx, x, feet, u, gtime, pose=c.get("pose", "sit" if c.get("sit") else "stand"),
                 face=c.get("face", "neutral"), facing=facing, talking=talking, walk=walk,
-                sweat=c.get("sweat", False), mark=c.get("mark"), sitting=c.get("sit", False))
+                sweat=c.get("sweat", False), mark=c.get("mark"), sitting=c.get("sit", False),
+                tag=c.get("tag"), tag_to=c.get("tag_to"), tag_at=c.get("tag_at", 1.0))
         if c.get("label"):
             sf.name_label(ctx, x, feet + 12 * bu, c["label"], H, t - 0.2)
     props("front")
@@ -187,7 +188,8 @@ def draw_shot(ctx, shot, t, dur, W, H, chars, title, bg, gtime):
         x, hy, u, feet, facing = head_point(cu, W, H, scene, closeup=True)
         talking = cu.get("talk", False) or (typing and b_who == cu["who"])
         ch.draw(ctx, x, feet, u, gtime, pose=cu.get("pose", "stand"), face=cu.get("face", "neutral"),
-                facing=facing, talking=talking, sweat=cu.get("sweat", False), mark=cu.get("mark"))
+                facing=facing, talking=talking, sweat=cu.get("sweat", False), mark=cu.get("mark"),
+                tag=cu.get("tag"), tag_to=cu.get("tag_to"), tag_at=cu.get("tag_at", 1.0))
         if cu.get("label"):
             sf.name_label(ctx, x, H * 0.92, cu["label"], H, t - 0.2)
     if bubble:
@@ -207,7 +209,7 @@ def draw_shot(ctx, shot, t, dur, W, H, chars, title, bg, gtime):
         for i, ic in enumerate(icons):
             spec = ic if isinstance(ic, dict) else {"kind": ic, "text": shot.get("icon_text"), "color": shot.get("icon_color")}
             cx = W * (0.5 + (i - (n - 1) / 2) * 0.28)
-            sf.icon(ctx, spec["kind"], cx, H * 0.55, H * spec.get("size", 0.36), t - 0.15 - i * 0.35,
+            sf.icon(ctx, spec["kind"], cx, H * 0.55, H * spec.get("size", 0.6 if spec["kind"] == "phone" else 0.36), t - 0.15 - i * 0.35,
                     spec.get("text"), spec.get("color"))
     if shot.get("title"):
         sf.title_card(ctx, W, H, shot["title"], t, shot.get("sub"))

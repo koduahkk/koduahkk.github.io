@@ -1,0 +1,1039 @@
+{
+ "title": "What if you could see who secretly hates you?",
+ "res": "1920x1080",
+ "fps": 30,
+ "voice": {
+  "engine": "espeak",
+  "espeak_voice": "en-us+m3",
+  "wpm": 180,
+  "pitch": 30
+ },
+ "music": "auto",
+ "pad": 0.15,
+ "characters": {
+  "you": {
+   "hair": "curly",
+   "shirt": "#8fb3e0"
+  },
+  "neighbor": {
+   "hair": "cap",
+   "hat_color": "#3a7d5c",
+   "shirt": "#e3c16f",
+   "pants": "#4a4a52"
+  },
+  "grandma": {
+   "hair": "bun",
+   "shirt": "#b58cc9",
+   "skirt": true,
+   "glasses": true
+  },
+  "influencer": {
+   "hair": "ponytail",
+   "hair_color": "#2a1a12",
+   "shirt": "#f27bb0",
+   "pants": "#2d2d3a"
+  },
+  "politician": {
+   "hair": "bald",
+   "jacket": "#1f2d4f",
+   "shirt": "#f2f2f2",
+   "tie": "#2f6fd1",
+   "pants": "#1f2d4f"
+  },
+  "yeller": {
+   "hair": "cap",
+   "hat_color": "#c0392b",
+   "shirt": "#d35f3c",
+   "pants": "#3b3b40"
+  },
+  "waiter": {
+   "hair": "bald",
+   "shirt": "#ffffff",
+   "jacket": "#202024",
+   "pants": "#202024"
+  },
+  "boss": {
+   "hair": "bald",
+   "glasses": true,
+   "jacket": "#2b2d3a",
+   "shirt": "#f2f2f2",
+   "tie": "#c0392b",
+   "pants": "#2b2d3a"
+  },
+  "coworker": {
+   "hair": "bun",
+   "jacket": "#d9a531",
+   "shirt": "#f5efe0",
+   "pants": "#3a2f25"
+  },
+  "mike": {
+   "hair": "afro",
+   "shirt": "#5aa469",
+   "pants": "#2f3a2f"
+  },
+  "jordan": {
+   "hair": "long",
+   "hair_color": "#5b3a29",
+   "shirt": "#e07a5f"
+  },
+  "sam": {
+   "hair": "cap",
+   "hat_color": "#1f8a8a",
+   "shirt": "#f0a23b",
+   "pants": "#33334a"
+  }
+ },
+ "shots": [
+  {
+   "line": "Tomorrow, you wake up with a number floating above your head.",
+   "scene": "paper",
+   "title": "What if *everyone* could see it?",
+   "hide_title": true
+  },
+  {
+   "line": "It shows exactly how many people secretly hate you.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "3"
+   },
+   "camera": "push",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "line": "Yours says three.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "sweat": true,
+    "tag": "3"
+   },
+   "camera": "punch",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "line": "By the end of this video, you'll know all three. The last one hurts the most.",
+   "scene": "card",
+   "heading": "Who are *they*?",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "Monday, seven A.M. Eight billion people wake up to it.",
+   "scene": "city",
+   "clock": "MONDAY 7:00 AM",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "line": "Every person on Earth. No exceptions.",
+   "scene": "card",
+   "heading": "Everyone gets *one*",
+   "icon": "crowd"
+  },
+  {
+   "line": "It doesn't tell you who. Only how many.",
+   "scene": "card",
+   "heading": "No *names*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "NAMES"
+   }
+  },
+  {
+   "line": "Not annoyed. Not jealous. Only real, quiet hate.",
+   "scene": "card",
+   "heading": "Only *real* hate",
+   "icon": {
+    "kind": "gauge",
+    "text": "HATE"
+   }
+  },
+  {
+   "line": "And it updates live.",
+   "scene": "card",
+   "heading": "It updates *live*",
+   "icon": {
+    "kind": "phone",
+    "text": "Your number just changed."
+   }
+  },
+  {
+   "line": "And you can't hide it.",
+   "scene": "card",
+   "heading": "No way to *hide*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "HAT"
+   }
+  },
+  {
+   "line": "You step outside. And right now, you're guessing what your own number would be.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "from_x": 1.1,
+     "facing": -1,
+     "face": "nervous",
+     "tag": "3"
+    }
+   ]
+  },
+  {
+   "line": "Your neighbor, who mows his lawn at six A.M.? Zero.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "neighbor",
+     "x": 0.4,
+     "face": "happy",
+     "pose": "wave",
+     "tag": "0"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "shocked",
+     "tag": "3"
+    }
+   ]
+  },
+  {
+   "line": "Zero. Somehow.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "mark": "?"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "But the sweet old lady who bakes cookies for the whole street? Forty seven.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.45,
+     "face": "happy",
+     "tag": "47"
+    },
+    {
+     "who": "you",
+     "x": 0.75,
+     "facing": -1,
+     "face": "shocked",
+     "tag": "3"
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "x": 0.18
+    }
+   ]
+  },
+  {
+   "line": "Nobody knows why. Yet.",
+   "scene": "street",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "grin",
+    "tag": "47"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "By eight A.M., an influencer with forty million followers checks hers.",
+   "scene": "city",
+   "clock": "8:00 AM",
+   "cast": [
+    {
+     "who": "influencer",
+     "x": 0.5,
+     "face": "happy",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "line": "Two million.",
+   "scene": "city",
+   "closeup": {
+    "who": "influencer",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "2M"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "A presidential candidate's number barely fits above his head.",
+   "scene": "night",
+   "closeup": {
+    "who": "politician",
+    "x": 0.5,
+    "face": "nervous",
+    "sweat": true,
+    "tag": "48,000,000"
+   }
+  },
+  {
+   "line": "Because the world runs on one thing. Pretending we like each other.",
+   "scene": "card",
+   "heading": "Humans run on *pretending*",
+   "icon": "gears"
+  },
+  {
+   "line": "And in one morning, pretending is over.",
+   "scene": "card",
+   "heading": "Pretending is *over*",
+   "icon": {
+    "kind": "gauge",
+    "text": "SOCIETY"
+   }
+  },
+  {
+   "line": "But then, something nobody expected.",
+   "scene": "paper",
+   "title": "Then it gets *weird*.",
+   "hide_title": true
+  },
+  {
+   "line": "A man yells at a waiter. His number goes from five, to six.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "yeller",
+     "x": 0.35,
+     "pose": "point",
+     "face": "angry",
+     "tag": "5",
+     "tag_to": "6",
+     "tag_at": 1.8,
+     "mark": "anger"
+    },
+    {
+     "who": "waiter",
+     "x": 0.68,
+     "facing": -1,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "Everyone saw it.",
+   "scene": "street",
+   "closeup": {
+    "who": "yeller",
+    "x": 0.5,
+    "face": "shocked",
+    "sweat": true,
+    "tag": "6"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Within an hour, people figure it out. Be kind, and it goes down.",
+   "scene": "card",
+   "heading": "Kindness *works*",
+   "icon": "heart"
+  },
+  {
+   "line": "By ten A.M., companies are hiring based on it.",
+   "scene": "card",
+   "heading": "New *rules*",
+   "icon": {
+    "kind": "phone",
+    "text": "Now hiring. Max number: 2"
+   }
+  },
+  {
+   "line": "At work, your boss gives his usual Monday speech.",
+   "scene": "office",
+   "clock": "9:00 AM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.28,
+     "pose": "present",
+     "face": "happy",
+     "tag": "212"
+    },
+    {
+     "who": "you",
+     "x": 0.78,
+     "facing": -1,
+     "face": "blank",
+     "tag": "3"
+    }
+   ],
+   "props": [
+    {
+     "kind": "board",
+     "x": 0.52,
+     "text": "Monday goals"
+    }
+   ]
+  },
+  {
+   "line": "His number is two hundred and twelve.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "grin",
+    "tag": "212"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Then you notice. Everyone is staring at you.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "blank",
+     "tag": "1"
+    },
+    {
+     "who": "coworker",
+     "x": 0.45,
+     "face": "shocked",
+     "tag": "2"
+    },
+    {
+     "who": "you",
+     "x": 0.75,
+     "facing": -1,
+     "face": "nervous",
+     "sweat": true,
+     "tag": "3"
+    }
+   ]
+  },
+  {
+   "line": "You're the nice one. And your number is three.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "sweat": true,
+    "tag": "3"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "So who here hates you?",
+   "scene": "card",
+   "heading": "Suspect *number one*",
+   "icon": {
+    "kind": "text",
+    "text": "?",
+    "color": "#fac740"
+   }
+  },
+  {
+   "line": "Mike, from accounting, won't look at you.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "blank",
+    "facing": -1,
+    "tag": "1"
+   }
+  },
+  {
+   "line": "And then you remember.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Last year, Mike pitched an idea. You presented it. As yours.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.25,
+     "pose": "present",
+     "face": "smug"
+    },
+    {
+     "who": "boss",
+     "x": 0.78,
+     "facing": -1,
+     "face": "grin"
+    }
+   ],
+   "props": [
+    {
+     "kind": "board",
+     "x": 0.5,
+     "text": "My idea"
+    }
+   ]
+  },
+  {
+   "line": "You got promoted. He didn't.",
+   "scene": "card",
+   "heading": "You got *promoted*",
+   "icon": "chart_up"
+  },
+  {
+   "line": "So you finally say it.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.38,
+     "face": "nervous",
+     "tag": "3"
+    },
+    {
+     "who": "mike",
+     "x": 0.65,
+     "facing": -1,
+     "face": "blank"
+    }
+   ],
+   "bubble": {
+    "who": "you",
+    "text": "It was your idea. I'm sorry.",
+    "at": 0.6
+   }
+  },
+  {
+   "line": "He stares at you for a long time.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "sad",
+    "facing": -1
+   },
+   "bubble": {
+    "who": "mike",
+    "text": "...thanks.",
+    "at": 1.2
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Then your number flips. Three. Two.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "3",
+    "tag_to": "2",
+    "tag_at": 1.5
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "One down. Two to go.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "2|LEFT"
+   }
+  },
+  {
+   "line": "At lunch, you find out why the cookie lady has forty seven.",
+   "scene": "street",
+   "clock": "12:00 PM",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.4,
+     "pose": "point",
+     "face": "angry",
+     "tag": "47"
+    },
+    {
+     "who": "neighbor",
+     "x": 0.7,
+     "facing": -1,
+     "face": "worried",
+     "tag": "0"
+    }
+   ]
+  },
+  {
+   "line": "She runs the neighborhood association.",
+   "scene": "street",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "smug",
+    "tag": "47"
+   },
+   "bubble": {
+    "who": "grandma",
+    "text": "Your grass is too tall.",
+    "at": 0.3
+   }
+  },
+  {
+   "line": "But who else hates you?",
+   "scene": "paper",
+   "title": "Who's *number two*?",
+   "hide_title": true
+  },
+  {
+   "line": "You go through every name you know.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "from_x": -0.1,
+     "face": "worried",
+     "tag": "2",
+     "mark": "dots"
+    }
+   ]
+  },
+  {
+   "line": "Your mom. Your sister. Your best friend, Sam. Your ex.",
+   "scene": "card",
+   "heading": "The *list*",
+   "icon": {
+    "kind": "phone",
+    "text": "Mom. Sister. Sam. Jordan (ex)"
+   }
+  },
+  {
+   "line": "Your ex.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "2"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "You and Jordan dated for two years.",
+   "scene": "warm",
+   "icon": {
+    "kind": "photo",
+    "text": "Summer, 2021",
+    "size": 0.55
+   }
+  },
+  {
+   "line": "Then one night, you stopped answering. No goodbye.",
+   "scene": "card",
+   "heading": "You *ghosted*",
+   "icon": {
+    "kind": "phone",
+    "text": "Jordan: are you okay? Read 9:41 PM"
+   }
+  },
+  {
+   "line": "So you call, for the first time in three years.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "pose": "think",
+    "tag": "2"
+   },
+   "bubble": {
+    "who": "you",
+    "text": "Jordan... it's me.",
+    "at": 1.2
+   }
+  },
+  {
+   "line": "Silence. And then,",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "jordan",
+    "x": 0.5,
+    "face": "blank",
+    "facing": -1,
+    "label": "Jordan"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "three years, and you call now?",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "jordan",
+    "x": 0.5,
+    "face": "angry",
+    "facing": -1
+   },
+   "bubble": {
+    "who": "jordan",
+    "text": "Three years. And you call NOW?",
+    "at": 0.2
+   }
+  },
+  {
+   "line": "You tell the truth. You were scared.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubble": {
+    "who": "you",
+    "text": "I was scared. I'm sorry.",
+    "at": 0.4
+   }
+  },
+  {
+   "line": "Jordan hangs up.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "jordan",
+    "x": 0.5,
+    "face": "sad",
+    "facing": -1
+   },
+   "camera": "static"
+  },
+  {
+   "line": "You look up. Still two.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "2"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Some people don't forgive. But that still leaves one more.",
+   "scene": "paper",
+   "title": "Not everyone *forgives*.",
+   "hide_title": true
+  },
+  {
+   "line": "That night, your best friend Sam comes over.",
+   "scene": "kitchen",
+   "clock": "8:00 PM",
+   "cast": [
+    {
+     "who": "sam",
+     "x": 0.3,
+     "face": "happy",
+     "pose": "hold",
+     "tag": "0",
+     "label": "Sam"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "blank",
+     "tag": "2"
+    }
+   ],
+   "props": [
+    {
+     "kind": "dinner_table",
+     "x": 0.5,
+     "layer": "front"
+    }
+   ]
+  },
+  {
+   "line": "You can't take it anymore. You ask.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "sweat": true,
+    "facing": -1
+   },
+   "bubble": {
+    "who": "you",
+    "text": "Be honest. Is it you?",
+    "at": 0.6
+   }
+  },
+  {
+   "line": "Sam laughs.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "grin",
+    "tag": "0"
+   },
+   "bubble": {
+    "who": "sam",
+    "text": "Never. Not even once.",
+    "at": 0.4
+   }
+  },
+  {
+   "line": "And you believe it. Sam has never lied to you.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "happy",
+    "tag": "0"
+   },
+   "camera": "static"
+  },
+  {
+   "line": "So who is it? You've checked everyone.",
+   "scene": "card",
+   "heading": "Then *who*?",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "Almost everyone.",
+   "scene": "paper",
+   "title": "Almost *everyone*.",
+   "hide_title": true
+  },
+  {
+   "line": "At midnight, you brush your teeth and look in the mirror.",
+   "scene": "night",
+   "clock": "12:00 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.32,
+     "face": "blank",
+     "tag": "2"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "y": 0.8,
+     "scale": 1.25,
+     "facing": -1,
+     "face": "blank"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "x": 0.7,
+     "y": 0.83
+    }
+   ]
+  },
+  {
+   "line": "And you start listing everything you hate about the person staring back.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "blank",
+    "tag": "2"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Not smart enough. Not brave enough. Too late for everything.",
+   "scene": "card",
+   "heading": "The *list*",
+   "icon": {
+    "kind": "phone",
+    "text": "Not smart enough. Not brave enough. Too late."
+   }
+  },
+  {
+   "line": "And it hits you.",
+   "scene": "night",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.32,
+     "face": "sad"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "y": 0.8,
+     "scale": 1.25,
+     "facing": -1,
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "kind": "mirror",
+     "x": 0.7,
+     "y": 0.83
+    }
+   ],
+   "camera": "punch",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "line": "The third person who secretly hates you, is you.",
+   "scene": "paper",
+   "title": "Number three is *you*.",
+   "hide_title": true
+  },
+  {
+   "line": "So you say the only thing that's worked today.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "2"
+   },
+   "bubble": {
+    "who": "you",
+    "text": "I'm sorry.",
+    "at": 1.0
+   }
+  },
+  {
+   "line": "And the number drops. Two. One.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy",
+    "tag": "2",
+    "tag_to": "1",
+    "tag_at": 1.4
+   },
+   "camera": "push"
+  },
+  {
+   "line": "One left. Jordan. And you can live with that.",
+   "scene": "paper",
+   "title": "One *left*.",
+   "hide_title": true
+  },
+  {
+   "line": "You go to bed lighter than you've felt in years.",
+   "scene": "warm",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "happy",
+     "tag": "1"
+    }
+   ],
+   "props": [
+    {
+     "kind": "bed",
+     "x": 0.25
+    }
+   ]
+  },
+  {
+   "line": "Then, at eleven fifty nine,",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11:59|PM"
+   }
+  },
+  {
+   "line": "the number above your head changes. Two.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "1",
+    "tag_to": "2",
+    "tag_at": 1.3
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Someone new just started hating you.",
+   "scene": "paper",
+   "title": "Someone *new*.",
+   "hide_title": true
+  },
+  {
+   "line": "And whoever it is, just knocked on your front door.",
+   "scene": "night",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "shocked",
+     "sweat": true,
+     "tag": "2",
+     "mark": "!"
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "x": 0.25
+    }
+   ],
+   "camera": "push",
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "line": "What would your number say? Be honest. Tell me in the comments.",
+   "scene": "paper",
+   "title": "What would *yours* say?",
+   "hide_title": true
+  },
+  {
+   "line": "Want to know who's at the door? Subscribe. Part two is coming.",
+   "scene": "paper",
+   "title": "Part *two*?",
+   "hide_title": true
+  }
+ ]
+}

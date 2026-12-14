@@ -88,8 +88,11 @@ storyboard field is in `references/storyboard-schema.md`.
 - Hair: `bald curly afro bun spiky long ponytail cap fedora`
 - Icons: `vial hourglass gears gauge crowd xstamp number calendar chart_up chart_crash heart
   money phone photo text`
-- Props: `table papers desk bench board gift dinner_table door` (`"layer": "front"` to
+- Props: `table papers desk bench board gift dinner_table door mirror bed` (`"layer": "front"` to
   draw in front of the cast)
+- Number tag above a head: `"tag": "3"`, flipping live with `"tag_to": "2", "tag_at": 1.5`
+  (green at 0, yellow at 1-2, red above that). Good for any "everyone gets a visible number"
+  premise.
 - Extras: `mark` (`? ! anger heart dots`), `camera` (`push pull static punch`), `focus`,
   `from_x` (walk in), `dur`, `hide_title`.
 
@@ -97,6 +100,19 @@ When the needed visual doesn't exist, prefer an existing icon with a `text` labe
 `xstamp` "ANTIDOTE", `number` "24|HOURS") over inventing something new. To extend the library,
 add a branch to `icon()` / `prop()` in `scripts/stickfig.py` in the same flat style:
 one accent colour, rounded corners, pop-in.
+
+## Long-form YouTube recipe (3 min, combined with `viral-video-loops`)
+
+~560 words at 180 wpm ≈ 3:00, which is about 75 shots. Write the script in a
+`build_storyboard.py` that emits the JSON, so it's easy to trim. Measure with `--stills`
+(it prints the total length) and trim lines until you hit the target. Structure:
+hook + promise (0-10 s) → rules (10-25 s) → public chaos with one small mystery left open
+(25-55 s) → pattern interrupt, where the rules twist (~55 s) → 3 escalating suspects or
+stories, each one closing a loop and opening the next (1:05-2:40). Close the small mystery
+midway as a payoff. Twist reveal → cliffhanger that re-opens the main loop → comment question
+plus a part-2 CTA. Also deliver a loop map, title options, a description with chapters, and a
+thumbnail (a big close-up + the key visual + 3-4 words). The worked example is in
+`stick-videos/who-hates-you/` in this repo.
 
 ## Originality
 

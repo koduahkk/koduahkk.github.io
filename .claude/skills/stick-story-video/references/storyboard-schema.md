@@ -34,9 +34,9 @@
 | `dur` / `min_dur` | Force or floor the length (s). |
 | `audio` | Per-shot voice file (with `--voice files`). |
 | `scene` | `office street kitchen city night warm card paper` |
-| `cast` | Full-body characters: `who x y facing(1/-1) pose face sit sweat mark talk scale label from_x walk_time` |
-| `closeup` | One big head-and-shoulders: `who x facing face sweat mark talk label scale` |
-| `props` | `[{kind, x, y, scale, text, layer: back/front}]`. Kinds: `table papers desk bench board gift dinner_table door` |
+| `cast` | Full-body characters: `who x y facing(1/-1) pose face sit sweat mark tag tag_to tag_at talk scale label from_x walk_time` |
+| `closeup` | One big head-and-shoulders: `who x facing face sweat mark tag tag_to tag_at talk label scale` |
+| `props` | `[{kind, x, y, scale, text, layer: back/front}]`. Kinds: `table papers desk bench board gift dinner_table door mirror bed` |
 | `bubble` | `{who, text, at (s), cps, side}`. Typewriter speech bubble from that character's head. |
 | `heading` | Card heading, with `*word*` in yellow. |
 | `icon` | A name, or `{kind, text, color, size}`, or a list of them (shown side by side). |
