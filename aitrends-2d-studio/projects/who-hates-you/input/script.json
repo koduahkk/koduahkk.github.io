@@ -1,0 +1,555 @@
+[
+ {
+  "start": 0.05,
+  "end": 2.879,
+  "text": "Tomorrow, you wake up with a number floating above your head.",
+  "speaker": "narrator",
+  "shot": 0
+ },
+ {
+  "start": 3.079,
+  "end": 5.856,
+  "text": "It shows exactly how many people secretly hate you.",
+  "speaker": "narrator",
+  "shot": 1
+ },
+ {
+  "start": 6.056,
+  "end": 6.959,
+  "text": "Yours says three.",
+  "speaker": "narrator",
+  "shot": 2
+ },
+ {
+  "start": 7.256,
+  "end": 11.172,
+  "text": "By the end of this video, you'll know all three. The last one hurts the most.",
+  "speaker": "narrator",
+  "shot": 3
+ },
+ {
+  "start": 11.372,
+  "end": 14.282,
+  "text": "Monday, seven A.M. Everyone wakes up to it.",
+  "speaker": "narrator",
+  "shot": 4
+ },
+ {
+  "start": 14.482,
+  "end": 16.781,
+  "text": "Every person on Earth. No exceptions.",
+  "speaker": "narrator",
+  "shot": 5
+ },
+ {
+  "start": 16.981,
+  "end": 19.316,
+  "text": "It doesn't tell you who. Only how many.",
+  "speaker": "narrator",
+  "shot": 6
+ },
+ {
+  "start": 19.516,
+  "end": 22.791,
+  "text": "Not annoyed. Not jealous. Only real, quiet hate.",
+  "speaker": "narrator",
+  "shot": 7
+ },
+ {
+  "start": 22.991,
+  "end": 24.124,
+  "text": "And it updates live.",
+  "speaker": "narrator",
+  "shot": 8
+ },
+ {
+  "start": 24.324,
+  "end": 25.445,
+  "text": "And you can't hide it.",
+  "speaker": "narrator",
+  "shot": 9
+ },
+ {
+  "start": 25.645,
+  "end": 29.651,
+  "text": "You step outside. And right now, you're guessing what your own number would be.",
+  "speaker": "narrator",
+  "shot": 10
+ },
+ {
+  "start": 29.851,
+  "end": 32.982,
+  "text": "Your neighbor, who mows his lawn at six A.M.? Zero.",
+  "speaker": "narrator",
+  "shot": 11
+ },
+ {
+  "start": 33.182,
+  "end": 37.344,
+  "text": "But the sweet old lady who bakes cookies for the whole street? Forty seven.",
+  "speaker": "narrator",
+  "shot": 12
+ },
+ {
+  "start": 37.544,
+  "end": 39.149,
+  "text": "Nobody knows why. Yet.",
+  "speaker": "narrator",
+  "shot": 13
+ },
+ {
+  "start": 39.349,
+  "end": 42.576,
+  "text": "By eight, an influencer with forty million followers checks hers.",
+  "speaker": "narrator",
+  "shot": 14
+ },
+ {
+  "start": 42.776,
+  "end": 43.31,
+  "text": "Two million.",
+  "speaker": "narrator",
+  "shot": 15
+ },
+ {
+  "start": 43.976,
+  "end": 47.133,
+  "text": "A presidential candidate's number barely fits above his head.",
+  "speaker": "narrator",
+  "shot": 16
+ },
+ {
+  "start": 47.333,
+  "end": 50.871,
+  "text": "Because the world runs on one thing. Pretending we like each other.",
+  "speaker": "narrator",
+  "shot": 17
+ },
+ {
+  "start": 51.221,
+  "end": 52.297,
+  "text": "I LOVE your haircut!",
+  "speaker": "coworker",
+  "shot": 18
+ },
+ {
+  "start": 52.647,
+  "end": 53.611,
+  "text": "So good to see you!",
+  "speaker": "neighbor",
+  "shot": 19
+ },
+ {
+  "start": 53.961,
+  "end": 55.322,
+  "text": "Great idea, boss!",
+  "speaker": "mike",
+  "shot": 20
+ },
+ {
+  "start": 55.522,
+  "end": 57.672,
+  "text": "And in one morning, pretending is over.",
+  "speaker": "narrator",
+  "shot": 21
+ },
+ {
+  "start": 57.872,
+  "end": 60.143,
+  "text": "But then, something nobody expected.",
+  "speaker": "narrator",
+  "shot": 22
+ },
+ {
+  "start": 60.343,
+  "end": 63.845,
+  "text": "A man yells at a waiter. His number goes from five, to six.",
+  "speaker": "narrator",
+  "shot": 23
+ },
+ {
+  "start": 64.045,
+  "end": 67.783,
+  "text": "Within an hour, people figure it out. Be kind, and it goes down.",
+  "speaker": "narrator",
+  "shot": 24
+ },
+ {
+  "start": 67.983,
+  "end": 70.634,
+  "text": "At work, your boss gives his usual Monday speech.",
+  "speaker": "narrator",
+  "shot": 25
+ },
+ {
+  "start": 70.834,
+  "end": 72.947,
+  "text": "His number is two hundred and twelve.",
+  "speaker": "narrator",
+  "shot": 26
+ },
+ {
+  "start": 73.147,
+  "end": 75.555,
+  "text": "Then you notice. Everyone is staring at you.",
+  "speaker": "narrator",
+  "shot": 27
+ },
+ {
+  "start": 75.755,
+  "end": 77.953,
+  "text": "You're the nice one. And your number is three.",
+  "speaker": "narrator",
+  "shot": 28
+ },
+ {
+  "start": 78.153,
+  "end": 79.277,
+  "text": "So who here hates you?",
+  "speaker": "narrator",
+  "shot": 29
+ },
+ {
+  "start": 79.477,
+  "end": 81.738,
+  "text": "Mike, from accounting, won't look at you.",
+  "speaker": "narrator",
+  "shot": 30
+ },
+ {
+  "start": 81.938,
+  "end": 85.856,
+  "text": "Last year, Mike pitched an idea. You presented it. As yours.",
+  "speaker": "narrator",
+  "shot": 31
+ },
+ {
+  "start": 86.056,
+  "end": 87.881,
+  "text": "You got promoted. He didn't.",
+  "speaker": "narrator",
+  "shot": 32
+ },
+ {
+  "start": 88.081,
+  "end": 89.168,
+  "text": "So you finally say it.",
+  "speaker": "narrator",
+  "shot": 33
+ },
+ {
+  "start": 89.368,
+  "end": 91.265,
+  "text": "It was your idea. I'm sorry.",
+  "speaker": "you",
+  "shot": 33
+ },
+ {
+  "start": 91.465,
+  "end": 93.103,
+  "text": "He stares at you for a long time.",
+  "speaker": "narrator",
+  "shot": 34
+ },
+ {
+  "start": 93.303,
+  "end": 93.939,
+  "text": "Thanks.",
+  "speaker": "mike",
+  "shot": 34
+ },
+ {
+  "start": 94.139,
+  "end": 96.496,
+  "text": "Then your number flips. Three. Two.",
+  "speaker": "narrator",
+  "shot": 35
+ },
+ {
+  "start": 96.696,
+  "end": 98.234,
+  "text": "One down. Two to go.",
+  "speaker": "narrator",
+  "shot": 36
+ },
+ {
+  "start": 98.434,
+  "end": 101.654,
+  "text": "At lunch, you find out why the cookie lady has forty seven.",
+  "speaker": "narrator",
+  "shot": 37
+ },
+ {
+  "start": 101.854,
+  "end": 103.672,
+  "text": "She runs the neighborhood association.",
+  "speaker": "narrator",
+  "shot": 38
+ },
+ {
+  "start": 103.872,
+  "end": 105.104,
+  "text": "Your grass is too tall.",
+  "speaker": "grandma",
+  "shot": 38
+ },
+ {
+  "start": 105.304,
+  "end": 106.455,
+  "text": "But who else hates you?",
+  "speaker": "narrator",
+  "shot": 39
+ },
+ {
+  "start": 106.655,
+  "end": 110.625,
+  "text": "Your mom. Your sister. Your best friend, Sam. Your ex.",
+  "speaker": "narrator",
+  "shot": 40
+ },
+ {
+  "start": 110.825,
+  "end": 112.626,
+  "text": "You and Jordan dated for two years.",
+  "speaker": "narrator",
+  "shot": 41
+ },
+ {
+  "start": 112.826,
+  "end": 114.662,
+  "text": "Then one night, you just vanished.",
+  "speaker": "narrator",
+  "shot": 42
+ },
+ {
+  "start": 114.862,
+  "end": 117.267,
+  "text": "So you call, for the first time in three years.",
+  "speaker": "narrator",
+  "shot": 43
+ },
+ {
+  "start": 117.467,
+  "end": 118.855,
+  "text": "Jordan. It's me.",
+  "speaker": "you",
+  "shot": 43
+ },
+ {
+  "start": 119.055,
+  "end": 119.585,
+  "text": "Silence.",
+  "speaker": "narrator",
+  "shot": 44
+ },
+ {
+  "start": 120.405,
+  "end": 122.405,
+  "text": "Three years. And you call NOW?",
+  "speaker": "jordan",
+  "shot": 45
+ },
+ {
+  "start": 122.605,
+  "end": 123.51,
+  "text": "You tell the truth.",
+  "speaker": "narrator",
+  "shot": 46
+ },
+ {
+  "start": 123.71,
+  "end": 125.436,
+  "text": "I was scared. I'm sorry.",
+  "speaker": "you",
+  "shot": 46
+ },
+ {
+  "start": 125.636,
+  "end": 126.591,
+  "text": "Jordan hangs up.",
+  "speaker": "narrator",
+  "shot": 47
+ },
+ {
+  "start": 126.836,
+  "end": 128.313,
+  "text": "You look up. Still two.",
+  "speaker": "narrator",
+  "shot": 48
+ },
+ {
+  "start": 128.513,
+  "end": 131.792,
+  "text": "Some people don't forgive. But that still leaves one more.",
+  "speaker": "narrator",
+  "shot": 49
+ },
+ {
+  "start": 131.992,
+  "end": 134.467,
+  "text": "That night, your best friend Sam comes over.",
+  "speaker": "narrator",
+  "shot": 50
+ },
+ {
+  "start": 134.667,
+  "end": 136.713,
+  "text": "You can't take it anymore. You ask.",
+  "speaker": "narrator",
+  "shot": 51
+ },
+ {
+  "start": 136.913,
+  "end": 138.382,
+  "text": "Be honest. Is it you?",
+  "speaker": "you",
+  "shot": 51
+ },
+ {
+  "start": 138.582,
+  "end": 139.256,
+  "text": "Sam laughs.",
+  "speaker": "narrator",
+  "shot": 52
+ },
+ {
+  "start": 139.456,
+  "end": 141.138,
+  "text": "Never. Not even once.",
+  "speaker": "sam",
+  "shot": 52
+ },
+ {
+  "start": 141.338,
+  "end": 143.796,
+  "text": "And you believe it. Sam has never lied to you.",
+  "speaker": "narrator",
+  "shot": 53
+ },
+ {
+  "start": 143.996,
+  "end": 146.064,
+  "text": "So who is it? You've checked everyone.",
+  "speaker": "narrator",
+  "shot": 54
+ },
+ {
+  "start": 146.264,
+  "end": 147.225,
+  "text": "Almost everyone.",
+  "speaker": "narrator",
+  "shot": 55
+ },
+ {
+  "start": 147.464,
+  "end": 150.078,
+  "text": "At midnight, you brush your teeth and look in the mirror.",
+  "speaker": "narrator",
+  "shot": 56
+ },
+ {
+  "start": 150.278,
+  "end": 153.728,
+  "text": "And you start listing everything you hate about the person staring back.",
+  "speaker": "narrator",
+  "shot": 57
+ },
+ {
+  "start": 153.928,
+  "end": 156.03,
+  "text": "Not smart enough. Not brave enough.",
+  "speaker": "narrator",
+  "shot": 58
+ },
+ {
+  "start": 156.23,
+  "end": 157.057,
+  "text": "And it hits you.",
+  "speaker": "narrator",
+  "shot": 59
+ },
+ {
+  "start": 157.43,
+  "end": 160.082,
+  "text": "The third person who secretly hates you, is you.",
+  "speaker": "narrator",
+  "shot": 60
+ },
+ {
+  "start": 160.282,
+  "end": 162.563,
+  "text": "So you say the only thing that's worked today.",
+  "speaker": "narrator",
+  "shot": 61
+ },
+ {
+  "start": 162.763,
+  "end": 163.426,
+  "text": "I'm sorry.",
+  "speaker": "you",
+  "shot": 61
+ },
+ {
+  "start": 163.626,
+  "end": 165.937,
+  "text": "And the number drops. Two. One.",
+  "speaker": "narrator",
+  "shot": 62
+ },
+ {
+  "start": 166.137,
+  "end": 168.945,
+  "text": "One left. Jordan. And you can live with that.",
+  "speaker": "narrator",
+  "shot": 63
+ },
+ {
+  "start": 169.145,
+  "end": 171.274,
+  "text": "You go to bed lighter than you've felt in years.",
+  "speaker": "narrator",
+  "shot": 64
+ },
+ {
+  "start": 171.474,
+  "end": 173.216,
+  "text": "Then, at eleven fifty nine,",
+  "speaker": "narrator",
+  "shot": 65
+ },
+ {
+  "start": 173.416,
+  "end": 175.651,
+  "text": "the number above your head changes. Two.",
+  "speaker": "narrator",
+  "shot": 66
+ },
+ {
+  "start": 175.851,
+  "end": 177.695,
+  "text": "Someone new just started hating you.",
+  "speaker": "narrator",
+  "shot": 67
+ },
+ {
+  "start": 177.895,
+  "end": 180.576,
+  "text": "And whoever it is, just knocked on your front door.",
+  "speaker": "narrator",
+  "shot": 68
+ },
+ {
+  "start": 180.776,
+  "end": 184.223,
+  "text": "What would your number say? Be honest. Tell me in the comments.",
+  "speaker": "narrator",
+  "shot": 69
+ },
+ {
+  "start": 184.423,
+  "end": 188.312,
+  "text": "Want to know who's at the door? Subscribe. Part two is coming.",
+  "speaker": "narrator",
+  "shot": 70
+ }
+]

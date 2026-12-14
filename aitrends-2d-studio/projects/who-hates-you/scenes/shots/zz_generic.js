@@ -1,0 +1,306 @@
+// shots/zz_generic.js — data-driven shots for "Who secretly hates you". Every shot in story/shots.json is drawn
+// from its params (kind: wide | face | card | number | title | photo | mirror | end). A hand-written module that
+// registers the same id first wins (files load alphabetically; this one starts with zz).
+import { E, V, S, rng, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
+import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos } from '/engine/rig2d.js';
+import * as FX from '/engine/fx2d.js';
+import * as UI from '/engine/ui2d.js';
+import { SETS, mirror, board, dinnerTable, groundY } from '../sets/places.js';
+import { CAST, outfit } from '../cast.js';
+
+// ---------- sets + light direction (rim dir points from the figure toward the key light)
+const SETFN = {
+  ...SETS,
+  city: (g, t, cam) => SETS.city(g, t, cam, { mood: 'golden' }),
+  cityNight: (g, t, cam) => SETS.city(g, t, cam, { mood: 'night' }),
+  kitchenCool: (g, t, cam) => SETS.kitchen(g, t, cam, { mood: 'interiorCool' }),
+};
+const RIM = { office: [0, -1], street: [-1, -0.4], kitchen: [0, -1], kitchenCool: [0, -1], city: [0.2, -1], cityNight: [0.6, -0.8], bedroom: [-0.5, -0.8], bedroomNight: [-0.4, -0.9], bathroom: [0.7, -0.7], hallway: [-1, 0.2] };
+const MOOD = { office: 'golden', street: 'golden', kitchen: 'interiorWarm', kitchenCool: 'interiorCool', city: 'golden', cityNight: 'night', bedroom: 'golden', bedroomNight: 'night', bathroom: 'interiorCool', hallway: 'night' };
+const drawSet = (g, set, t, cam, o) => (SETFN[set] || SETS.bedroom)(g, t, cam, o);
+
+// ---------- helpers
+const camOf = (info, t) => {
+  const p = ease.inOut(clamp(t / info.dur)), sg = info.idx % 2 ? 1 : -1;
+  switch (info.camera) {
+    case 'push': return { z: 1 + 0.08 * p, x: sg * 18 * p };
+    case 'punch': { const k = ease.out(clamp(t / 0.3)), sh = shake(t, 6 * clamp(1 - t / 0.5)); return { z: 1 + 0.13 * k + 0.03 * p, x: sh[0] || 0, y: sh[1] || 0 }; }
+    case 'static': return { z: 1.01 + 0.02 * p, x: sg * 8 * p };
+    default: return { z: 1.02 + 0.05 * p, x: sg * (-36 + 72 * p) };
+  }
+};
+const blinkAt = (t, seed) => ((t + seed * 0.77) % (2.7 + (seed % 5) * 0.3)) > (2.58 + (seed % 5) * 0.3);
+const talkOf = (info, who, t) => {
+  for (const b of info.bubbles || []) if (b.who === who && t >= b.at && t <= b.at + b.len) return 0.35 + 0.65 * Math.abs(Math.sin((t - b.at) * 13.5));
+  return 0;
+};
+const speaking = (info, who, t) => (info.bubbles || []).some(b => b.who === who && t >= b.at - 0.05 && t <= b.at + b.len + 0.1);
+const seedOf = (who) => [...(who || 'x')].reduce((a, c) => a + c.charCodeAt(0), 0);
+const hateColor = (v) => { const ui = S().ui; return v === '?' ? ui.gold : (v === '0' ? ui.good : ui.accent); };
+
+// "What if *everyone* could see it?" -> segments [{s, hi}]
+const segs = (str) => str.split('*').map((s, i) => ({ s: s.toUpperCase(), hi: i % 2 === 1 })).filter(x => x.s);
+function richLine(g, str, x, y, size, o = {}) {
+  const ui = S().ui, parts = segs(str), sp = o.spacing ?? 2;
+  let sz = size; const width = () => parts.reduce((a, p) => a + measure(g, p.s, sz) + sp * p.s.length, 0);
+  const maxW = o.maxW ?? E.W * 0.86; while (width() > maxW && sz > 20) sz -= 2;
+  let xx = x - width() / 2;
+  for (const p of parts) {
+    const w = measure(g, p.s, sz) + sp * p.s.length, c = p.hi ? ui.gold : ui.cream;
+    text(g, p.s, xx, y, { size: sz, color: c, align: 'left', glow: p.hi ? 34 : 20, glowColor: p.hi ? alpha(ui.gold, 0.75) : 'rgba(255,140,60,.55)', spacing: sp, alpha: o.a ?? 1 });
+    xx += w;
+  }
+}
+
+// floating hate counter above a head. size = pill height
+function hateTag(g, x, y, a, t, size = 64) {
+  if (a.tag == null) return;
+  const ui = S().ui, k = ease.outBack(clamp(t / 0.35));
+  const at = a.tag_at ?? 1e9, flipping = a.tag_to != null;
+  let val = a.tag, fy = 1;
+  if (flipping) { const d = t - at; if (d > -0.16 && d < 0.16) fy = Math.max(0.04, Math.abs(d) / 0.16); if (d >= 0) val = a.tag_to; }
+  const col = hateColor(val), fs = size * 0.72, w = Math.max(size * 1.25, measure(g, val, fs, FONTS.ui, 900) + size * 0.7);
+  const yy = y + Math.sin(t * 2.2 + x * 0.01) * size * 0.05;
+  g.save(); g.translate(x, yy); g.scale(k, k * fy);
+  glow(g, 0, 0, size * 1.6, col, 0.35 + (flipping && t > at && t < at + 0.6 ? 0.5 * (1 - (t - at) / 0.6) : 0));
+  rr(g, -w / 2, -size / 2, w, size, size * 0.3); g.fillStyle = 'rgba(14,10,20,.88)'; g.fill();
+  g.lineWidth = Math.max(2, size * 0.05); g.strokeStyle = alpha(col, 0.9); g.stroke();
+  poly(g, [[-size * 0.12, size / 2], [size * 0.12, size / 2], [0, size / 2 + size * 0.16]], alpha(col, 0.9));
+  text(g, val, 0, size * 0.04, { size: fs, color: col, font: FONTS.ui, weight: 900, glow: size * 0.3, glowColor: alpha(col, 0.8) });
+  g.restore();
+  if (flipping && t > at && t < at + 0.7) FX.rings(g, x, yy, t - at, { r0: size * 0.6, r1: size * 2.2, color: col, a: 0.6, count: 2, speed: 1.6, w: 3 });
+}
+function mark(g, kind, x, y, t, s) {
+  if (!kind) return; const ui = S().ui, k = ease.outBack(clamp(t / 0.3)), wob = 1 + 0.08 * Math.sin(t * 9);
+  g.save(); g.translate(x, y); g.scale(k * wob * s, k * wob * s);
+  if (kind === 'anger') { g.strokeStyle = ui.accent; g.lineWidth = 6; g.lineCap = 'round'; for (const r of [0, 1, 2, 3]) { g.save(); g.rotate(r * Math.PI / 2); g.beginPath(); g.moveTo(6, 16); g.quadraticCurveTo(6, 6, 16, 6); g.stroke(); g.restore(); } }
+  else text(g, kind, 0, 0, { size: 70, color: ui.gold, font: FONTS.title, weight: 700, glow: 20, glowColor: alpha(ui.gold, 0.8) });
+  g.restore();
+}
+// typewriter speech bubble. anchor = speaker's head [x, y]; box sits above/beside it, clamped inside the frame
+function speech(g, b, t, hx, hy, size = 40, side = 1) {
+  if (t < b.at - 0.05) return;
+  const n = Math.min(b.text.length, Math.floor((t - b.at) * b.cps) + 1), shown = b.text.slice(0, Math.max(0, n));
+  const pad = size * 0.55, w = measure(g, b.text, size, FONTS.ui, 900) + pad * 2, h = size * 1.7, k = ease.outBack(clamp((t - b.at + 0.05) / 0.25));
+  let bx = side > 0 ? hx + size * 0.6 : hx - w - size * 0.6, by = hy - h - size * 0.9;
+  bx = clamp(bx, 40, E.W - w - 40); by = clamp(by, 30, E.H - h - 30);
+  const ink = S().ink, paper = S().feature, tx = clamp(hx + side * size * 0.3, bx + h * 0.4, bx + w - h * 0.4);
+  g.save(); g.translate(bx + w / 2, by + h / 2); g.scale(k, k); g.translate(-(bx + w / 2), -(by + h / 2));
+  g.fillStyle = 'rgba(0,0,0,.28)'; rr(g, bx + 6, by + 8, w, h, h * 0.42); g.fill();
+  poly(g, [[tx - size * 0.35, by + h - 2], [tx + size * 0.35, by + h - 2], [lerp(tx, hx, 0.6), lerp(by + h, hy, 0.55)]], paper);
+  rr(g, bx, by, w, h, h * 0.42); g.fillStyle = paper; g.fill();
+  text(g, shown, bx + pad, by + h / 2 + size * 0.04, { size, color: ink, font: FONTS.ui, weight: 900, align: 'left' });
+  if (n < b.text.length && Math.floor(t * 6) % 2 === 0) { const cw = measure(g, shown, size, FONTS.ui, 900); g.fillStyle = ink; g.fillRect(bx + pad + cw + 4, by + h / 2 - size * 0.4, size * 0.08, size * 0.8); }
+  g.restore();
+}
+
+// ---------- one figure in a wide shot. returns head position for tags/bubbles
+function figure(g, a, info, t, GY, M, set, sIn = 1.75) {
+  const of = outfit(a.who), sd = seedOf(a.who), s = sIn * (a.scale || 1);
+  let x = E.W * a.x, pose;
+  if (a.from_x != null) {
+    const k = ease.out(clamp(t / 1.8)); x = lerp(E.W * a.from_x, E.W * a.x, k);
+    pose = k < 0.97 ? walkPose(t * Math.PI * 2 * 0.9) : breathe(posesAt(t - 1.8, [[0, 'stand'], [0.3, a.pose || 'stand']]), t, 1, sd);
+  } else pose = breathe(posesAt(t, [[0, 'stand'], [0.25, a.pose || 'stand']]), t, 1, sd);
+  const o = { x, y: a.y != null ? E.H * a.y : GY, s, facing: a.facing ?? 1, pose, outfit: of, expr: a.expr || 'neutral', talk: talkOf(info, a.who, t), blink: blinkAt(t, sd), rim: { color: M.rim, dir: RIM[set] || [0, -1] } };
+  drawFigure(g, o);
+  const [hx, hy, hr] = headPos(o);
+  if (speaking(info, a.who, t)) FX.rings(g, hx, hy, t, { r0: hr * 1.3, r1: hr * 2.6, color: S().feature, a: 0.35, count: 2 });
+  return { hx, hy, hr, a };
+}
+
+function clockLabel(g, str, t) {
+  const ui = S().ui, k = ease.outBack(clamp((t - 0.1) / 0.4)); if (k <= 0) return;
+  g.save(); g.translate(V(110, 80), V(120, 170)); g.scale(k, k);
+  const w = measure(g, str, V(46, 50), FONTS.ui, 900) + 110; rr(g, -20, -42, w, 84, 22); g.fillStyle = 'rgba(12,16,30,.82)'; g.fill(); g.strokeStyle = alpha(ui.gold, 0.5); g.lineWidth = 2; g.stroke();
+  FX.clock(g, 22, 0, 26, 7 * 3600 + t * 400, { face: ui.cream });
+  text(g, str, 66, 2, { size: V(46, 50), color: ui.gold, font: FONTS.ui, weight: 900, align: 'left', glow: 14, glowColor: alpha(ui.gold, 0.6) });
+  g.restore();
+}
+
+// ---------- shot kinds
+function wide(g, t, info) {
+  const cam = camOf(info, t), set = info.shot.set;
+  const { GY, M } = drawSet(g, set, t, cam, {});
+  const props = info.props || [], cast = info.cast || [];
+  layer(g, cam, 1, (g) => {
+    for (const p of props) {
+      if (p.kind === 'board') board(g, E.W * p.x, GY, t, M, (p.text || '').toUpperCase(), false);
+      if (p.kind === 'dinner_table' && p.layer !== 'front') dinnerTable(g, E.W * p.x, GY, M);
+    }
+    const heads = cast.map(a => figure(g, a, info, t, GY, M, set));
+    for (const p of props) if (p.kind === 'dinner_table' && p.layer === 'front') dinnerTable(g, E.W * p.x, GY + 6, M);
+    for (const h of heads) { hateTag(g, h.hx, h.hy - h.hr * 2.6, h.a, t, 66); mark(g, h.a.mark, h.hx + h.hr * 1.8 * (h.a.facing ?? 1), h.hy - h.hr * 1.4, t, 1); }
+    for (const b of info.bubbles || []) { const h = heads.find(h => h.a.who === b.who); if (h) speech(g, b, t, h.hx, h.hy - h.hr * 4.2, 46, h.hx < E.W / 2 ? 1 : -1); }
+  });
+  if (info.tagsky) layer(g, cam, 0.55, (g) => { const r = rng(7); for (let i = 0; i < 26; i++) { const x = r() * E.W, y = GY - 120 - r() * 380, v = String(Math.floor(r() ** 3 * 60)); hateTag(g, x, y, { tag: v }, t - 0.3 - i * 0.09, 34 + r() * 14); } });
+  FX.dust(g, t, { count: 40, a: 0.35, seed: info.idx });
+  if (info.clock) clockLabel(g, info.clock, t);
+}
+
+function faceShot(g, t, info) {
+  const cam = camOf(info, t), set = info.shot.set, a = info.closeup, sg = info.idx % 2 ? 1 : -1;
+  const M = mood(MOOD[set] || 'dusk');
+  blurLayer(g, 14, (g) => drawSet(g, set, t, { z: 1.6, x: sg * 220 + t * 6 * sg, y: -150 }, {})); veil(g, '#0b0710', 0.32);
+  const of = outfit(a.who), sd = seedOf(a.who), hasB = (info.bubbles || []).length > 0, facing = a.facing ?? 1;
+  const r = V(250, 280), cx = E.W * (hasB ? (facing > 0 ? 0.36 : 0.36) : 0.5), cy = E.H * V(0.66, 0.6);
+  layer(g, cam, 1, (g) => {
+    const rd = RIM[set] || [0, -1];
+    glow(g, cx + rd[0] * r * 1.2, cy - r * 0.8, r * 2.2, M.rim, 0.18);
+    bigFace(g, cx, cy, r, { outfit: of, expr: a.expr || 'neutral', talk: talkOf(info, a.who, t), blink: blinkAt(t, sd), look: [facing * 0.25, -0.05], rimColor: M.rim, rimSide: rd[0] >= 0 ? 1 : -1, tilt: Math.sin(t * 0.6 + sd) * 0.015 });
+    if (speaking(info, a.who, t)) FX.rings(g, cx, cy, t, { r0: r * 1.1, r1: r * 1.6, color: S().feature, a: 0.18, count: 2 });
+    hateTag(g, cx, cy - r * 1.42, a, t, 92);
+    if (a.label) text(g, a.label.toUpperCase(), cx, cy + r * 1.05, { size: V(30, 34), color: S().ui.cream, font: FONTS.ui, weight: 900, spacing: 4, alpha: ease.out(clamp((t - 0.2) / 0.4)) * 0.85 });
+    for (const b of info.bubbles || []) speech(g, b, t, cx + r * 0.75, cy - r * 0.55, 54, 1);
+  });
+  FX.dust(g, t, { count: 30, a: 0.3, seed: info.idx, size: 3 });
+}
+
+// ---- blueprint icons
+const B = () => S().ui.blueprint;
+function icon(g, ic, t, cx, cy) {
+  const ui = S().ui, kind = typeof ic === 'string' ? ic : ic.kind, txt = ic.text || '', col = ic.color ? ui.accent : null;
+  const draw = ease.out(clamp((t - 0.15) / 0.8));
+  if (kind === 'crowd') {
+    const n = 7, gap = 200;
+    for (let i = 0; i < n; i++) {
+      const x = cx + (i - 3) * gap, k = ease.outBack(clamp((t - 0.1 - i * 0.07) / 0.4)), hot = col && [1, 3, 6].includes(i);
+      if (k <= 0) continue;
+      UI.lineFigure(g, { x, y: cy + 210, s: 1.45 * k, color: hot && t > 0.9 ? ui.accent : '#e8f0ff' });
+      const tk = clamp((t - 0.6 - i * 0.08) / 0.3);
+      if (tk > 0) { const v = hot ? '!' : (col ? '' : String([0, 3, 1, 12, 0, 2, 5][i])); if (v) { g.save(); g.globalAlpha *= tk; rr(g, x - 34, cy - 170, 68, 50, 14); g.fillStyle = 'rgba(14,10,20,.9)'; g.fill(); g.strokeStyle = hot ? ui.accent : B(); g.lineWidth = 2; g.stroke(); text(g, v, x, cy - 144, { size: 34, color: hot ? ui.accent : ui.gold, font: FONTS.ui, weight: 900 }); g.restore(); } }
+      if (hot && t > 0.9) glow(g, x, cy + 40, 120, ui.accent, 0.25 * clamp((t - 0.9) / 0.4));
+    }
+  } else if (kind === 'xstamp') {
+    const w = 520, h = 200; g.save(); g.globalAlpha *= draw; rr(g, cx - w / 2, cy - h / 2, w, h, 18); g.strokeStyle = B(); g.lineWidth = 4; g.stroke();
+    text(g, txt === 'HAT' ? 'HIDE IT' : txt, cx, cy + 4, { size: 92, color: '#e8f0ff', font: FONTS.title, weight: 700, spacing: 6 }); g.restore();
+    const k = ease.outBack(clamp((t - 0.7) / 0.3)); if (k > 0) { g.save(); g.translate(cx, cy); g.scale(k * 1.0, k * 1.0); g.rotate(-0.08); seg(g, [[-200, -130], [200, 130]], 26, ui.accent); seg(g, [[200, -130], [-200, 130]], 26, ui.accent); g.restore(); glow(g, cx, cy, 300, ui.accent, 0.2 * k); }
+  } else if (kind === 'gauge') {
+    const R = 250, a0 = Math.PI, a1 = Math.PI * 2; g.lineWidth = 34; g.lineCap = 'butt';
+    const zones = [[0, 0.5, ui.good], [0.5, 0.78, ui.gold], [0.78, 1, ui.accent]];
+    for (const [z0, z1, c] of zones) { g.strokeStyle = alpha(c, 0.85); g.beginPath(); g.arc(cx, cy + 120, R, a0 + (a1 - a0) * z0, a0 + (a1 - a0) * Math.min(z1, z0 + (z1 - z0) * clamp(draw * 1.4))); g.stroke(); }
+    const v = 0.12 + 0.8 * ease.inOut(clamp((t - 0.6) / 1.4)) + Math.sin(t * 9) * 0.01, ang = a0 + (a1 - a0) * v;
+    seg(g, [[cx, cy + 120], [cx + Math.cos(ang) * R * 0.85, cy + 120 + Math.sin(ang) * R * 0.85]], 10, '#e8f0ff'); circle(g, cx, cy + 120, 18, '#e8f0ff');
+    text(g, txt, cx, cy + 200, { size: 52, color: ui.cream, font: FONTS.ui, weight: 900, spacing: 6, alpha: draw });
+  } else if (kind === 'phone') {
+    const w = 640, h = 600, x0 = cx - w / 2, y0 = cy - h / 2 + 20; rr(g, x0, y0, w, h, 46); g.fillStyle = '#0d1424'; g.fill(); g.strokeStyle = B(); g.lineWidth = 5; g.stroke();
+    rr(g, cx - 50, y0 + 18, 100, 16, 8); g.fillStyle = alpha(B(), 0.5); g.fill();
+    const lines = txt.split(/(?<=[.?!:])\s+/);
+    lines.forEach((ln, i) => {
+      const k = ease.outBack(clamp((t - 0.35 - i * 0.55) / 0.3)); if (k <= 0) return;
+      const fs = 46, bw = Math.min(w - 60, measure(g, ln, fs, FONTS.ui, 900) + 50), by = y0 + 90 + i * 118;
+      g.save(); g.translate(x0 + 30, by); g.scale(k, k); rr(g, 0, 0, bw, 92, 28); g.fillStyle = i === 0 && lines.length > 1 && ln.endsWith(':') ? alpha(ui.gold, 0.25) : 'rgba(143,184,232,.2)'; g.fill();
+      text(g, ln, 25, 48, { size: fs, color: ln.startsWith('Read') ? ui.accent : '#e8f0ff', font: FONTS.ui, weight: 900, align: 'left' }); g.restore();
+    });
+    if (t > 0.3 && t < 1.2) { const sh = Math.sin(t * 60) * 5; FX.rings(g, cx + sh, y0, t, { r0: 30, r1: 120, color: ui.gold, a: 0.5 }); }
+  } else if (kind === 'heart') {
+    g.save(); g.translate(cx, cy + 20); const s = 9 * (1 + 0.04 * Math.sin(t * 7)); g.scale(s, s); g.beginPath();
+    g.moveTo(0, 10); g.bezierCurveTo(-24, -6, -12, -26, 0, -14); g.bezierCurveTo(12, -26, 24, -6, 0, 10); g.restore();
+    g.save(); g.strokeStyle = ui.accent; g.lineWidth = 8; g.setLineDash([2000]); g.lineDashOffset = 2000 * (1 - draw); g.stroke(); g.restore();
+    const k = ease.out(clamp((t - 1.0) / 0.5)); if (k > 0) { text(g, '6', cx - 330, cy, { size: 120, color: ui.accent, font: FONTS.ui, weight: 900, alpha: k }); seg(g, [[cx - 260, cy], [cx - 200, cy]], 6, alpha(B(), k)); text(g, '5', cx + 330, cy, { size: 120, color: ui.good, font: FONTS.ui, weight: 900, alpha: clamp((t - 1.5) / 0.4), glow: 20, glowColor: alpha(ui.good, 0.6) }); seg(g, [[cx + 200, cy], [cx + 260, cy]], 6, alpha(B(), k)); }
+  } else if (kind === 'gears') {
+    const gear = (x, y, R, n, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.strokeStyle = B(); g.lineWidth = 6; g.beginPath(); for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * Math.PI * 2, rr2 = i % 2 ? R : R * 0.82; g.lineTo(Math.cos(a) * rr2, Math.sin(a) * rr2); } g.closePath(); g.stroke(); ring(g, 0, 0, R * 0.3, 6, ui.gold); g.restore(); };
+    gear(cx - 130, cy, 170, 12, t * 0.8); gear(cx + 150, cy + 120, 120, 9, -t * 0.8 * 12 / 9 + 0.2);
+    text(g, '"I LOVE IT!"', cx + 250, cy - 150, { size: 44, color: ui.gold, font: FONTS.ui, weight: 900, alpha: clamp((t - 0.6) / 0.4), glow: 14, glowColor: alpha(ui.gold, 0.6) });
+  } else if (kind === 'chart_up') {
+    const x0 = cx - 360, y0 = cy + 200, pts = [[0, 0], [160, -60], [320, -40], [480, -200], [700, -380]];
+    seg(g, [[x0, y0 - 420], [x0, y0], [x0 + 760, y0]], 4, alpha(B(), 0.7));
+    g.strokeStyle = ui.good; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); const n = draw * (pts.length - 1);
+    g.moveTo(x0, y0); for (let i = 1; i < pts.length; i++) { const f = clamp(n - (i - 1)); if (f <= 0) break; g.lineTo(x0 + lerp(pts[i - 1][0], pts[i][0], f), y0 + lerp(pts[i - 1][1], pts[i][1], f)); } g.stroke();
+    if (draw > 0.98) { poly(g, [[x0 + 700, y0 - 410], [x0 + 735, y0 - 360], [x0 + 670, y0 - 362]], ui.good); text(g, 'YOU', x0 + 700, y0 - 450, { size: 40, color: ui.good, font: FONTS.ui, weight: 900 }); }
+    const k = clamp((t - 1.0) / 0.4); seg(g, [[x0, y0 - 6], [x0 + 700 * k, y0 - 6]], 8, alpha(ui.accent, 0.8)); if (k > 0.9) text(g, 'MIKE', x0 + 700, y0 - 40, { size: 34, color: ui.accent, font: FONTS.ui, weight: 900 });
+  } else if (kind === 'text') {
+    const k = ease.outBack(clamp((t - 0.1) / 0.4)); text(g, txt, cx, cy + 20, { size: 360 * k + 1, color: ui.gold, font: FONTS.title, weight: 700, glow: 50, glowColor: alpha(ui.gold, 0.7) });
+  }
+}
+
+function card(g, t, info) {
+  const z = 1 + 0.04 * ease.inOut(clamp(t / info.dur)), cam = { z, x: 0 };
+  UI.blueprint(g);
+  layer(g, cam, 1, (g) => {
+    if (info.heading) richLine(g, info.heading, E.W / 2, V(150, 260), V(78, 84), { a: ease.out(clamp(t / 0.3)) });
+    icon(g, info.icon || 'crowd', t, E.W / 2, E.H * 0.56);
+  });
+  FX.dust(g, t, { count: 25, a: 0.18, color: '#bcd6ff', seed: info.idx });
+}
+
+function numberCard(g, t, info) {
+  const ui = S().ui, [big, small] = (info.icon.text || '').split('|'), k = ease.outBack(clamp((t - 0.05) / 0.4));
+  UI.blueprint(g);
+  layer(g, { z: 1 + 0.05 * clamp(t / info.dur) }, 1, (g) => {
+    const flick = info.idx === 65 && Math.floor(t * 2) % 2 === 1 ? 0.75 : 1;
+    text(g, big, E.W / 2, E.H * 0.47, { size: 300 * k + 1, color: info.idx === 65 ? ui.accent : ui.gold, font: FONTS.ui, weight: 900, glow: 60, glowColor: alpha(info.idx === 65 ? ui.accent : ui.gold, 0.7), alpha: flick });
+    text(g, small, E.W / 2, E.H * 0.72, { size: 70, color: ui.cream, font: FONTS.title, weight: 700, spacing: 12, alpha: clamp((t - 0.4) / 0.3) });
+  });
+}
+
+function titleShot(g, t, info) {
+  const set = info.shot.set, cam = camOf(info, t), sg = info.idx % 2 ? 1 : -1;
+  if (info.cast) {           // shot 1: the set sharp, hero + title in the sky
+    const { GY, M } = drawSet(g, set, t, cam, {});
+    layer(g, cam, 1, (g) => { for (const a of info.cast) { const h = figure(g, a, info, t, GY, M, set, 1.6); hateTag(g, h.hx, h.hy - h.hr * 3.0, { ...a, tag: t > 1.2 ? '?' : null }, t - 1.2, 70); } });
+    FX.dust(g, t, { count: 40, a: 0.35 });
+    richLine(g, info.title, E.W / 2, V(170, 300), V(84, 80), { a: ease.out(clamp((t - 0.3) / 0.5)) * clamp((info.dur - t) / 0.3) });
+    return;
+  }
+  blurLayer(g, 16, (g) => drawSet(g, set, t, { z: 1.4 + 0.05 * t, x: sg * 150, y: -100 }, {})); veil(g, '#0a0610', 0.55);
+  if (info.idx === 22) { const gl = Math.floor(t * 18) % 5 === 0 && t < 0.8; if (gl) { g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = 'rgba(255,60,90,.12)'; g.fillRect(0, E.H * ((t * 7) % 1), E.W, 60); g.restore(); } }
+  const k = ease.outBack(clamp(t / 0.45)), z = 0.9 + 0.1 * k + 0.03 * t;
+  g.save(); g.translate(E.W / 2, E.H / 2); g.scale(z, z); g.translate(-E.W / 2, -E.H / 2);
+  richLine(g, info.title, E.W / 2 + (info.idx === 22 && t < 0.8 ? Math.sin(t * 90) * 8 : 0), E.H / 2, V(110, 96), { a: clamp(t / 0.25) * clamp((info.dur - t) / 0.25) });
+  g.restore();
+  FX.dust(g, t, { count: 50, a: 0.3 });
+}
+
+function photo(g, t, info) {
+  const ui = S().ui, sg = 1;
+  blurLayer(g, 14, (g) => drawSet(g, 'bedroom', t, { z: 1.5, x: 120 + t * 10, y: -120 }, {})); veil(g, '#0b0710', 0.3);
+  const z = 1 + 0.06 * ease.inOut(clamp(t / info.dur));
+  g.save(); g.translate(E.W / 2, E.H / 2); g.scale(z, z); g.rotate(-0.04 + 0.01 * t);
+  const w = 620, h = 700; g.fillStyle = 'rgba(0,0,0,.35)'; rr(g, -w / 2 + 14, -h / 2 + 18, w, h, 8); g.fill();
+  rr(g, -w / 2, -h / 2, w, h, 8); g.fillStyle = '#f2ece0'; g.fill();
+  const iw = w - 60, ih = h - 170, ix = -iw / 2, iy = -h / 2 + 30;
+  g.save(); g.beginPath(); g.rect(ix, iy, iw, ih); g.clip();
+  const M = mood('golden'); g.fillStyle = linGrad(g, 0, iy, 0, iy + ih, M.sky); g.fillRect(ix, iy, iw, ih);
+  FX.sun(g, ix + iw * 0.5, iy + ih * 0.62, 50, '#fff3dc', M.key, 3);
+  g.fillStyle = shade(M.dark, 0.1); g.fillRect(ix, iy + ih * 0.78, iw, ih);
+  for (const [who, dx, f] of [['you', -70, 1], ['jordan', 70, -1]]) drawFigure(g, { x: dx, y: iy + ih * 0.84, s: 1.25, facing: f, outfit: outfit(who), pose: POSES.relaxed, expr: 'happy', rim: { color: M.rim, dir: [0, -1] } });
+  circle(g, 0, iy + ih * 0.84 - 250, 0, '#fff');
+  g.restore();
+  text(g, info.icon.text, 0, h / 2 - 68, { size: 50, color: '#3a2a30', font: FONTS.title, weight: 700, italic: false });
+  g.restore();
+  FX.dust(g, t, { count: 30, a: 0.3 });
+}
+
+function mirrorShot(g, t, info) {
+  const cam = camOf(info, t), set = 'bathroom', [real, refl] = info.cast, mp = (info.props || []).find(p => p.kind === 'mirror');
+  const mx = E.W * (mp?.x ?? 0.7);
+  const { GY, M } = SETS.bathroom(g, info.freeze ? 0 : t, cam, { mirrorX: mx });
+  layer(g, cam, 1, (g) => {
+    mirror(g, mx, GY, M, (g, x, top, w, h) => {
+      drawFigure(g, { x: x - 30, y: top + h * 0.42 + 500, s: 2.4, facing: -1, pose: breathe(POSES.stand, info.freeze ? 0 : t, 1, 3), outfit: outfit('you'), expr: refl.expr, blink: !info.freeze && blinkAt(t, 9), rim: { color: M.rim, dir: [0.7, -0.7] } });
+      veil(g, '#4a5a90', 0.15);
+    });
+    const h = figure(g, { ...real, x: 0.36, pose: 'stand' }, info, info.freeze ? 0 : t, GY, M, set, 2.0);
+    hateTag(g, h.hx, h.hy - h.hr * 2.6, real, t, 70);
+  });
+  if (info.freeze) {
+    g.save(); g.globalCompositeOperation = 'lighter'; FX.drops(g, t, { count: 60, rMin: 2, rMax: 9, drift: 2 }); g.restore();
+    veil(g, '#7aa0ff', 0.12, 'source-over');
+    FX.rings(g, mx - 30, GY - 600, t, { r0: 60, r1: 300, color: '#cfe0ff', a: 0.4, speed: 0.6 });
+  } else FX.dust(g, t, { count: 30, a: 0.25, color: '#cfe0ff' });
+}
+
+function endShot(g, t, info) {
+  UI.endScreen(g, t, { question: 'Part two?', cast: ['you', 'mike', 'boss', 'coworker', 'grandma', 'neighbor', 'jordan', 'sam'].map(outfit), rim: mood('dusk').rim });
+  // the door that knocked: small, lit, in the corner, slowly opening
+  const k = ease.inOut(clamp((t - 1) / 3));
+  FX.door(g, { x: E.W - 260, y: E.H - 170, w: 130, h: 260, color: '#3a2a36', open: 0.15 + 0.25 * k, light: '#ffd59a' });
+  text(g, 'WHO\'S AT THE DOOR?', E.W - 195, E.H - 470, { size: 30, color: S().ui.gold, font: FONTS.ui, weight: 900, alpha: clamp((t - 1.2) / 0.5) });
+}
+
+const KIND = { wide, face: faceShot, card, number: numberCard, title: titleShot, photo, mirror: mirrorShot, end: endShot };
+for (const sh of E.shots || []) {
+  if (getShot(sh.id)) continue;
+  registerShot(sh.id, { draw(g, t, info) { (KIND[info.kind] || wide)(g, t, info); } });
+}

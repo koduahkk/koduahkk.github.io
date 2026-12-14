@@ -39,6 +39,47 @@ storyboard field is in `references/storyboard-schema.md`.
    Pair with the `viral-video-loops` skill: every sentence answers the last one and opens a new
    question.
 
+## Standing rules for final renders (always)
+
+- **Render the final video with the aiTrends 2D Studio plugin** (`aitrends-2d-studio:make-2d-video`,
+  installed at `aitrends-2d-studio/` in this repo). Use this skill's scripts to write the script,
+  storyboard and voices and to time everything, then hand off to the plugin for the animation and
+  the final MP4. The cairo renderer here (`make_video.py`) is only for quick drafts and stills.
+- **Always 1080p.** Create the plugin project with `--resolution 1080p` (16:9 for YouTube, 9:16 for Shorts).
+- **Always generate background music and sound effects** when the video needs them, which is
+  almost always. Fill `music` sections, per-shot `sfx` and `amb` beds in `story/shots.json`, then
+  run `audio/mix.py`. It ducks under the voice and normalises to -14 LUFS.
+
+### Bridge: storyboard → plugin project
+```bash
+# 1. export the narration + character voices and the exact timing from this skill
+python3 scripts/make_video.py story.json x --voice espeak --export /tmp/exp   # voiceover.wav, cues.json, storyboard_timed.json
+# 2. create the plugin project at 1080p and import the timestamps (no Whisper needed)
+cd aitrends-2d-studio
+python3 tools/new_project.py --name <slug> --voice /tmp/exp/voiceover.wav --script /tmp/exp/cues.json --aspect 16:9 --resolution 1080p --title "<title>"
+python3 tools/parse_script.py --project projects/<slug> --script projects/<slug>/input/script.json
+# 3. story/shots.json from the timed storyboard: sets, shot kinds, transitions, music, sfx, amb
+python3 projects/<slug>/tools/build_shots.py /tmp/exp/storyboard_timed.json
+# 4. QC, then render and mix (in this container the browser needs PW_CHROMIUM)
+export PW_CHROMIUM=/opt/pw-browsers/chromium
+node render.mjs --project projects/<slug> --sheet --scale 0.5     # read every build/sheets/sheet_XX.png
+node render.mjs --project projects/<slug> --from 0 --to 30 --scale 0.5
+node render.mjs --project projects/<slug>                          # final 1080p frames
+python3 audio/mix.py --project projects/<slug>                     # music + SFX + voice -> out/<title>.mp4
+```
+The worked example is `aitrends-2d-studio/projects/who-hates-you/`. Copy its `tools/build_shots.py`
+(the per-index `SET`/`IN`/`EXTRA` maps are the creative choices you edit), `scenes/sets/places.js`
+(office, street, kitchen, city, bedroom, bathroom + mirror, hallway) and `scenes/shots/zz_generic.js`.
+`zz_generic.js` draws every shot from its params:
+- `wide`: figures with hate tags, bubbles and clock
+- `face`: `bigFace` close-up
+- `card` / `number`: blueprint infographics
+- `title`, `photo`, `mirror` (with a freeze option) and `end`
+
+Hand-write a `scenes/shots/NN_name.js` that registers an id to override any shot.
+`render.mjs` in this repo reads `PW_CHROMIUM` for the browser path. The preinstalled
+Chromium differs from the kit's pinned Playwright build.
+
 ## Workflow
 
 1. **Premise**: get or propose 3 options for "What if [one rule of reality changes] for [time]?"
@@ -53,11 +94,11 @@ storyboard field is in `references/storyboard-schema.md`.
 3. **Write the storyboard JSON**: one shot per narration sentence. Copy
    `examples/bank-balance.json` as a template. Define characters once (hair, colours, glasses,
    jacket/tie) and keep them consistent. Give each named character a `label` the first time.
-4. **Preview stills**, check composition, then render:
+4. **Preview stills**, check composition, then draft-render. Do the final render in the aiTrends plugin (see *Standing rules*):
    ```bash
    python3 scripts/make_video.py story.json out.mp4 --stills /tmp/stills   # one PNG per shot
    python3 scripts/make_video.py story.json out.mp4 --preview              # fast 540p draft
-   python3 scripts/make_video.py story.json out.mp4                        # final 1080p
+   python3 scripts/make_video.py story.json out.mp4                        # 1080p cairo draft (final: plugin, see Standing rules)
    python3 scripts/make_video.py story.json x --stills /tmp/s --timings t.tsv  # shot start times → chapters
    ```
    Requirements: `pip install pycairo numpy pillow`, `ffmpeg`, plus `espeak-ng` for the
@@ -68,7 +109,7 @@ storyboard field is in `references/storyboard-schema.md`.
    lines and use `--voice files` with `"audio": "vo/03.wav"` on each shot. Shot lengths always
    follow the narration.
    Characters who speak get their own voices automatically (see *Character voices*).
-6. **Music & SFX**: `--music auto` synthesizes a quiet, curious minor-key bed (Am-F-C-G,
+6. **Music & SFX** (always on. In the plugin they come from `shots.json` → `audio/mix.py`; the cairo draft uses this): `--music auto` synthesizes a quiet, curious minor-key bed (Am-F-C-G,
    84 bpm) about 16 dB under the voice, ducked while speaking. Pop SFX on icon, clock and
    bubble pop-ins, and typing ticks under bubbles, are added automatically. Pass a royalty-free
    track path to use your own.

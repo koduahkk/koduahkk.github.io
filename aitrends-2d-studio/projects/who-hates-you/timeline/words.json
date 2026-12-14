@@ -1,0 +1,2840 @@
+{
+ "source": "script:script.json",
+ "words": [
+  {
+   "word": "Tomorrow,",
+   "start": 0.05,
+   "end": 0.442
+  },
+  {
+   "word": "you",
+   "start": 0.476,
+   "end": 0.655
+  },
+  {
+   "word": "wake",
+   "start": 0.67,
+   "end": 0.884
+  },
+  {
+   "word": "up",
+   "start": 0.903,
+   "end": 1.045
+  },
+  {
+   "word": "with",
+   "start": 1.058,
+   "end": 1.272
+  },
+  {
+   "word": "a",
+   "start": 1.29,
+   "end": 1.397
+  },
+  {
+   "word": "number",
+   "start": 1.406,
+   "end": 1.692
+  },
+  {
+   "word": "floating",
+   "start": 1.716,
+   "end": 2.073
+  },
+  {
+   "word": "above",
+   "start": 2.104,
+   "end": 2.354
+  },
+  {
+   "word": "your",
+   "start": 2.375,
+   "end": 2.589
+  },
+  {
+   "word": "head.",
+   "start": 2.608,
+   "end": 2.857
+  },
+  {
+   "word": "It",
+   "start": 3.079,
+   "end": 3.247
+  },
+  {
+   "word": "shows",
+   "start": 3.261,
+   "end": 3.554
+  },
+  {
+   "word": "exactly",
+   "start": 3.58,
+   "end": 3.957
+  },
+  {
+   "word": "how",
+   "start": 3.989,
+   "end": 4.199
+  },
+  {
+   "word": "many",
+   "start": 4.217,
+   "end": 4.468
+  },
+  {
+   "word": "people",
+   "start": 4.49,
+   "end": 4.825
+  },
+  {
+   "word": "secretly",
+   "start": 4.854,
+   "end": 5.273
+  },
+  {
+   "word": "hate",
+   "start": 5.31,
+   "end": 5.561
+  },
+  {
+   "word": "you.",
+   "start": 5.583,
+   "end": 5.834
+  },
+  {
+   "word": "Yours",
+   "start": 6.056,
+   "end": 6.333
+  },
+  {
+   "word": "says",
+   "start": 6.357,
+   "end": 6.594
+  },
+  {
+   "word": "three.",
+   "start": 6.615,
+   "end": 6.931
+  },
+  {
+   "word": "By",
+   "start": 7.256,
+   "end": 7.409
+  },
+  {
+   "word": "the",
+   "start": 7.423,
+   "end": 7.614
+  },
+  {
+   "word": "end",
+   "start": 7.631,
+   "end": 7.823
+  },
+  {
+   "word": "of",
+   "start": 7.839,
+   "end": 7.993
+  },
+  {
+   "word": "this",
+   "start": 8.006,
+   "end": 8.236
+  },
+  {
+   "word": "video,",
+   "start": 8.256,
+   "end": 8.562
+  },
+  {
+   "word": "you'll",
+   "start": 8.589,
+   "end": 8.896
+  },
+  {
+   "word": "know",
+   "start": 8.922,
+   "end": 9.152
+  },
+  {
+   "word": "all",
+   "start": 9.172,
+   "end": 9.364
+  },
+  {
+   "word": "three.",
+   "start": 9.381,
+   "end": 9.687
+  },
+  {
+   "word": "The",
+   "start": 9.714,
+   "end": 9.906
+  },
+  {
+   "word": "last",
+   "start": 9.922,
+   "end": 10.152
+  },
+  {
+   "word": "one",
+   "start": 10.172,
+   "end": 10.364
+  },
+  {
+   "word": "hurts",
+   "start": 10.38,
+   "end": 10.649
+  },
+  {
+   "word": "the",
+   "start": 10.672,
+   "end": 10.864
+  },
+  {
+   "word": "most.",
+   "start": 10.88,
+   "end": 11.149
+  },
+  {
+   "word": "Monday,",
+   "start": 11.372,
+   "end": 11.835
+  },
+  {
+   "word": "seven",
+   "start": 11.876,
+   "end": 12.236
+  },
+  {
+   "word": "A.M.",
+   "start": 12.267,
+   "end": 12.576
+  },
+  {
+   "word": "Everyone",
+   "start": 12.603,
+   "end": 13.118
+  },
+  {
+   "word": "wakes",
+   "start": 13.163,
+   "end": 13.523
+  },
+  {
+   "word": "up",
+   "start": 13.554,
+   "end": 13.76
+  },
+  {
+   "word": "to",
+   "start": 13.778,
+   "end": 13.984
+  },
+  {
+   "word": "it.",
+   "start": 14.002,
+   "end": 14.26
+  },
+  {
+   "word": "Every",
+   "start": 14.482,
+   "end": 14.818
+  },
+  {
+   "word": "person",
+   "start": 14.848,
+   "end": 15.232
+  },
+  {
+   "word": "on",
+   "start": 15.266,
+   "end": 15.458
+  },
+  {
+   "word": "Earth.",
+   "start": 15.475,
+   "end": 15.859
+  },
+  {
+   "word": "No",
+   "start": 15.893,
+   "end": 16.085
+  },
+  {
+   "word": "exceptions.",
+   "start": 16.102,
+   "end": 16.727
+  },
+  {
+   "word": "It",
+   "start": 16.981,
+   "end": 17.16
+  },
+  {
+   "word": "doesn't",
+   "start": 17.176,
+   "end": 17.578
+  },
+  {
+   "word": "tell",
+   "start": 17.613,
+   "end": 17.882
+  },
+  {
+   "word": "you",
+   "start": 17.905,
+   "end": 18.129
+  },
+  {
+   "word": "who.",
+   "start": 18.149,
+   "end": 18.417
+  },
+  {
+   "word": "Only",
+   "start": 18.44,
+   "end": 18.709
+  },
+  {
+   "word": "how",
+   "start": 18.732,
+   "end": 18.956
+  },
+  {
+   "word": "many.",
+   "start": 18.975,
+   "end": 19.289
+  },
+  {
+   "word": "Not",
+   "start": 19.516,
+   "end": 19.78
+  },
+  {
+   "word": "annoyed.",
+   "start": 19.803,
+   "end": 20.332
+  },
+  {
+   "word": "Not",
+   "start": 20.378,
+   "end": 20.642
+  },
+  {
+   "word": "jealous.",
+   "start": 20.665,
+   "end": 21.194
+  },
+  {
+   "word": "Only",
+   "start": 21.24,
+   "end": 21.557
+  },
+  {
+   "word": "real,",
+   "start": 21.584,
+   "end": 21.954
+  },
+  {
+   "word": "quiet",
+   "start": 21.987,
+   "end": 22.357
+  },
+  {
+   "word": "hate.",
+   "start": 22.389,
+   "end": 22.759
+  },
+  {
+   "word": "And",
+   "start": 22.991,
+   "end": 23.199
+  },
+  {
+   "word": "it",
+   "start": 23.218,
+   "end": 23.384
+  },
+  {
+   "word": "updates",
+   "start": 23.399,
+   "end": 23.774
+  },
+  {
+   "word": "live.",
+   "start": 23.807,
+   "end": 24.099
+  },
+  {
+   "word": "And",
+   "start": 24.324,
+   "end": 24.508
+  },
+  {
+   "word": "you",
+   "start": 24.524,
+   "end": 24.708
+  },
+  {
+   "word": "can't",
+   "start": 24.724,
+   "end": 24.982
+  },
+  {
+   "word": "hide",
+   "start": 25.005,
+   "end": 25.226
+  },
+  {
+   "word": "it.",
+   "start": 25.245,
+   "end": 25.429
+  },
+  {
+   "word": "You",
+   "start": 25.645,
+   "end": 25.841
+  },
+  {
+   "word": "step",
+   "start": 25.858,
+   "end": 26.093
+  },
+  {
+   "word": "outside.",
+   "start": 26.114,
+   "end": 26.506
+  },
+  {
+   "word": "And",
+   "start": 26.54,
+   "end": 26.736
+  },
+  {
+   "word": "right",
+   "start": 26.753,
+   "end": 27.027
+  },
+  {
+   "word": "now,",
+   "start": 27.051,
+   "end": 27.287
+  },
+  {
+   "word": "you're",
+   "start": 27.307,
+   "end": 27.621
+  },
+  {
+   "word": "guessing",
+   "start": 27.648,
+   "end": 28.04
+  },
+  {
+   "word": "what",
+   "start": 28.074,
+   "end": 28.309
+  },
+  {
+   "word": "your",
+   "start": 28.33,
+   "end": 28.565
+  },
+  {
+   "word": "own",
+   "start": 28.586,
+   "end": 28.782
+  },
+  {
+   "word": "number",
+   "start": 28.799,
+   "end": 29.112
+  },
+  {
+   "word": "would",
+   "start": 29.14,
+   "end": 29.414
+  },
+  {
+   "word": "be.",
+   "start": 29.438,
+   "end": 29.634
+  },
+  {
+   "word": "Your",
+   "start": 29.851,
+   "end": 30.13
+  },
+  {
+   "word": "neighbor,",
+   "start": 30.154,
+   "end": 30.665
+  },
+  {
+   "word": "who",
+   "start": 30.709,
+   "end": 30.942
+  },
+  {
+   "word": "mows",
+   "start": 30.962,
+   "end": 31.241
+  },
+  {
+   "word": "his",
+   "start": 31.265,
+   "end": 31.497
+  },
+  {
+   "word": "lawn",
+   "start": 31.518,
+   "end": 31.796
+  },
+  {
+   "word": "at",
+   "start": 31.821,
+   "end": 32.006
+  },
+  {
+   "word": "six",
+   "start": 32.023,
+   "end": 32.255
+  },
+  {
+   "word": "A.M.?",
+   "start": 32.275,
+   "end": 32.6
+  },
+  {
+   "word": "Zero.",
+   "start": 32.628,
+   "end": 32.954
+  },
+  {
+   "word": "But",
+   "start": 33.182,
+   "end": 33.395
+  },
+  {
+   "word": "the",
+   "start": 33.413,
+   "end": 33.626
+  },
+  {
+   "word": "sweet",
+   "start": 33.644,
+   "end": 33.942
+  },
+  {
+   "word": "old",
+   "start": 33.968,
+   "end": 34.181
+  },
+  {
+   "word": "lady",
+   "start": 34.199,
+   "end": 34.455
+  },
+  {
+   "word": "who",
+   "start": 34.477,
+   "end": 34.69
+  },
+  {
+   "word": "bakes",
+   "start": 34.708,
+   "end": 35.006
+  },
+  {
+   "word": "cookies",
+   "start": 35.032,
+   "end": 35.415
+  },
+  {
+   "word": "for",
+   "start": 35.448,
+   "end": 35.661
+  },
+  {
+   "word": "the",
+   "start": 35.679,
+   "end": 35.892
+  },
+  {
+   "word": "whole",
+   "start": 35.91,
+   "end": 36.208
+  },
+  {
+   "word": "street?",
+   "start": 36.234,
+   "end": 36.617
+  },
+  {
+   "word": "Forty",
+   "start": 36.65,
+   "end": 36.948
+  },
+  {
+   "word": "seven.",
+   "start": 36.974,
+   "end": 37.314
+  },
+  {
+   "word": "Nobody",
+   "start": 37.544,
+   "end": 37.982
+  },
+  {
+   "word": "knows",
+   "start": 38.02,
+   "end": 38.402
+  },
+  {
+   "word": "why.",
+   "start": 38.436,
+   "end": 38.764
+  },
+  {
+   "word": "Yet.",
+   "start": 38.792,
+   "end": 39.12
+  },
+  {
+   "word": "By",
+   "start": 39.349,
+   "end": 39.505
+  },
+  {
+   "word": "eight,",
+   "start": 39.519,
+   "end": 39.831
+  },
+  {
+   "word": "an",
+   "start": 39.859,
+   "end": 40.015
+  },
+  {
+   "word": "influencer",
+   "start": 40.028,
+   "end": 40.497
+  },
+  {
+   "word": "with",
+   "start": 40.538,
+   "end": 40.772
+  },
+  {
+   "word": "forty",
+   "start": 40.793,
+   "end": 41.066
+  },
+  {
+   "word": "million",
+   "start": 41.09,
+   "end": 41.441
+  },
+  {
+   "word": "followers",
+   "start": 41.472,
+   "end": 41.902
+  },
+  {
+   "word": "checks",
+   "start": 41.939,
+   "end": 42.252
+  },
+  {
+   "word": "hers.",
+   "start": 42.279,
+   "end": 42.552
+  },
+  {
+   "word": "Two",
+   "start": 42.776,
+   "end": 42.94
+  },
+  {
+   "word": "million.",
+   "start": 42.954,
+   "end": 43.282
+  },
+  {
+   "word": "A",
+   "start": 43.976,
+   "end": 44.099
+  },
+  {
+   "word": "presidential",
+   "start": 44.109,
+   "end": 44.682
+  },
+  {
+   "word": "candidate's",
+   "start": 44.732,
+   "end": 45.264
+  },
+  {
+   "word": "number",
+   "start": 45.31,
+   "end": 45.637
+  },
+  {
+   "word": "barely",
+   "start": 45.666,
+   "end": 45.993
+  },
+  {
+   "word": "fits",
+   "start": 46.021,
+   "end": 46.267
+  },
+  {
+   "word": "above",
+   "start": 46.288,
+   "end": 46.575
+  },
+  {
+   "word": "his",
+   "start": 46.599,
+   "end": 46.804
+  },
+  {
+   "word": "head.",
+   "start": 46.822,
+   "end": 47.108
+  },
+  {
+   "word": "Because",
+   "start": 47.333,
+   "end": 47.699
+  },
+  {
+   "word": "the",
+   "start": 47.731,
+   "end": 47.934
+  },
+  {
+   "word": "world",
+   "start": 47.952,
+   "end": 48.237
+  },
+  {
+   "word": "runs",
+   "start": 48.262,
+   "end": 48.506
+  },
+  {
+   "word": "on",
+   "start": 48.527,
+   "end": 48.69
+  },
+  {
+   "word": "one",
+   "start": 48.704,
+   "end": 48.907
+  },
+  {
+   "word": "thing.",
+   "start": 48.925,
+   "end": 49.251
+  },
+  {
+   "word": "Pretending",
+   "start": 49.279,
+   "end": 49.767
+  },
+  {
+   "word": "we",
+   "start": 49.81,
+   "end": 49.972
+  },
+  {
+   "word": "like",
+   "start": 49.987,
+   "end": 50.231
+  },
+  {
+   "word": "each",
+   "start": 50.252,
+   "end": 50.496
+  },
+  {
+   "word": "other.",
+   "start": 50.517,
+   "end": 50.843
+  },
+  {
+   "word": "I",
+   "start": 51.221,
+   "end": 51.34
+  },
+  {
+   "word": "LOVE",
+   "start": 51.35,
+   "end": 51.588
+  },
+  {
+   "word": "your",
+   "start": 51.608,
+   "end": 51.846
+  },
+  {
+   "word": "haircut!",
+   "start": 51.867,
+   "end": 52.263
+  },
+  {
+   "word": "So",
+   "start": 52.647,
+   "end": 52.789
+  },
+  {
+   "word": "good",
+   "start": 52.801,
+   "end": 53.014
+  },
+  {
+   "word": "to",
+   "start": 53.033,
+   "end": 53.175
+  },
+  {
+   "word": "see",
+   "start": 53.187,
+   "end": 53.364
+  },
+  {
+   "word": "you!",
+   "start": 53.38,
+   "end": 53.592
+  },
+  {
+   "word": "Great",
+   "start": 53.961,
+   "end": 54.378
+  },
+  {
+   "word": "idea,",
+   "start": 54.415,
+   "end": 54.832
+  },
+  {
+   "word": "boss!",
+   "start": 54.868,
+   "end": 55.286
+  },
+  {
+   "word": "And",
+   "start": 55.522,
+   "end": 55.732
+  },
+  {
+   "word": "in",
+   "start": 55.751,
+   "end": 55.919
+  },
+  {
+   "word": "one",
+   "start": 55.934,
+   "end": 56.144
+  },
+  {
+   "word": "morning,",
+   "start": 56.162,
+   "end": 56.583
+  },
+  {
+   "word": "pretending",
+   "start": 56.62,
+   "end": 57.125
+  },
+  {
+   "word": "is",
+   "start": 57.169,
+   "end": 57.337
+  },
+  {
+   "word": "over.",
+   "start": 57.352,
+   "end": 57.646
+  },
+  {
+   "word": "But",
+   "start": 57.872,
+   "end": 58.121
+  },
+  {
+   "word": "then,",
+   "start": 58.142,
+   "end": 58.491
+  },
+  {
+   "word": "something",
+   "start": 58.521,
+   "end": 59.068
+  },
+  {
+   "word": "nobody",
+   "start": 59.116,
+   "end": 59.514
+  },
+  {
+   "word": "expected.",
+   "start": 59.548,
+   "end": 60.095
+  },
+  {
+   "word": "A",
+   "start": 60.343,
+   "end": 60.475
+  },
+  {
+   "word": "man",
+   "start": 60.487,
+   "end": 60.708
+  },
+  {
+   "word": "yells",
+   "start": 60.727,
+   "end": 61.036
+  },
+  {
+   "word": "at",
+   "start": 61.063,
+   "end": 61.239
+  },
+  {
+   "word": "a",
+   "start": 61.254,
+   "end": 61.387
+  },
+  {
+   "word": "waiter.",
+   "start": 61.398,
+   "end": 61.796
+  },
+  {
+   "word": "His",
+   "start": 61.83,
+   "end": 62.051
+  },
+  {
+   "word": "number",
+   "start": 62.07,
+   "end": 62.423
+  },
+  {
+   "word": "goes",
+   "start": 62.454,
+   "end": 62.719
+  },
+  {
+   "word": "from",
+   "start": 62.742,
+   "end": 63.006
+  },
+  {
+   "word": "five,",
+   "start": 63.029,
+   "end": 63.338
+  },
+  {
+   "word": "to",
+   "start": 63.365,
+   "end": 63.542
+  },
+  {
+   "word": "six.",
+   "start": 63.557,
+   "end": 63.822
+  },
+  {
+   "word": "Within",
+   "start": 64.045,
+   "end": 64.398
+  },
+  {
+   "word": "an",
+   "start": 64.428,
+   "end": 64.605
+  },
+  {
+   "word": "hour,",
+   "start": 64.62,
+   "end": 64.929
+  },
+  {
+   "word": "people",
+   "start": 64.956,
+   "end": 65.308
+  },
+  {
+   "word": "figure",
+   "start": 65.339,
+   "end": 65.692
+  },
+  {
+   "word": "it",
+   "start": 65.722,
+   "end": 65.899
+  },
+  {
+   "word": "out.",
+   "start": 65.914,
+   "end": 66.179
+  },
+  {
+   "word": "Be",
+   "start": 66.202,
+   "end": 66.378
+  },
+  {
+   "word": "kind,",
+   "start": 66.393,
+   "end": 66.702
+  },
+  {
+   "word": "and",
+   "start": 66.729,
+   "end": 66.949
+  },
+  {
+   "word": "it",
+   "start": 66.968,
+   "end": 67.145
+  },
+  {
+   "word": "goes",
+   "start": 67.16,
+   "end": 67.425
+  },
+  {
+   "word": "down.",
+   "start": 67.448,
+   "end": 67.756
+  },
+  {
+   "word": "At",
+   "start": 67.983,
+   "end": 68.148
+  },
+  {
+   "word": "work,",
+   "start": 68.163,
+   "end": 68.452
+  },
+  {
+   "word": "your",
+   "start": 68.477,
+   "end": 68.725
+  },
+  {
+   "word": "boss",
+   "start": 68.747,
+   "end": 68.995
+  },
+  {
+   "word": "gives",
+   "start": 69.016,
+   "end": 69.306
+  },
+  {
+   "word": "his",
+   "start": 69.331,
+   "end": 69.538
+  },
+  {
+   "word": "usual",
+   "start": 69.556,
+   "end": 69.845
+  },
+  {
+   "word": "Monday",
+   "start": 69.87,
+   "end": 70.201
+  },
+  {
+   "word": "speech.",
+   "start": 70.23,
+   "end": 70.602
+  },
+  {
+   "word": "His",
+   "start": 70.834,
+   "end": 71.05
+  },
+  {
+   "word": "number",
+   "start": 71.069,
+   "end": 71.414
+  },
+  {
+   "word": "is",
+   "start": 71.444,
+   "end": 71.617
+  },
+  {
+   "word": "two",
+   "start": 71.632,
+   "end": 71.848
+  },
+  {
+   "word": "hundred",
+   "start": 71.867,
+   "end": 72.256
+  },
+  {
+   "word": "and",
+   "start": 72.29,
+   "end": 72.506
+  },
+  {
+   "word": "twelve.",
+   "start": 72.524,
+   "end": 72.913
+  },
+  {
+   "word": "Then",
+   "start": 73.147,
+   "end": 73.398
+  },
+  {
+   "word": "you",
+   "start": 73.42,
+   "end": 73.629
+  },
+  {
+   "word": "notice.",
+   "start": 73.647,
+   "end": 74.023
+  },
+  {
+   "word": "Everyone",
+   "start": 74.056,
+   "end": 74.474
+  },
+  {
+   "word": "is",
+   "start": 74.51,
+   "end": 74.677
+  },
+  {
+   "word": "staring",
+   "start": 74.692,
+   "end": 75.068
+  },
+  {
+   "word": "at",
+   "start": 75.101,
+   "end": 75.268
+  },
+  {
+   "word": "you.",
+   "start": 75.282,
+   "end": 75.533
+  },
+  {
+   "word": "You're",
+   "start": 75.755,
+   "end": 76.044
+  },
+  {
+   "word": "the",
+   "start": 76.069,
+   "end": 76.25
+  },
+  {
+   "word": "nice",
+   "start": 76.265,
+   "end": 76.482
+  },
+  {
+   "word": "one.",
+   "start": 76.501,
+   "end": 76.717
+  },
+  {
+   "word": "And",
+   "start": 76.736,
+   "end": 76.917
+  },
+  {
+   "word": "your",
+   "start": 76.933,
+   "end": 77.149
+  },
+  {
+   "word": "number",
+   "start": 77.168,
+   "end": 77.457
+  },
+  {
+   "word": "is",
+   "start": 77.482,
+   "end": 77.626
+  },
+  {
+   "word": "three.",
+   "start": 77.639,
+   "end": 77.928
+  },
+  {
+   "word": "So",
+   "start": 78.153,
+   "end": 78.301
+  },
+  {
+   "word": "who",
+   "start": 78.314,
+   "end": 78.498
+  },
+  {
+   "word": "here",
+   "start": 78.514,
+   "end": 78.736
+  },
+  {
+   "word": "hates",
+   "start": 78.755,
+   "end": 79.014
+  },
+  {
+   "word": "you?",
+   "start": 79.036,
+   "end": 79.258
+  },
+  {
+   "word": "Mike,",
+   "start": 79.477,
+   "end": 79.774
+  },
+  {
+   "word": "from",
+   "start": 79.8,
+   "end": 80.055
+  },
+  {
+   "word": "accounting,",
+   "start": 80.077,
+   "end": 80.629
+  },
+  {
+   "word": "won't",
+   "start": 80.677,
+   "end": 80.974
+  },
+  {
+   "word": "look",
+   "start": 81.0,
+   "end": 81.254
+  },
+  {
+   "word": "at",
+   "start": 81.277,
+   "end": 81.446
+  },
+  {
+   "word": "you.",
+   "start": 81.461,
+   "end": 81.716
+  },
+  {
+   "word": "Last",
+   "start": 81.938,
+   "end": 82.238
+  },
+  {
+   "word": "year,",
+   "start": 82.264,
+   "end": 82.615
+  },
+  {
+   "word": "Mike",
+   "start": 82.645,
+   "end": 82.946
+  },
+  {
+   "word": "pitched",
+   "start": 82.972,
+   "end": 83.422
+  },
+  {
+   "word": "an",
+   "start": 83.462,
+   "end": 83.662
+  },
+  {
+   "word": "idea.",
+   "start": 83.679,
+   "end": 84.03
+  },
+  {
+   "word": "You",
+   "start": 84.06,
+   "end": 84.311
+  },
+  {
+   "word": "presented",
+   "start": 84.332,
+   "end": 84.883
+  },
+  {
+   "word": "it.",
+   "start": 84.931,
+   "end": 85.181
+  },
+  {
+   "word": "As",
+   "start": 85.203,
+   "end": 85.403
+  },
+  {
+   "word": "yours.",
+   "start": 85.421,
+   "end": 85.821
+  },
+  {
+   "word": "You",
+   "start": 86.056,
+   "end": 86.303
+  },
+  {
+   "word": "got",
+   "start": 86.324,
+   "end": 86.571
+  },
+  {
+   "word": "promoted.",
+   "start": 86.593,
+   "end": 87.136
+  },
+  {
+   "word": "He",
+   "start": 87.183,
+   "end": 87.381
+  },
+  {
+   "word": "didn't.",
+   "start": 87.398,
+   "end": 87.842
+  },
+  {
+   "word": "So",
+   "start": 88.081,
+   "end": 88.224
+  },
+  {
+   "word": "you",
+   "start": 88.236,
+   "end": 88.415
+  },
+  {
+   "word": "finally",
+   "start": 88.43,
+   "end": 88.752
+  },
+  {
+   "word": "say",
+   "start": 88.78,
+   "end": 88.958
+  },
+  {
+   "word": "it.",
+   "start": 88.974,
+   "end": 89.152
+  },
+  {
+   "word": "It",
+   "start": 89.368,
+   "end": 89.567
+  },
+  {
+   "word": "was",
+   "start": 89.585,
+   "end": 89.834
+  },
+  {
+   "word": "your",
+   "start": 89.856,
+   "end": 90.155
+  },
+  {
+   "word": "idea.",
+   "start": 90.181,
+   "end": 90.53
+  },
+  {
+   "word": "I'm",
+   "start": 90.56,
+   "end": 90.81
+  },
+  {
+   "word": "sorry.",
+   "start": 90.831,
+   "end": 91.23
+  },
+  {
+   "word": "He",
+   "start": 91.465,
+   "end": 91.609
+  },
+  {
+   "word": "stares",
+   "start": 91.621,
+   "end": 91.908
+  },
+  {
+   "word": "at",
+   "start": 91.933,
+   "end": 92.077
+  },
+  {
+   "word": "you",
+   "start": 92.089,
+   "end": 92.268
+  },
+  {
+   "word": "for",
+   "start": 92.284,
+   "end": 92.463
+  },
+  {
+   "word": "a",
+   "start": 92.479,
+   "end": 92.587
+  },
+  {
+   "word": "long",
+   "start": 92.596,
+   "end": 92.811
+  },
+  {
+   "word": "time.",
+   "start": 92.83,
+   "end": 93.081
+  },
+  {
+   "word": "Thanks.",
+   "start": 93.303,
+   "end": 93.888
+  },
+  {
+   "word": "Then",
+   "start": 94.139,
+   "end": 94.449
+  },
+  {
+   "word": "your",
+   "start": 94.476,
+   "end": 94.785
+  },
+  {
+   "word": "number",
+   "start": 94.812,
+   "end": 95.225
+  },
+  {
+   "word": "flips.",
+   "start": 95.261,
+   "end": 95.674
+  },
+  {
+   "word": "Three.",
+   "start": 95.71,
+   "end": 96.123
+  },
+  {
+   "word": "Two.",
+   "start": 96.159,
+   "end": 96.469
+  },
+  {
+   "word": "One",
+   "start": 96.696,
+   "end": 96.968
+  },
+  {
+   "word": "down.",
+   "start": 96.992,
+   "end": 97.373
+  },
+  {
+   "word": "Two",
+   "start": 97.406,
+   "end": 97.678
+  },
+  {
+   "word": "to",
+   "start": 97.702,
+   "end": 97.919
+  },
+  {
+   "word": "go.",
+   "start": 97.938,
+   "end": 98.21
+  },
+  {
+   "word": "At",
+   "start": 98.434,
+   "end": 98.599
+  },
+  {
+   "word": "lunch,",
+   "start": 98.613,
+   "end": 98.942
+  },
+  {
+   "word": "you",
+   "start": 98.971,
+   "end": 99.176
+  },
+  {
+   "word": "find",
+   "start": 99.194,
+   "end": 99.441
+  },
+  {
+   "word": "out",
+   "start": 99.463,
+   "end": 99.668
+  },
+  {
+   "word": "why",
+   "start": 99.686,
+   "end": 99.892
+  },
+  {
+   "word": "the",
+   "start": 99.91,
+   "end": 100.116
+  },
+  {
+   "word": "cookie",
+   "start": 100.133,
+   "end": 100.463
+  },
+  {
+   "word": "lady",
+   "start": 100.491,
+   "end": 100.738
+  },
+  {
+   "word": "has",
+   "start": 100.76,
+   "end": 100.965
+  },
+  {
+   "word": "forty",
+   "start": 100.983,
+   "end": 101.271
+  },
+  {
+   "word": "seven.",
+   "start": 101.296,
+   "end": 101.625
+  },
+  {
+   "word": "She",
+   "start": 101.854,
+   "end": 102.044
+  },
+  {
+   "word": "runs",
+   "start": 102.061,
+   "end": 102.289
+  },
+  {
+   "word": "the",
+   "start": 102.308,
+   "end": 102.499
+  },
+  {
+   "word": "neighborhood",
+   "start": 102.515,
+   "end": 103.047
+  },
+  {
+   "word": "association.",
+   "start": 103.094,
+   "end": 103.626
+  },
+  {
+   "word": "Your",
+   "start": 103.872,
+   "end": 104.107
+  },
+  {
+   "word": "grass",
+   "start": 104.127,
+   "end": 104.4
+  },
+  {
+   "word": "is",
+   "start": 104.424,
+   "end": 104.581
+  },
+  {
+   "word": "too",
+   "start": 104.594,
+   "end": 104.79
+  },
+  {
+   "word": "tall.",
+   "start": 104.807,
+   "end": 105.08
+  },
+  {
+   "word": "But",
+   "start": 105.304,
+   "end": 105.487
+  },
+  {
+   "word": "who",
+   "start": 105.502,
+   "end": 105.685
+  },
+  {
+   "word": "else",
+   "start": 105.701,
+   "end": 105.92
+  },
+  {
+   "word": "hates",
+   "start": 105.939,
+   "end": 106.195
+  },
+  {
+   "word": "you?",
+   "start": 106.217,
+   "end": 106.436
+  },
+  {
+   "word": "Your",
+   "start": 106.655,
+   "end": 106.992
+  },
+  {
+   "word": "mom.",
+   "start": 107.021,
+   "end": 107.359
+  },
+  {
+   "word": "Your",
+   "start": 107.388,
+   "end": 107.725
+  },
+  {
+   "word": "sister.",
+   "start": 107.754,
+   "end": 108.26
+  },
+  {
+   "word": "Your",
+   "start": 108.304,
+   "end": 108.641
+  },
+  {
+   "word": "best",
+   "start": 108.671,
+   "end": 109.008
+  },
+  {
+   "word": "friend,",
+   "start": 109.037,
+   "end": 109.543
+  },
+  {
+   "word": "Sam.",
+   "start": 109.587,
+   "end": 109.924
+  },
+  {
+   "word": "Your",
+   "start": 109.953,
+   "end": 110.29
+  },
+  {
+   "word": "ex.",
+   "start": 110.32,
+   "end": 110.601
+  },
+  {
+   "word": "You",
+   "start": 110.825,
+   "end": 111.018
+  },
+  {
+   "word": "and",
+   "start": 111.034,
+   "end": 111.227
+  },
+  {
+   "word": "Jordan",
+   "start": 111.244,
+   "end": 111.552
+  },
+  {
+   "word": "dated",
+   "start": 111.579,
+   "end": 111.849
+  },
+  {
+   "word": "for",
+   "start": 111.872,
+   "end": 112.065
+  },
+  {
+   "word": "two",
+   "start": 112.082,
+   "end": 112.274
+  },
+  {
+   "word": "years.",
+   "start": 112.291,
+   "end": 112.599
+  },
+  {
+   "word": "Then",
+   "start": 112.826,
+   "end": 113.073
+  },
+  {
+   "word": "one",
+   "start": 113.095,
+   "end": 113.301
+  },
+  {
+   "word": "night,",
+   "start": 113.319,
+   "end": 113.648
+  },
+  {
+   "word": "you",
+   "start": 113.677,
+   "end": 113.883
+  },
+  {
+   "word": "just",
+   "start": 113.901,
+   "end": 114.148
+  },
+  {
+   "word": "vanished.",
+   "start": 114.169,
+   "end": 114.623
+  },
+  {
+   "word": "So",
+   "start": 114.862,
+   "end": 115.015
+  },
+  {
+   "word": "you",
+   "start": 115.028,
+   "end": 115.219
+  },
+  {
+   "word": "call,",
+   "start": 115.235,
+   "end": 115.502
+  },
+  {
+   "word": "for",
+   "start": 115.525,
+   "end": 115.716
+  },
+  {
+   "word": "the",
+   "start": 115.733,
+   "end": 115.924
+  },
+  {
+   "word": "first",
+   "start": 115.94,
+   "end": 116.207
+  },
+  {
+   "word": "time",
+   "start": 116.23,
+   "end": 116.459
+  },
+  {
+   "word": "in",
+   "start": 116.479,
+   "end": 116.632
+  },
+  {
+   "word": "three",
+   "start": 116.645,
+   "end": 116.912
+  },
+  {
+   "word": "years.",
+   "start": 116.935,
+   "end": 117.24
+  },
+  {
+   "word": "Jordan.",
+   "start": 117.467,
+   "end": 118.042
+  },
+  {
+   "word": "It's",
+   "start": 118.092,
+   "end": 118.475
+  },
+  {
+   "word": "me.",
+   "start": 118.508,
+   "end": 118.827
+  },
+  {
+   "word": "Silence.",
+   "start": 119.055,
+   "end": 119.543
+  },
+  {
+   "word": "Three",
+   "start": 120.405,
+   "end": 120.753
+  },
+  {
+   "word": "years.",
+   "start": 120.783,
+   "end": 121.181
+  },
+  {
+   "word": "And",
+   "start": 121.216,
+   "end": 121.464
+  },
+  {
+   "word": "you",
+   "start": 121.486,
+   "end": 121.735
+  },
+  {
+   "word": "call",
+   "start": 121.756,
+   "end": 122.055
+  },
+  {
+   "word": "NOW?",
+   "start": 122.081,
+   "end": 122.379
+  },
+  {
+   "word": "You",
+   "start": 122.605,
+   "end": 122.778
+  },
+  {
+   "word": "tell",
+   "start": 122.794,
+   "end": 123.002
+  },
+  {
+   "word": "the",
+   "start": 123.02,
+   "end": 123.193
+  },
+  {
+   "word": "truth.",
+   "start": 123.208,
+   "end": 123.486
+  },
+  {
+   "word": "I",
+   "start": 123.71,
+   "end": 123.869
+  },
+  {
+   "word": "was",
+   "start": 123.883,
+   "end": 124.147
+  },
+  {
+   "word": "scared.",
+   "start": 124.17,
+   "end": 124.647
+  },
+  {
+   "word": "I'm",
+   "start": 124.688,
+   "end": 124.953
+  },
+  {
+   "word": "sorry.",
+   "start": 124.976,
+   "end": 125.399
+  },
+  {
+   "word": "Jordan",
+   "start": 125.636,
+   "end": 125.987
+  },
+  {
+   "word": "hangs",
+   "start": 126.018,
+   "end": 126.326
+  },
+  {
+   "word": "up.",
+   "start": 126.352,
+   "end": 126.572
+  },
+  {
+   "word": "You",
+   "start": 126.836,
+   "end": 127.07
+  },
+  {
+   "word": "look",
+   "start": 127.091,
+   "end": 127.372
+  },
+  {
+   "word": "up.",
+   "start": 127.396,
+   "end": 127.631
+  },
+  {
+   "word": "Still",
+   "start": 127.651,
+   "end": 127.979
+  },
+  {
+   "word": "two.",
+   "start": 128.007,
+   "end": 128.289
+  },
+  {
+   "word": "Some",
+   "start": 128.513,
+   "end": 128.775
+  },
+  {
+   "word": "people",
+   "start": 128.798,
+   "end": 129.148
+  },
+  {
+   "word": "don't",
+   "start": 129.178,
+   "end": 129.484
+  },
+  {
+   "word": "forgive.",
+   "start": 129.511,
+   "end": 129.948
+  },
+  {
+   "word": "But",
+   "start": 129.986,
+   "end": 130.205
+  },
+  {
+   "word": "that",
+   "start": 130.224,
+   "end": 130.486
+  },
+  {
+   "word": "still",
+   "start": 130.509,
+   "end": 130.815
+  },
+  {
+   "word": "leaves",
+   "start": 130.842,
+   "end": 131.191
+  },
+  {
+   "word": "one",
+   "start": 131.222,
+   "end": 131.44
+  },
+  {
+   "word": "more.",
+   "start": 131.459,
+   "end": 131.765
+  },
+  {
+   "word": "That",
+   "start": 131.992,
+   "end": 132.25
+  },
+  {
+   "word": "night,",
+   "start": 132.272,
+   "end": 132.616
+  },
+  {
+   "word": "your",
+   "start": 132.646,
+   "end": 132.904
+  },
+  {
+   "word": "best",
+   "start": 132.926,
+   "end": 133.184
+  },
+  {
+   "word": "friend",
+   "start": 133.206,
+   "end": 133.55
+  },
+  {
+   "word": "Sam",
+   "start": 133.58,
+   "end": 133.795
+  },
+  {
+   "word": "comes",
+   "start": 133.813,
+   "end": 134.114
+  },
+  {
+   "word": "over.",
+   "start": 134.14,
+   "end": 134.441
+  },
+  {
+   "word": "You",
+   "start": 134.667,
+   "end": 134.886
+  },
+  {
+   "word": "can't",
+   "start": 134.905,
+   "end": 135.211
+  },
+  {
+   "word": "take",
+   "start": 135.238,
+   "end": 135.501
+  },
+  {
+   "word": "it",
+   "start": 135.523,
+   "end": 135.699
+  },
+  {
+   "word": "anymore.",
+   "start": 135.714,
+   "end": 136.152
+  },
+  {
+   "word": "You",
+   "start": 136.19,
+   "end": 136.408
+  },
+  {
+   "word": "ask.",
+   "start": 136.428,
+   "end": 136.69
+  },
+  {
+   "word": "Be",
+   "start": 136.913,
+   "end": 137.113
+  },
+  {
+   "word": "honest.",
+   "start": 137.131,
+   "end": 137.581
+  },
+  {
+   "word": "Is",
+   "start": 137.62,
+   "end": 137.821
+  },
+  {
+   "word": "it",
+   "start": 137.838,
+   "end": 138.038
+  },
+  {
+   "word": "you?",
+   "start": 138.056,
+   "end": 138.356
+  },
+  {
+   "word": "Sam",
+   "start": 138.582,
+   "end": 138.803
+  },
+  {
+   "word": "laughs.",
+   "start": 138.823,
+   "end": 139.221
+  },
+  {
+   "word": "Never.",
+   "start": 139.456,
+   "end": 139.932
+  },
+  {
+   "word": "Not",
+   "start": 139.974,
+   "end": 140.271
+  },
+  {
+   "word": "even",
+   "start": 140.297,
+   "end": 140.654
+  },
+  {
+   "word": "once.",
+   "start": 140.685,
+   "end": 141.102
+  },
+  {
+   "word": "And",
+   "start": 141.338,
+   "end": 141.536
+  },
+  {
+   "word": "you",
+   "start": 141.554,
+   "end": 141.752
+  },
+  {
+   "word": "believe",
+   "start": 141.769,
+   "end": 142.126
+  },
+  {
+   "word": "it.",
+   "start": 142.157,
+   "end": 142.356
+  },
+  {
+   "word": "Sam",
+   "start": 142.373,
+   "end": 142.571
+  },
+  {
+   "word": "has",
+   "start": 142.589,
+   "end": 142.787
+  },
+  {
+   "word": "never",
+   "start": 142.804,
+   "end": 143.082
+  },
+  {
+   "word": "lied",
+   "start": 143.106,
+   "end": 143.344
+  },
+  {
+   "word": "to",
+   "start": 143.365,
+   "end": 143.523
+  },
+  {
+   "word": "you.",
+   "start": 143.537,
+   "end": 143.775
+  },
+  {
+   "word": "So",
+   "start": 143.996,
+   "end": 144.161
+  },
+  {
+   "word": "who",
+   "start": 144.176,
+   "end": 144.383
+  },
+  {
+   "word": "is",
+   "start": 144.401,
+   "end": 144.566
+  },
+  {
+   "word": "it?",
+   "start": 144.58,
+   "end": 144.787
+  },
+  {
+   "word": "You've",
+   "start": 144.805,
+   "end": 145.136
+  },
+  {
+   "word": "checked",
+   "start": 145.165,
+   "end": 145.537
+  },
+  {
+   "word": "everyone.",
+   "start": 145.569,
+   "end": 146.024
+  },
+  {
+   "word": "Almost",
+   "start": 146.264,
+   "end": 146.636
+  },
+  {
+   "word": "everyone.",
+   "start": 146.669,
+   "end": 147.18
+  },
+  {
+   "word": "At",
+   "start": 147.464,
+   "end": 147.603
+  },
+  {
+   "word": "midnight,",
+   "start": 147.616,
+   "end": 147.999
+  },
+  {
+   "word": "you",
+   "start": 148.032,
+   "end": 148.207
+  },
+  {
+   "word": "brush",
+   "start": 148.222,
+   "end": 148.466
+  },
+  {
+   "word": "your",
+   "start": 148.487,
+   "end": 148.696
+  },
+  {
+   "word": "teeth",
+   "start": 148.714,
+   "end": 148.958
+  },
+  {
+   "word": "and",
+   "start": 148.979,
+   "end": 149.154
+  },
+  {
+   "word": "look",
+   "start": 149.169,
+   "end": 149.378
+  },
+  {
+   "word": "in",
+   "start": 149.396,
+   "end": 149.536
+  },
+  {
+   "word": "the",
+   "start": 149.548,
+   "end": 149.722
+  },
+  {
+   "word": "mirror.",
+   "start": 149.737,
+   "end": 150.051
+  },
+  {
+   "word": "And",
+   "start": 150.278,
+   "end": 150.465
+  },
+  {
+   "word": "you",
+   "start": 150.481,
+   "end": 150.668
+  },
+  {
+   "word": "start",
+   "start": 150.684,
+   "end": 150.945
+  },
+  {
+   "word": "listing",
+   "start": 150.968,
+   "end": 151.304
+  },
+  {
+   "word": "everything",
+   "start": 151.333,
+   "end": 151.781
+  },
+  {
+   "word": "you",
+   "start": 151.82,
+   "end": 152.007
+  },
+  {
+   "word": "hate",
+   "start": 152.023,
+   "end": 152.247
+  },
+  {
+   "word": "about",
+   "start": 152.267,
+   "end": 152.528
+  },
+  {
+   "word": "the",
+   "start": 152.551,
+   "end": 152.738
+  },
+  {
+   "word": "person",
+   "start": 152.754,
+   "end": 153.053
+  },
+  {
+   "word": "staring",
+   "start": 153.079,
+   "end": 153.415
+  },
+  {
+   "word": "back.",
+   "start": 153.444,
+   "end": 153.705
+  },
+  {
+   "word": "Not",
+   "start": 153.928,
+   "end": 154.158
+  },
+  {
+   "word": "smart",
+   "start": 154.178,
+   "end": 154.501
+  },
+  {
+   "word": "enough.",
+   "start": 154.529,
+   "end": 154.943
+  },
+  {
+   "word": "Not",
+   "start": 154.979,
+   "end": 155.209
+  },
+  {
+   "word": "brave",
+   "start": 155.229,
+   "end": 155.552
+  },
+  {
+   "word": "enough.",
+   "start": 155.58,
+   "end": 155.994
+  },
+  {
+   "word": "And",
+   "start": 156.23,
+   "end": 156.411
+  },
+  {
+   "word": "it",
+   "start": 156.427,
+   "end": 156.572
+  },
+  {
+   "word": "hits",
+   "start": 156.584,
+   "end": 156.802
+  },
+  {
+   "word": "you.",
+   "start": 156.821,
+   "end": 157.038
+  },
+  {
+   "word": "The",
+   "start": 157.43,
+   "end": 157.64
+  },
+  {
+   "word": "third",
+   "start": 157.659,
+   "end": 157.953
+  },
+  {
+   "word": "person",
+   "start": 157.979,
+   "end": 158.315
+  },
+  {
+   "word": "who",
+   "start": 158.344,
+   "end": 158.555
+  },
+  {
+   "word": "secretly",
+   "start": 158.573,
+   "end": 158.994
+  },
+  {
+   "word": "hates",
+   "start": 159.03,
+   "end": 159.325
+  },
+  {
+   "word": "you,",
+   "start": 159.35,
+   "end": 159.603
+  },
+  {
+   "word": "is",
+   "start": 159.625,
+   "end": 159.793
+  },
+  {
+   "word": "you.",
+   "start": 159.808,
+   "end": 160.06
+  },
+  {
+   "word": "So",
+   "start": 160.282,
+   "end": 160.432
+  },
+  {
+   "word": "you",
+   "start": 160.445,
+   "end": 160.632
+  },
+  {
+   "word": "say",
+   "start": 160.649,
+   "end": 160.836
+  },
+  {
+   "word": "the",
+   "start": 160.852,
+   "end": 161.04
+  },
+  {
+   "word": "only",
+   "start": 161.056,
+   "end": 161.281
+  },
+  {
+   "word": "thing",
+   "start": 161.3,
+   "end": 161.563
+  },
+  {
+   "word": "that's",
+   "start": 161.585,
+   "end": 161.885
+  },
+  {
+   "word": "worked",
+   "start": 161.911,
+   "end": 162.211
+  },
+  {
+   "word": "today.",
+   "start": 162.237,
+   "end": 162.537
+  },
+  {
+   "word": "I'm",
+   "start": 162.763,
+   "end": 162.998
+  },
+  {
+   "word": "sorry.",
+   "start": 163.018,
+   "end": 163.393
+  },
+  {
+   "word": "And",
+   "start": 163.626,
+   "end": 163.906
+  },
+  {
+   "word": "the",
+   "start": 163.93,
+   "end": 164.21
+  },
+  {
+   "word": "number",
+   "start": 164.234,
+   "end": 164.682
+  },
+  {
+   "word": "drops.",
+   "start": 164.721,
+   "end": 165.168
+  },
+  {
+   "word": "Two.",
+   "start": 165.207,
+   "end": 165.543
+  },
+  {
+   "word": "One.",
+   "start": 165.572,
+   "end": 165.908
+  },
+  {
+   "word": "One",
+   "start": 166.137,
+   "end": 166.372
+  },
+  {
+   "word": "left.",
+   "start": 166.392,
+   "end": 166.721
+  },
+  {
+   "word": "Jordan.",
+   "start": 166.75,
+   "end": 167.172
+  },
+  {
+   "word": "And",
+   "start": 167.209,
+   "end": 167.444
+  },
+  {
+   "word": "you",
+   "start": 167.464,
+   "end": 167.699
+  },
+  {
+   "word": "can",
+   "start": 167.72,
+   "end": 167.955
+  },
+  {
+   "word": "live",
+   "start": 167.975,
+   "end": 168.257
+  },
+  {
+   "word": "with",
+   "start": 168.281,
+   "end": 168.563
+  },
+  {
+   "word": "that.",
+   "start": 168.588,
+   "end": 168.916
+  },
+  {
+   "word": "You",
+   "start": 169.145,
+   "end": 169.311
+  },
+  {
+   "word": "go",
+   "start": 169.325,
+   "end": 169.458
+  },
+  {
+   "word": "to",
+   "start": 169.47,
+   "end": 169.603
+  },
+  {
+   "word": "bed",
+   "start": 169.614,
+   "end": 169.78
+  },
+  {
+   "word": "lighter",
+   "start": 169.795,
+   "end": 170.093
+  },
+  {
+   "word": "than",
+   "start": 170.119,
+   "end": 170.318
+  },
+  {
+   "word": "you've",
+   "start": 170.336,
+   "end": 170.601
+  },
+  {
+   "word": "felt",
+   "start": 170.624,
+   "end": 170.824
+  },
+  {
+   "word": "in",
+   "start": 170.841,
+   "end": 170.974
+  },
+  {
+   "word": "years.",
+   "start": 170.985,
+   "end": 171.251
+  },
+  {
+   "word": "Then,",
+   "start": 171.474,
+   "end": 171.814
+  },
+  {
+   "word": "at",
+   "start": 171.844,
+   "end": 172.038
+  },
+  {
+   "word": "eleven",
+   "start": 172.055,
+   "end": 172.443
+  },
+  {
+   "word": "fifty",
+   "start": 172.477,
+   "end": 172.817
+  },
+  {
+   "word": "nine,",
+   "start": 172.846,
+   "end": 173.186
+  },
+  {
+   "word": "the",
+   "start": 173.416,
+   "end": 173.63
+  },
+  {
+   "word": "number",
+   "start": 173.649,
+   "end": 173.992
+  },
+  {
+   "word": "above",
+   "start": 174.021,
+   "end": 174.321
+  },
+  {
+   "word": "your",
+   "start": 174.347,
+   "end": 174.604
+  },
+  {
+   "word": "head",
+   "start": 174.627,
+   "end": 174.884
+  },
+  {
+   "word": "changes.",
+   "start": 174.906,
+   "end": 175.334
+  },
+  {
+   "word": "Two.",
+   "start": 175.372,
+   "end": 175.629
+  },
+  {
+   "word": "Someone",
+   "start": 175.851,
+   "end": 176.206
+  },
+  {
+   "word": "new",
+   "start": 176.237,
+   "end": 176.434
+  },
+  {
+   "word": "just",
+   "start": 176.451,
+   "end": 176.688
+  },
+  {
+   "word": "started",
+   "start": 176.709,
+   "end": 177.064
+  },
+  {
+   "word": "hating",
+   "start": 177.095,
+   "end": 177.41
+  },
+  {
+   "word": "you.",
+   "start": 177.438,
+   "end": 177.674
+  },
+  {
+   "word": "And",
+   "start": 177.895,
+   "end": 178.094
+  },
+  {
+   "word": "whoever",
+   "start": 178.111,
+   "end": 178.469
+  },
+  {
+   "word": "it",
+   "start": 178.5,
+   "end": 178.66
+  },
+  {
+   "word": "is,",
+   "start": 178.673,
+   "end": 178.872
+  },
+  {
+   "word": "just",
+   "start": 178.89,
+   "end": 179.128
+  },
+  {
+   "word": "knocked",
+   "start": 179.149,
+   "end": 179.507
+  },
+  {
+   "word": "on",
+   "start": 179.538,
+   "end": 179.697
+  },
+  {
+   "word": "your",
+   "start": 179.711,
+   "end": 179.95
+  },
+  {
+   "word": "front",
+   "start": 179.971,
+   "end": 180.249
+  },
+  {
+   "word": "door.",
+   "start": 180.273,
+   "end": 180.552
+  },
+  {
+   "word": "What",
+   "start": 180.776,
+   "end": 181.026
+  },
+  {
+   "word": "would",
+   "start": 181.048,
+   "end": 181.34
+  },
+  {
+   "word": "your",
+   "start": 181.366,
+   "end": 181.616
+  },
+  {
+   "word": "number",
+   "start": 181.638,
+   "end": 181.972
+  },
+  {
+   "word": "say?",
+   "start": 182.001,
+   "end": 182.251
+  },
+  {
+   "word": "Be",
+   "start": 182.273,
+   "end": 182.44
+  },
+  {
+   "word": "honest.",
+   "start": 182.454,
+   "end": 182.83
+  },
+  {
+   "word": "Tell",
+   "start": 182.862,
+   "end": 183.113
+  },
+  {
+   "word": "me",
+   "start": 183.134,
+   "end": 183.301
+  },
+  {
+   "word": "in",
+   "start": 183.316,
+   "end": 183.483
+  },
+  {
+   "word": "the",
+   "start": 183.497,
+   "end": 183.706
+  },
+  {
+   "word": "comments.",
+   "start": 183.724,
+   "end": 184.183
+  },
+  {
+   "word": "Want",
+   "start": 184.423,
+   "end": 184.709
+  },
+  {
+   "word": "to",
+   "start": 184.734,
+   "end": 184.925
+  },
+  {
+   "word": "know",
+   "start": 184.942,
+   "end": 185.228
+  },
+  {
+   "word": "who's",
+   "start": 185.253,
+   "end": 185.587
+  },
+  {
+   "word": "at",
+   "start": 185.616,
+   "end": 185.806
+  },
+  {
+   "word": "the",
+   "start": 185.823,
+   "end": 186.062
+  },
+  {
+   "word": "door?",
+   "start": 186.082,
+   "end": 186.416
+  },
+  {
+   "word": "Subscribe.",
+   "start": 186.445,
+   "end": 187.018
+  },
+  {
+   "word": "Part",
+   "start": 187.068,
+   "end": 187.354
+  },
+  {
+   "word": "two",
+   "start": 187.379,
+   "end": 187.617
+  },
+  {
+   "word": "is",
+   "start": 187.638,
+   "end": 187.829
+  },
+  {
+   "word": "coming.",
+   "start": 187.845,
+   "end": 188.275
+  }
+ ]
+}

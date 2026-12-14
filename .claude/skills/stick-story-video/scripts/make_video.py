@@ -275,6 +275,7 @@ def main():
     ap.add_argument("--music", default=None, help="auto | none | path to a music file")
     ap.add_argument("--preview", action="store_true", help="half resolution, 15 fps, fast encode")
     ap.add_argument("--stills", default=None, help="write one PNG per shot (mid-point) to this dir and exit")
+    ap.add_argument("--export", default=None, help="write voiceover.wav + cues.json + shots.json (timed) to this dir for an external renderer, then exit")
     ap.add_argument("--timings", default=None, help="write shot start times (for YouTube chapters) to this file")
     a = ap.parse_args()
 
@@ -394,6 +395,30 @@ def main():
         mix[:len(m)] += m * (1 - 0.35 * np.clip(duck * 3, 0, 1))
     mix = mix[:int(total * SR) + int(0.3 * SR)]
     audio_path = os.path.join(tmp, "mix.wav"); write_wav(audio_path, mix * 0.95)
+
+    if a.export:
+        os.makedirs(a.export, exist_ok=True)
+        write_wav(os.path.join(a.export, "voiceover.wav"), np.concatenate([np.zeros(int(0.0 * SR), np.float32), vo[:int(total * SR)]]) * 0.95)
+        cues, out_shots, t0 = [], [], 0.0
+        for i, s_ in enumerate(shots):
+            if s_.get("line", "").strip():
+                st = t0 + s_["_narr_at"]
+                cues.append({"start": round(st, 3), "end": round(st + s_["_speech"], 3), "text": s_["line"].strip(), "speaker": "narrator", "shot": i})
+            for b in bubbles_of(s_):
+                if b.get("_clip") is not None:
+                    st = t0 + b["_at"]
+                    cues.append({"start": round(st, 3), "end": round(st + b["_len"], 3), "text": b.get("say", b["text"]), "speaker": b["who"], "shot": i})
+            clean = {k: v for k, v in s_.items() if not k.startswith("_")}
+            clean["bubbles"] = [{k: v for k, v in b.items() if k != "_clip"} for b in bubbles_of(s_)]
+            clean.pop("bubble", None)
+            out_shots.append({"index": i, "start": round(t0, 3), "end": round(t0 + s_["_dur"], 3), **clean})
+            t0 += s_["_dur"]
+        cues.sort(key=lambda c: c["start"])
+        json.dump(cues, open(os.path.join(a.export, "cues.json"), "w"), indent=1)
+        json.dump({"title": sb.get("title"), "duration": round(total, 3), "characters": sb.get("characters", {}),
+                   "shots": out_shots}, open(os.path.join(a.export, "storyboard_timed.json"), "w"), indent=1)
+        print("exported to", a.export)
+        return
 
     # ---- 3. frames -> ffmpeg
     enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", f"{W}x{H}", "-r", str(fps),

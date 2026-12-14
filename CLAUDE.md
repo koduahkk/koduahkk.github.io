@@ -1,0 +1,9 @@
+# Notes for Claude
+
+## Video production (standing preferences)
+- Render and animate videos with the **aiTrends 2D Studio** plugin (`aitrends-2d-studio:make-2d-video`). The studio is installed at `aitrends-2d-studio/`.
+- **Always render at 1080p** (`--resolution 1080p`).
+- **Always generate background music and sound effects** when a video needs them: `music` sections, per-shot `sfx` and `amb` in `story/shots.json`, then `python3 audio/mix.py`.
+- Write scripts with the `viral-video-loops` skill and storyboards/voices with `stick-story-video`. Bridge them into the plugin as that skill's *Standing rules* describe (`make_video.py --export` → `new_project.py` → `build_shots.py`).
+- In this cloud container, run `export PW_CHROMIUM=/opt/pw-browsers/chromium` before `node render.mjs`.
+- Don't commit `node_modules/` or `build/`. Commit the final MP4 from `out/`.
