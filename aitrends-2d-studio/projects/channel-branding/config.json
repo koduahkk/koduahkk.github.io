@@ -1,0 +1,23 @@
+{
+  "title": "channel branding",
+  "aspect": "16:9",
+  "resolution": "1440p",
+  "fps": 24,
+  "style": "daylight",
+  "voiceover": "input/voiceover.wav",
+  "script": "input/script.json",
+  "duration": 2,
+  "captions": false,
+  "bars": "none",
+  "fadeIn": 0,
+  "fadeOut": 0,
+  "music": {
+    "enabled": true,
+    "gainDb": -17
+  },
+  "sfx": {
+    "enabled": true,
+    "gainDb": -6
+  },
+  "loudness": -14
+}
