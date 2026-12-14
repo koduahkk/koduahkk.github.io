@@ -133,7 +133,8 @@ function wide(g, t, info) {
     const heads = cast.map(a => figure(g, a, info, t, GY, M, set));
     for (const p of props) if (p.kind === 'dinner_table' && p.layer === 'front') dinnerTable(g, E.W * p.x, GY + 6, M);
     for (const h of heads) { hateTag(g, h.hx, h.hy - h.hr * 2.6, h.a, t, 66); mark(g, h.a.mark, h.hx + h.hr * 1.8 * (h.a.facing ?? 1), h.hy - h.hr * 1.4, t, 1); }
-    for (const b of info.bubbles || []) { const h = heads.find(h => h.a.who === b.who); if (h) speech(g, b, t, h.hx, h.hy - h.hr * 4.2, 46, h.hx < E.W / 2 ? 1 : -1); }
+    const bs = info.bubbles || [];
+    for (const b of bs) { if (bs.some(o => o !== b && o.at > b.at && t >= o.at - 0.05)) continue; const h = heads.find(h => h.a.who === b.who); if (h) speech(g, b, t, h.hx, h.hy - h.hr * 4.2, 46, h.hx < E.W / 2 ? 1 : -1); }
   });
   if (info.tagsky) layer(g, cam, 0.55, (g) => { const r = rng(7); for (let i = 0; i < 26; i++) { const x = r() * E.W, y = GY - 120 - r() * 380, v = String(Math.floor(r() ** 3 * 60)); hateTag(g, x, y, { tag: v }, t - 0.3 - i * 0.09, 34 + r() * 14); } });
   FX.dust(g, t, { count: 40, a: 0.35, seed: info.idx });
