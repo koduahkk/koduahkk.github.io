@@ -1,0 +1,39 @@
+{
+  "title": "What if everyone's bank balance floated above their head?",
+  "res": "1920x1080",
+  "fps": 30,
+  "voice": {"engine": "espeak", "espeak_voice": "en-us+m3", "wpm": 170, "pitch": 30,
+            "voice_id": "pNInz6obpgDQGcFmaJgB"},
+  "music": "auto",
+  "characters": {
+    "you":   {"hair": "curly", "shirt": "#8fb3e0"},
+    "boss":  {"hair": "bald", "glasses": true, "jacket": "#2b2d3a", "shirt": "#f2f2f2", "tie": "#c0392b", "pants": "#2b2d3a"},
+    "coworker": {"hair": "bun", "jacket": "#d9a531", "shirt": "#f5efe0", "pants": "#3a2f25"},
+    "intern": {"hair": "spiky", "shirt": "#5aa469", "pants": "#2f3a2f"},
+    "date":  {"hair": "long", "hair_color": "#5b3a29", "shirt": "#e07a5f", "skirt": true},
+    "stranger": {"hair": "cap", "hat_color": "#c0392b", "shirt": "#d35f3c", "pants": "#3b3b40"}
+  },
+  "shots": [
+    {"scene": "paper", "title": "What if *everyone* could see it?", "line": "Imagine waking up tomorrow and seeing a number floating above every head.", "hide_title": true},
+    {"scene": "city", "clock": "MONDAY 7:00 AM", "line": "Monday, seven A.M. Overnight, every person on Earth gets a glowing tag.", "camera": "push", "focus": [0.5, 0.4]},
+    {"scene": "card", "heading": "Your *bank balance*", "icon": "money", "line": "It shows one thing. Your exact bank balance. Live."},
+    {"scene": "card", "heading": "No way to *hide* it", "icon": {"kind": "xstamp", "text": "HAT"}, "line": "Hats don't cover it. Nobody can turn it off."},
+    {"scene": "street", "cast": [{"who": "you", "x": 0.62, "facing": -1, "face": "shocked", "mark": "?"}, {"who": "stranger", "x": 0.4, "face": "smug", "pose": "hips"}], "line": "You step outside. Your neighbor in the cheap sweater? Four million dollars."},
+    {"scene": "street", "closeup": {"who": "stranger", "x": 0.5, "face": "smug"}, "bubble": {"who": "stranger", "text": "Morning.", "at": 0.3}, "line": "He just nods at you.", "camera": "push", "focus": [0.5, 0.45]},
+    {"scene": "card", "heading": "Humans run on *guessing*", "icon": "gears", "line": "Because society runs on one quiet rule. Nobody really knows what you have."},
+    {"scene": "card", "heading": "Rule *deleted*", "icon": {"kind": "gauge", "text": "SOCIETY"}, "line": "And in one morning, that rule is gone."},
+    {"scene": "office", "clock": "9:00 AM", "cast": [{"who": "boss", "x": 0.3, "pose": "present", "face": "happy"}, {"who": "you", "x": 0.72, "facing": -1, "face": "blank"}], "props": [{"kind": "board", "x": 0.5, "text": "Q3 BUDGET"}], "line": "At work, your boss gives his usual speech about tightening budgets."},
+    {"scene": "office", "closeup": {"who": "you", "x": 0.5, "face": "worried", "sweat": true}, "line": "Everyone stares at the number above his head.", "camera": "push"},
+    {"scene": "card", "heading": "", "icon": {"kind": "number", "text": "$38M|HIS BALANCE"}, "line": "Thirty eight million."},
+    {"scene": "office", "cast": [{"who": "coworker", "x": 0.3, "pose": "point", "face": "angry", "label": "Accounting"}, {"who": "boss", "x": 0.7, "facing": -1, "face": "nervous", "sweat": true}], "bubble": {"who": "coworker", "text": "Then where's my raise?", "at": 0.3}, "line": "Accounting asks the obvious question."},
+    {"scene": "office", "closeup": {"who": "intern", "x": 0.5, "face": "sad", "label": "Intern"}, "line": "Then everyone turns to the intern. His number is negative.", "camera": "push"},
+    {"scene": "office", "cast": [{"who": "boss", "x": 0.25, "pose": "point", "face": "angry"}, {"who": "intern", "x": 0.55, "facing": -1, "face": "shocked"}, {"who": "coworker", "x": 0.78, "facing": -1, "face": "worried"}], "clock": "12:00 PM", "line": "By noon, half the office has quit. The other half wants a raise."},
+    {"scene": "paper", "title": "At least the *date* will be fine.", "line": "You think, at least tonight's first date will be easy.", "hide_title": true},
+    {"scene": "kitchen", "clock": "8:00 PM", "cast": [{"who": "date", "x": 0.35, "face": "happy"}, {"who": "you", "x": 0.65, "facing": -1, "face": "happy"}], "props": [{"kind": "dinner_table", "x": 0.5, "layer": "front"}], "line": "She seems lovely. Then her eyes drift up. To your number."},
+    {"scene": "kitchen", "closeup": {"who": "date", "x": 0.45, "face": "blank"}, "bubble": {"who": "date", "text": "Oh. Okay.", "at": 0.35}, "line": "She checks her phone."},
+    {"scene": "kitchen", "closeup": {"who": "you", "x": 0.55, "face": "nervous", "sweat": true, "facing": -1}, "bubble": {"who": "you", "text": "It's in stocks...", "at": 0.3}, "line": "You lie and say it's all in stocks."},
+    {"scene": "card", "heading": "But *one* number...", "icon": {"kind": "phone", "text": "New balance alert"}, "line": "But then something strange happens. Above her head, the number starts to drop."},
+    {"scene": "kitchen", "closeup": {"who": "date", "x": 0.5, "face": "shocked", "sweat": true}, "line": "Fast. And she has no idea why.", "camera": "push"},
+    {"scene": "paper", "title": "Day *two* is worse.", "line": "And that was only day one.", "hide_title": true}
+  ]
+}
