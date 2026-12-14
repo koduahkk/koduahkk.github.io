@@ -23,15 +23,15 @@ an `audio` file on each shot. The timing re-flows to the new narration automatic
 | Opens at | Open loop (what the viewer is wondering) | Closes at |
 |---|---|---|
 | 0:00 | What does the number show? | 0:02 |
-| 0:05 | **Yours says 3. Who are the three?** (main loop + promise "the last one hurts the most") | 1:31 / 2:32 / never fully |
-| 0:25 | *What would MY number be?* (4th-wall: "right now, you're guessing…") | comments CTA 2:54 |
-| 0:34 | Why does the sweet cookie lady have **47**? ("Nobody knows why. Yet.") | 1:36 (she runs the HOA) |
-| 0:54 | Pattern interrupt: "Then it gets weird." What changed? | 1:01 (kindness lowers it) |
-| 1:15 | Who at work hates you? | 1:22 Mike, closed by an apology 1:31 (3→2) |
-| 1:41 | Who's number two? | 1:48 the ex, Jordan, who does *not* forgive (stays 2) |
-| 2:05 | "That still leaves one more." | 2:32 **it's you**, closed 2:37 (2→1) |
-| 2:08 | Is it your best friend? | 2:13 no |
-| 2:45 | 11:59 PM: the number goes **back to 2**. Who? At the door? | **Left open on purpose**: part 2 + comments |
+| 0:05 | **Yours says 3. Who are the three?** (main loop + promise "the last one hurts the most") | 1:34 / 2:37 / never fully |
+| 0:25 | *What would MY number be?* (4th-wall: "right now, you're guessing…") | comments CTA 3:00 |
+| 0:33 | Why does the sweet cookie lady have **47**? ("Nobody knows why. Yet.") | 1:38 (she runs the HOA) |
+| 0:57 | Pattern interrupt: "Then it gets weird." What changed? | 1:03 (kindness lowers it) |
+| 1:15 | Who at work hates you? | 1:19 Mike, closed by an apology 1:34 (3→2) |
+| 1:45 | Who's number two? | 1:50 the ex, Jordan, who does *not* forgive (stays 2) |
+| 2:08 | "That still leaves one more." | 2:37 **it's you**, closed 2:43 (2→1) |
+| 2:14 | Is it your best friend? | 2:18 no |
+| 2:51 | 11:59 PM: the number goes **back to 2**. Who? At the door? | **Left open on purpose**: part 2 + comments |
 
 Escalation path: the whole planet → strangers → celebrities → work → ex → best friend →
 yourself. Hard cut every ~2.6 s (71 shots in 188 s).
