@@ -1,0 +1,2365 @@
+{
+ "title": "What if everyone got a text from their future self?",
+ "res": "1920x1080",
+ "fps": 30,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "stability": 0.55,
+  "style": 0.15,
+  "cast": {
+   "m": [
+    "TX3LPaxmHKxFdv7VOQHJ"
+   ],
+   "f": [
+    "cgSgspJ2msm6clMCkdW9"
+   ]
+  },
+  "espeak_voice": "en-us+m3",
+  "wpm": 180,
+  "pitch": 30
+ },
+ "music": "auto",
+ "pad": 0.15,
+ "characters": {
+  "you": {
+   "hair": "curly",
+   "shirt": "#8fb3e0"
+  },
+  "sam": {
+   "hair": "ponytail",
+   "shirt": "#1f8a8a",
+   "voice_type": "f"
+  },
+  "samantha": {
+   "hair": "ponytail",
+   "jacket": "#b0123a",
+   "shirt": "#f2f2f2",
+   "voice_type": "f"
+  },
+  "neighbor": {
+   "hair": "cap",
+   "hat_color": "#e07a2a",
+   "shirt": "#6b5a4a",
+   "voice_type": "m"
+  },
+  "influencer": {
+   "hair": "ponytail",
+   "shirt": "#e84393",
+   "voice_type": "f"
+  },
+  "dana": {
+   "hair": "bun",
+   "shirt": "#8a5ad6",
+   "voice_type": "f"
+  },
+  "fiance": {
+   "hair": "bald",
+   "shirt": "#9a9aa6",
+   "voice_type": "m"
+  },
+  "mike": {
+   "hair": "afro",
+   "shirt": "#3fb950",
+   "voice_type": "m"
+  },
+  "boss": {
+   "hair": "bald",
+   "glasses": true,
+   "jacket": "#24222c",
+   "tie": "#d64a33",
+   "voice_type": "m"
+  },
+  "politician": {
+   "hair": "bald",
+   "jacket": "#1f2d4f",
+   "tie": "#3a7ae0",
+   "voice_type": "m"
+  },
+  "greg": {
+   "hair": "bald",
+   "shirt": "#ff7a1a",
+   "voice_type": "m"
+  },
+  "priya": {
+   "hair": "ponytail",
+   "shirt": "#ff8c42",
+   "voice_type": "f"
+  },
+  "tex": {
+   "hair": "cap",
+   "hat_color": "#c8a46a",
+   "shirt": "#4a6fa5",
+   "voice_type": "m"
+  },
+  "leo": {
+   "hair": "spiky",
+   "shirt": "#2bb3c0",
+   "voice_type": "m"
+  },
+  "grandma": {
+   "hair": "bun",
+   "glasses": true,
+   "shirt": "#f29bb3",
+   "voice_type": "f"
+  },
+  "rose": {
+   "hair": "bun",
+   "shirt": "#a0c46a",
+   "voice_type": "f"
+  },
+  "ben": {
+   "hair": "bald",
+   "glasses": true,
+   "shirt": "#8b5e3c",
+   "voice_type": "m"
+  }
+ },
+ "shots": [
+  {
+   "line": "Tomorrow at nine A.M., eight billion phones buzz at the exact same second.",
+   "scene": "card",
+   "heading": "Every *phone* on Earth",
+   "icon": "globe",
+   "mood": [
+    "mystery",
+    0.4
+   ]
+  },
+  {
+   "line": "Every message is from the same sender.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "???",
+    "text": "1 new message"
+   }
+  },
+  {
+   "line": "The person holding the phone. One year from now.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "One text. One chance to warn yourself about anything.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "1|MESSAGE"
+   }
+  },
+  {
+   "line": "Yours is only three words long.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "You \u00b7 1 year from now",
+    "text": "\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588"
+   }
+  },
+  {
+   "line": "And by the end of this video, you'll understand why future you was so scared.",
+   "scene": "paper",
+   "title": "What if your *future self* texted you?",
+   "hide_title": true
+  },
+  {
+   "line": "By tonight, one market will crash, one wedding will be cancelled, and you will lose your best friend.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Almost.",
+   "scene": "paper",
+   "title": "*Almost*.",
+   "hide_title": true
+  },
+  {
+   "line": "Tuesday. Eight fifty nine A.M.",
+   "scene": "warm",
+   "clock": "TUESDAY 8:59 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "sleepy"
+    }
+   ]
+  },
+  {
+   "line": "You're brushing your teeth when your phone starts buzzing on the sink.",
+   "scene": "night",
+   "set": "bathroom",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "surprised",
+     "facing": 1
+    }
+   ]
+  },
+  {
+   "line": "Not a call. A text.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "???",
+    "text": "1 new message"
+   }
+  },
+  {
+   "line": "The sender's name is your name.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "From: YOU",
+    "text": "1 new message"
+   }
+  },
+  {
+   "line": "And the time stamp says: one year from today.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "From: YOU",
+    "text": "Sent: one year from today"
+   }
+  },
+  {
+   "line": "It didn't come through any network. Phone companies can't explain it. Scientists can't explain it.",
+   "scene": "card",
+   "heading": "*No* network",
+   "icon": {
+    "kind": "xstamp",
+    "text": "SIGNAL"
+   }
+  },
+  {
+   "line": "Here's how it works.",
+   "scene": "card",
+   "heading": "The *rules*",
+   "icon": {
+    "kind": "number",
+    "text": "4|RULES"
+   }
+  },
+  {
+   "line": "Everyone gets exactly one message. No replies. No second chances.",
+   "scene": "card",
+   "heading": "Only *one*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "REPLY"
+   }
+  },
+  {
+   "line": "It's always from you. Always one year in the future.",
+   "scene": "card",
+   "heading": "Always *you*",
+   "icon": {
+    "kind": "phone",
+    "text": "From: You. Sent: one year from now."
+   }
+  },
+  {
+   "line": "And it's always about the one thing you'd most want to change.",
+   "scene": "card",
+   "heading": "The *one thing*",
+   "icon": {
+    "kind": "gauge",
+    "text": "REGRET"
+   }
+  },
+  {
+   "line": "There's a fourth rule. Nobody knows it yet.",
+   "scene": "paper",
+   "title": "Rule *four*?",
+   "hide_title": true
+  },
+  {
+   "line": "Your thumb hovers over the message.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "You \u00b7 1 year from now",
+    "text": "\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2588 \u2588\u2588\u2588"
+   }
+  },
+  {
+   "line": "And then you hear screaming from the street.",
+   "scene": "night",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "shocked",
+     "mark": "!"
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "line": "Your neighbor is standing on his lawn, in his bathrobe, holding his phone.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "neighbor",
+     "x": 0.4,
+     "face": "shocked",
+     "pose": "phone"
+    },
+    {
+     "who": "you",
+     "x": 0.75,
+     "facing": -1,
+     "face": "confused"
+    }
+   ],
+   "mood": [
+    "playful",
+    0.4
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "neighbor",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "bubbles": [
+    {
+     "who": "neighbor",
+     "text": "It says SELL THE HOUSE. NOW.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "By nine oh five, there's a 'for sale' sign on his lawn.",
+   "scene": "street",
+   "clock": "9:05 AM",
+   "cast": [
+    {
+     "who": "neighbor",
+     "x": 0.3,
+     "face": "nervous"
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "line": "By nine ten, there are six.",
+   "scene": "street",
+   "clock": "9:10 AM",
+   "props": [
+    {
+     "kind": "sign",
+     "x": 0.12
+    },
+    {
+     "kind": "sign",
+     "x": 0.3
+    },
+    {
+     "kind": "sign",
+     "x": 0.47
+    },
+    {
+     "kind": "sign",
+     "x": 0.63
+    },
+    {
+     "kind": "sign",
+     "x": 0.8
+    },
+    {
+     "kind": "sign",
+     "x": 0.95
+    }
+   ],
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "shocked"
+    }
+   ]
+  },
+  {
+   "line": "Nobody knows what their future self saw. But nobody wants to find out.",
+   "scene": "street",
+   "closeup": {
+    "who": "neighbor",
+    "x": 0.5,
+    "face": "worried"
+   }
+  },
+  {
+   "line": "House prices on your street drop forty percent before breakfast.",
+   "scene": "card",
+   "heading": "*-40%* before breakfast",
+   "icon": "chart_down"
+  },
+  {
+   "line": "Across town, it's even weirder.",
+   "scene": "city",
+   "cast": []
+  },
+  {
+   "line": "An influencer with twelve million followers reads hers live, on camera.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "influencer",
+     "x": 0.5,
+     "face": "happy",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "influencer",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "bubbles": [
+    {
+     "who": "influencer",
+     "text": "It says... delete the video.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Which video? She has three thousand.",
+   "scene": "city",
+   "closeup": {
+    "who": "influencer",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "So she deletes all of them. In front of everyone.",
+   "scene": "card",
+   "heading": "Delete *everything*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "3,000 VIDEOS"
+   }
+  },
+  {
+   "line": "And gains two million followers by lunch.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "+2M|FOLLOWERS"
+   }
+  },
+  {
+   "line": "A sixteen year old named Leo gets six numbers. Nothing else. Just six numbers.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "leo",
+     "x": 0.5,
+     "face": "surprised",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "Lottery numbers. Obviously.",
+   "scene": "warm",
+   "set": "city",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Leo \u00b7 1 year from now",
+    "text": "4  11  19  23  38  42"
+   }
+  },
+  {
+   "line": "So he buys a ticket. And posts the numbers online, because he's sixteen.",
+   "scene": "city",
+   "closeup": {
+    "who": "leo",
+    "x": 0.5,
+    "face": "joy"
+   }
+  },
+  {
+   "line": "Forty thousand people buy the same numbers. The numbers win.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "40,000|WINNERS"
+   }
+  },
+  {
+   "line": "The jackpot gets split forty thousand ways. Everyone wins eleven dollars.",
+   "scene": "card",
+   "heading": "Everyone wins *$11*",
+   "icon": {
+    "kind": "text",
+    "text": "$11"
+   }
+  },
+  {
+   "line": "Your grandma gets a text that says: call your sister.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.5,
+     "face": "surprised",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "She hasn't spoken to her sister in thirty one years.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "grandma",
+     "text": "Hello, Rose? It's me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "At your office, nobody is working.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "shocked",
+     "pose": "phone"
+    },
+    {
+     "who": "dana",
+     "x": 0.45,
+     "face": "worried",
+     "pose": "phone"
+    },
+    {
+     "who": "boss",
+     "x": 0.75,
+     "face": "scared",
+     "pose": "handsOnHead"
+    }
+   ]
+  },
+  {
+   "line": "Dana from marketing is staring at her phone. Her fiance is standing right next to her.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "shocked",
+     "pose": "phone"
+    },
+    {
+     "who": "fiance",
+     "x": 0.62,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "It says... don't marry him.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "He reads it over her shoulder.",
+   "scene": "office",
+   "closeup": {
+    "who": "fiance",
+    "x": 0.5,
+    "face": "shocked",
+    "facing": -1
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "fiance",
+    "x": 0.5,
+    "face": "nervous",
+    "facing": -1
+   },
+   "bubbles": [
+    {
+     "who": "fiance",
+     "text": "Babe. It's probably a typo.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "It is not a typo.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "camera": "static"
+  },
+  {
+   "line": "Mike from accounting got the shortest text in history.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "neutral",
+    "facing": -1
+   }
+  },
+  {
+   "line": "Buy milk.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Mike \u00b7 1 year from now",
+    "text": "Buy milk."
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "angry",
+    "facing": -1
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "A whole YEAR and that's it?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Your boss's text says: be nicer to them. So he orders pizza for the entire office.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.5,
+     "face": "smile",
+     "pose": "holdFront"
+    }
+   ]
+  },
+  {
+   "line": "Nobody eats it. Everyone thinks it's a test.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.3,
+     "face": "nervous"
+    },
+    {
+     "who": "dana",
+     "x": 0.7,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "Nobody laughs. Because two hundred million people just got texts that say 'sell'.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.5,
+     "face": "scared",
+     "pose": "handsOnHead"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.45
+   ]
+  },
+  {
+   "line": "The stock market drops faster than it ever has.",
+   "scene": "card",
+   "heading": "Everyone *sells*",
+   "icon": "chart_down"
+  },
+  {
+   "line": "At ten thirty, the stock exchange shuts down.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "10:30|MARKETS CLOSED"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Meanwhile, a presidential candidate opens his message on live TV.",
+   "scene": "city",
+   "closeup": {
+    "who": "politician",
+    "x": 0.5,
+    "face": "nervous"
+   }
+  },
+  {
+   "line": "Two words. Don't run.",
+   "scene": "warm",
+   "set": "city",
+   "icon": {
+    "kind": "phone",
+    "from": "From: The Candidate \u00b7 1 year from now",
+    "text": "Don't run."
+   }
+  },
+  {
+   "line": "He drops out of the race twenty minutes later.",
+   "scene": "card",
+   "heading": "He *drops out*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "VOTE 2028"
+   }
+  },
+  {
+   "line": "And in a small town in Ohio, a man named Greg gets a text with one word.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "greg",
+     "x": 0.5,
+     "face": "neutral",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "Run.",
+   "scene": "warm",
+   "set": "street",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Greg \u00b7 1 year from now",
+    "text": "RUN."
+   }
+  },
+  {
+   "line": "Not run from what. Not run where. Just, run.",
+   "scene": "street",
+   "closeup": {
+    "who": "greg",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "So Greg starts running.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "greg",
+     "x": 0.6,
+     "from_x": -0.2,
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "line": "Remember Greg. He matters later.",
+   "scene": "paper",
+   "title": "Remember *Greg*.",
+   "hide_title": true
+  },
+  {
+   "line": "Then, at noon, the whole world learns rule number four.",
+   "scene": "paper",
+   "title": "Rule number *four*.",
+   "hide_title": true,
+   "glitch": true,
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "A woman named Priya gets a text that says: don't have lunch with Ben.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Priya \u00b7 1 year from now",
+    "text": "Don't have lunch with Ben."
+   }
+  },
+  {
+   "line": "So she skips lunch, and eats at her desk.",
+   "scene": "office",
+   "clock": "12:00 PM",
+   "cast": [
+    {
+     "who": "priya",
+     "x": 0.35,
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "Ben's text says: don't have lunch with Priya.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Ben \u00b7 1 year from now",
+    "text": "Don't have lunch with Priya."
+   }
+  },
+  {
+   "line": "So Ben eats at his desk too. The desk right next to hers.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "priya",
+     "x": 0.35,
+     "face": "neutral"
+    },
+    {
+     "who": "ben",
+     "x": 0.62,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "priya",
+     "x": 0.35,
+     "face": "surprised"
+    },
+    {
+     "who": "ben",
+     "x": 0.62,
+     "facing": -1,
+     "face": "smile"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ben",
+     "text": "Is that... a tuna sandwich?",
+     "speak": true
+    },
+    {
+     "who": "priya",
+     "text": "Yeah?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "They talk for three hours.",
+   "scene": "office",
+   "clock": "3:00 PM",
+   "cast": [
+    {
+     "who": "priya",
+     "x": 0.38,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "x": 0.6,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "Rule four: running from the future is exactly how you walk into it.",
+   "scene": "card",
+   "heading": "You *can't* dodge it",
+   "icon": "loop"
+  },
+  {
+   "line": "Which means whatever your text is warning you about...",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "might happen because you read it.",
+   "scene": "paper",
+   "title": "Don't *read* it.",
+   "hide_title": true
+  },
+  {
+   "line": "A man in Texas got a text that said: don't get on the bus. So he walked to work instead.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "tex",
+     "x": 0.5,
+     "face": "nervous"
+    }
+   ],
+   "mood": [
+    "playful",
+    0.35
+   ]
+  },
+  {
+   "line": "And he walked straight into the bus.",
+   "scene": "street",
+   "closeup": {
+    "who": "tex",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.5,
+     "hit",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "He's fine. Bruised ego. Two broken toes. Future him was trying to warn him about exactly this.",
+   "scene": "card",
+   "heading": "Two *broken toes*",
+   "icon": {
+    "kind": "number",
+    "text": "2|TOES"
+   }
+  },
+  {
+   "line": "It's three P.M. And you still haven't opened yours.",
+   "scene": "office",
+   "clock": "3:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "pose": "phone"
+    }
+   ],
+   "props": []
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.3,
+     "face": "smirk"
+    },
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "nervous",
+     "pose": "phone"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "So? What does yours say?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You lock yourself in the bathroom. You take a breath.",
+   "scene": "night",
+   "set": "bathroom",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "nervous",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "You open it.",
+   "scene": "night",
+   "set": "bathroom",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Three words.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "You \u00b7 1 year from now",
+    "text": "Don't trust Sam."
+   },
+   "sfx": [
+    [
+     0.4,
+     "stinger",
+     -7
+    ]
+   ]
+  },
+  {
+   "line": "Don't. Trust. Sam.",
+   "scene": "paper",
+   "title": "Don't trust *Sam*.",
+   "hide_title": true
+  },
+  {
+   "line": "Sam. Your best friend since you were nine years old.",
+   "scene": "warm",
+   "icon": {
+    "kind": "photo",
+    "text": "Summer camp, 2009",
+    "who": [
+     "you",
+     "sam"
+    ]
+   },
+   "mood": [
+    "sad",
+    0.3
+   ]
+  },
+  {
+   "line": "Sam, who drove four hours in a snowstorm to help you move.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "sam",
+     "x": 0.35,
+     "face": "happy",
+     "pose": "holdFront"
+    },
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "happy",
+     "pose": "holdFront"
+    }
+   ]
+  },
+  {
+   "line": "Sam, who has never once forgotten your birthday.",
+   "scene": "card",
+   "heading": "Never *forgot*",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "So why would future you be scared of Sam?",
+   "scene": "night",
+   "set": "bathroom",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused"
+   }
+  },
+  {
+   "line": "There's only one way to find out. You're going to test her.",
+   "scene": "card",
+   "heading": "Test *Sam*",
+   "icon": {
+    "kind": "number",
+    "text": "3|TESTS"
+   },
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "Test number one. Money.",
+   "scene": "card",
+   "heading": "Test one: *money*",
+   "icon": {
+    "kind": "text",
+    "text": "$"
+   }
+  },
+  {
+   "line": "You text Sam that you lost your wallet, and you need two hundred dollars. Today.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "To: Sam",
+    "text": "Lost my wallet. Need $200 today?"
+   }
+  },
+  {
+   "line": "Four seconds later, Sam sends three hundred.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "Sam",
+    "text": "Sent you $300. Keep the extra. You okay??"
+   }
+  },
+  {
+   "line": "You feel a little sick.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   }
+  },
+  {
+   "line": "Test number two. Secrets.",
+   "scene": "card",
+   "heading": "Test two: *secrets*",
+   "icon": {
+    "kind": "text",
+    "text": "SHH"
+   }
+  },
+  {
+   "line": "You tell Sam you're quitting your job. You tell nobody else.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.38,
+     "face": "nervous"
+    },
+    {
+     "who": "sam",
+     "x": 0.64,
+     "facing": -1,
+     "face": "surprised"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I'm quitting. Don't tell anyone.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "smile",
+    "facing": -1
+   },
+   "bubbles": [
+    {
+     "who": "sam",
+     "text": "Your secret dies with me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You wait for the whisper in the hallway. For the look from your boss. For the call.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous"
+    }
+   ],
+   "camera": "push"
+  },
+  {
+   "line": "If it spreads, you'll know.",
+   "scene": "card",
+   "heading": "Watch it *spread*",
+   "icon": "crowd"
+  },
+  {
+   "line": "Two hours pass. Then four.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "4|HOURS"
+   }
+  },
+  {
+   "line": "Nobody at work knows. Not even Dana, and Dana knows everything.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "neutral"
+   }
+  },
+  {
+   "line": "Test number three. The one you're not proud of.",
+   "scene": "card",
+   "heading": "Test three: *her phone*",
+   "icon": {
+    "kind": "phone",
+    "text": "Sam's phone. Unlocked."
+   }
+  },
+  {
+   "line": "Sam runs out to grab pizza. Her phone is on your couch. Unlocked.",
+   "scene": "kitchen",
+   "clock": "8:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "You know you shouldn't. You do it anyway.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "There's a group chat. It's called: Operation You.",
+   "scene": "warm",
+   "set": "kitchen",
+   "icon": {
+    "kind": "phone",
+    "from": "Group chat: OPERATION: YOU",
+    "text": "14 members"
+   }
+  },
+  {
+   "line": "Fourteen people. Messages going back three weeks.",
+   "scene": "card",
+   "heading": "*14* people",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "And the last message says: don't let them find out. Friday.",
+   "scene": "warm",
+   "set": "kitchen",
+   "icon": {
+    "kind": "phone",
+    "from": "Group chat: OPERATION: YOU",
+    "text": "Don't let them find out. Friday."
+   },
+   "sfx": [
+    [
+     0.5,
+     "heartbeat",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Friday is in three days.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "3|DAYS"
+   },
+   "alarm": true
+  },
+  {
+   "line": "And that's when Sam walks back in.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "sam",
+     "x": 0.35,
+     "from_x": -0.15,
+     "face": "happy",
+     "pose": "holdFront"
+    },
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "shocked",
+     "pose": "phone"
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "footstep",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "sam",
+     "text": "Why do you have my phone?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You don't answer. You just leave.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.45,
+     "from_x": 0.1,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "Your phone buzzes. It's Sam. Are you okay? Did I do something?",
+   "scene": "warm",
+   "set": "street",
+   "icon": {
+    "kind": "phone",
+    "from": "Sam",
+    "text": "Are you okay?? Did I do something?"
+   }
+  },
+  {
+   "line": "You don't reply. For the first time in twenty years, you don't reply.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Outside, the world is still falling apart.",
+   "scene": "street",
+   "props": [
+    {
+     "kind": "sign",
+     "x": 0.15
+    },
+    {
+     "kind": "sign",
+     "x": 0.4
+    },
+    {
+     "kind": "sign",
+     "x": 0.85
+    }
+   ],
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "And Greg runs past you. Still running. Eleven hours now.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "greg",
+     "x": 0.55,
+     "from_x": 1.2,
+     "facing": -1,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "Nobody knows why. Including Greg.",
+   "scene": "street",
+   "closeup": {
+    "who": "greg",
+    "x": 0.5,
+    "face": "sleepy"
+   }
+  },
+  {
+   "line": "You get home. You sit in the dark.",
+   "scene": "night",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "The news is full of texts. Grandma reunites with sister after thirty one years. Man still running, nobody knows why.",
+   "scene": "card",
+   "heading": "The *news*",
+   "icon": {
+    "kind": "phone",
+    "text": "BREAKING: Man still running. Day 1."
+   }
+  },
+  {
+   "line": "You type a message to Sam. We need to talk.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "To: Sam",
+    "text": "We need to talk."
+   }
+  },
+  {
+   "line": "Then you delete it.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "To: Sam",
+    "text": ""
+   }
+  },
+  {
+   "line": "A secret group. A deadline. And a warning from yourself.",
+   "scene": "card",
+   "heading": "It all *fits*",
+   "icon": {
+    "kind": "phone",
+    "text": "Don't trust Sam. Operation: You. Friday."
+   }
+  },
+  {
+   "line": "Future you was right.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "cry"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Or was it?",
+   "scene": "paper",
+   "title": "Or *was* it?",
+   "hide_title": true
+  },
+  {
+   "line": "Wednesday morning. Your company announces a new manager.",
+   "scene": "office",
+   "clock": "WEDNESDAY 9:00 AM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.3,
+     "face": "happy",
+     "pose": "explain"
+    },
+    {
+     "who": "samantha",
+     "x": 0.55,
+     "face": "smile"
+    },
+    {
+     "who": "you",
+     "x": 0.82,
+     "facing": -1,
+     "face": "sleepy"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Everyone, meet Samantha!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Samantha Cole. From head office.",
+   "scene": "office",
+   "closeup": {
+    "who": "samantha",
+    "x": 0.5,
+    "face": "smile",
+    "label": "Samantha"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "samantha",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "samantha",
+     "text": "Please. Call me Sam.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Sam.",
+   "scene": "paper",
+   "title": "*Sam*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "She smiles at everyone. She shakes your hand.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "samantha",
+     "x": 0.42,
+     "face": "smile",
+     "pose": "reach"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "And as she turns, you see her own text, from future her.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "From: Samantha \u00b7 1 year from now",
+    "text": "Fire them before they find out."
+   },
+   "sfx": [
+    [
+     0.6,
+     "heartbeat",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Fire them before they find out. Find out what?",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "That night, you and Mike stay late, and dig through everything.",
+   "scene": "office",
+   "clock": "11:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.38,
+     "face": "thinking"
+    },
+    {
+     "who": "mike",
+     "x": 0.62,
+     "facing": -1,
+     "face": "thinking"
+    }
+   ]
+  },
+  {
+   "line": "And you find it.",
+   "scene": "card",
+   "heading": "The *numbers*",
+   "icon": "chart_down"
+  },
+  {
+   "line": "Samantha has been moving money out of the company. For two years.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "$4.2M|MISSING"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Into a bank account in her own name.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "BANK TRANSFER",
+    "text": "Account holder: S. COLE"
+   }
+  },
+  {
+   "line": "Hidden as office supplies. Including nine thousand dollars of milk.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "shocked",
+    "facing": -1
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "angry",
+    "facing": -1
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Buy milk. BUY MILK! It was a CLUE!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And your team is the only team that checks the numbers.",
+   "scene": "card",
+   "heading": "Your team *checks*",
+   "icon": "gears"
+  },
+  {
+   "line": "That's who 'them' is. That's why she needs you gone by Friday.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Future you wasn't warning you about your best friend.",
+   "scene": "paper",
+   "title": "*Wrong* Sam.",
+   "hide_title": true
+  },
+  {
+   "line": "Future you was warning you about her.",
+   "scene": "office",
+   "closeup": {
+    "who": "samantha",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "And you almost lost the right Sam because of it.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   }
+  },
+  {
+   "line": "You scroll up. Seven texts from Sam. Each one more worried than the last.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Sam",
+    "text": "7 unread messages"
+   }
+  },
+  {
+   "line": "The last one just says: I'm here when you're ready.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Sam",
+    "text": "I'm here when you're ready."
+   }
+  },
+  {
+   "line": "Thursday. You and Mike walk into head office with a folder.",
+   "scene": "office",
+   "clock": "THURSDAY 9:00 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.38,
+     "face": "determined",
+     "pose": "holdFront"
+    },
+    {
+     "who": "mike",
+     "x": 0.6,
+     "face": "determined"
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.45
+   ]
+  },
+  {
+   "line": "By ten, Samantha is walked out of the building.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "samantha",
+     "x": 0.4,
+     "face": "angry"
+    },
+    {
+     "who": "boss",
+     "x": 0.68,
+     "facing": -1,
+     "face": "angry",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "samantha",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "samantha",
+     "text": "You have NO idea who I am!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "smirk",
+    "facing": -1
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Yeah. We kind of do.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And your boss gives you her office.",
+   "scene": "card",
+   "heading": "You got *promoted*",
+   "icon": "chart_up"
+  },
+  {
+   "line": "But that's not the apology you need to make.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   }
+  },
+  {
+   "line": "Friday night. You knock on Sam's door.",
+   "scene": "night",
+   "set": "hallway",
+   "clock": "FRIDAY 8:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "sfx": [
+    [
+     1.2,
+     "hit",
+     -8
+    ],
+    [
+     1.5,
+     "hit",
+     -9
+    ]
+   ]
+  },
+  {
+   "line": "The lights are off.",
+   "scene": "night",
+   "set": "hallway",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   }
+  },
+  {
+   "line": "Then they all come on at once.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "sam",
+     "x": 0.2,
+     "face": "joy",
+     "pose": "cheer",
+     "scale": 0.8
+    },
+    {
+     "who": "dana",
+     "x": 0.35,
+     "face": "joy",
+     "pose": "cheer",
+     "scale": 0.8
+    },
+    {
+     "who": "mike",
+     "x": 0.5,
+     "face": "joy",
+     "pose": "cheer",
+     "scale": 0.8
+    },
+    {
+     "who": "priya",
+     "x": 0.65,
+     "face": "joy",
+     "pose": "cheer",
+     "scale": 0.8
+    },
+    {
+     "who": "ben",
+     "x": 0.8,
+     "face": "joy",
+     "pose": "cheer",
+     "scale": 0.8
+    }
+   ],
+   "sfx": [
+    [
+     0.0,
+     "flash",
+     -10
+    ],
+    [
+     0.1,
+     "cheer",
+     -10
+    ]
+   ],
+   "in": "flash"
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "sam",
+     "text": "SURPRISE!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Fourteen people. Three weeks of planning. One birthday party.",
+   "scene": "card",
+   "heading": "*Operation: You*",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "That's what they didn't want you to find out.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "cry"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "sam",
+     "text": "You read my phone, didn't you?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I'm so sorry.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "sad"
+    },
+    {
+     "who": "sam",
+     "x": 0.6,
+     "facing": -1,
+     "face": "smile"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I thought you were going to hurt me.",
+     "speak": true
+    },
+    {
+     "who": "sam",
+     "text": "With cake?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "sam",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "sam",
+     "text": "Happy birthday, idiot.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And Greg? At six P.M., Greg crosses a finish line.",
+   "scene": "street",
+   "clock": "6:00 PM",
+   "cast": [
+    {
+     "who": "greg",
+     "x": 0.5,
+     "face": "joy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "applause",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "He signed up for a marathon a year ago. And completely forgot.",
+   "scene": "card",
+   "heading": "Greg's *marathon*",
+   "icon": {
+    "kind": "number",
+    "text": "26.2|MILES"
+   }
+  },
+  {
+   "line": "He came first.",
+   "scene": "street",
+   "closeup": {
+    "who": "greg",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Priya and Ben have lunch together. Every single day.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "priya",
+     "x": 0.38,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "x": 0.6,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "And Dana? She didn't marry him.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smile"
+   }
+  },
+  {
+   "line": "She's dating the guy who sold his house at nine oh five.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "joy"
+    },
+    {
+     "who": "neighbor",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "sign",
+     "x": 0.85
+    }
+   ]
+  },
+  {
+   "line": "Grandma and her sister are going on a cruise.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.4,
+     "face": "joy"
+    },
+    {
+     "who": "rose",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "Leo spent his eleven dollars on milk. For Mike.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "leo",
+     "x": 0.38,
+     "face": "smile",
+     "pose": "holdFront"
+    },
+    {
+     "who": "mike",
+     "x": 0.62,
+     "facing": -1,
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "Rule four works both ways. The future you're scared of is the one you build by running from it.",
+   "scene": "card",
+   "heading": "Rule four, *again*",
+   "icon": "loop"
+  },
+  {
+   "line": "And one year from now, you'll be the one holding a phone, deciding what to send.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "That night, you fall asleep happier than you've been in years.",
+   "scene": "night",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "happy"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.55
+   ]
+  },
+  {
+   "line": "At eleven fifty nine, your phone buzzes.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11:59|PM"
+   },
+   "alarm": true,
+   "sfx": [
+    [
+     0.2,
+     "phonebuzz",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "Which is impossible. Everyone only gets one text.",
+   "scene": "paper",
+   "title": "*Impossible*.",
+   "hide_title": true,
+   "glitch": true,
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "It's from you. One year from now. Again.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "You \u00b7 1 year from now",
+    "text": "1 new message"
+   }
+  },
+  {
+   "line": "Four words.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "It wasn't her either.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "You \u00b7 1 year from now",
+    "text": "It wasn't her either."
+   },
+   "sfx": [
+    [
+     0.3,
+     "stinger",
+     -5
+    ]
+   ]
+  },
+  {
+   "line": "So who was future you really warning you about?",
+   "scene": "paper",
+   "title": "Then *who*?",
+   "hide_title": true
+  },
+  {
+   "line": "If you could send yourself one text from a year in the future, what would it say? Tell me in the comments.",
+   "scene": "paper",
+   "title": "What would *yours* say?",
+   "hide_title": true
+  },
+  {
+   "line": "And subscribe. Because next week, we find out who future you was really afraid of.",
+   "scene": "paper",
+   "end": {
+    "title": "Part *two*?",
+    "cast": [
+     "you",
+     "sam",
+     "mike",
+     "dana",
+     "greg",
+     "priya",
+     "ben",
+     "samantha"
+    ]
+   }
+  }
+ ]
+}

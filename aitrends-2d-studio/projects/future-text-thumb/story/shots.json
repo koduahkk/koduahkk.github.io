@@ -1,0 +1,21 @@
+{
+ "title": "thumbnail",
+ "duration": 2,
+ "shots": [
+  {
+   "id": "thumb",
+   "start": 0,
+   "end": 2,
+   "line": "",
+   "scene": "thumbnail",
+   "set": "none",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "params": {}
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
