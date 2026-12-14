@@ -4,7 +4,7 @@ import { E, registerShot, text, FONTS, rr, poly, glow, radGrad, linGrad, circle,
 import { bigFace, drawFigure, POSES, headPos } from '/engine/rig2d.js';
 import { outfit } from './_cast.js';
 
-export const NAME = 'STICKPOTHESIS', TAG = 'What if... it happened to you?';
+export const NAME = 'IFFINGO', TAG = 'What if... it happened to you?';
 const INK = '#121214', RED = '#cc2e33', RIM = '#eda33d', GOLD = '#fac740';
 
 function sunburst(g, cx, cy, n = 18, a = 0.22) {
@@ -22,12 +22,24 @@ function counter(g, x, y, val, size, col) {
   text(g, val, x, y + size * 0.05, { size: size * 0.78, color: col, font: FONTS.ui, weight: 900, glow: size * 0.3, glowColor: col });
 }
 
-// ---------- LOGO: the hero's head, curious, with a gold "?" counter. Built for a circle crop.
+// puffy thought cloud with a trail toward (tx, ty)
+function cloud(g, x, y, w, h, tx, ty, fill = '#ffffff') {
+  const r = h * 0.36, bumps = [];
+  for (let xx = x - w / 2 + r * 0.6; xx <= x + w / 2 - r * 0.6 + 1; xx += r * 1.1) { bumps.push([xx, y - h / 2 + r * 0.2]); bumps.push([xx + r * 0.5, y + h / 2 - r * 0.2]); }
+  bumps.push([x - w / 2, y], [x + w / 2, y]);
+  const body = (grow, col) => { g.fillStyle = col; for (const [a, b] of bumps) { g.beginPath(); g.arc(a, b, r + grow, 0, Math.PI * 2); g.fill(); } rr(g, x - w / 2 - grow, y - h / 2 - grow, w + grow * 2, h + grow * 2, h * 0.4); g.fill(); };
+  g.save(); g.translate(10, 14); body(14, 'rgba(0,0,0,.16)'); g.restore();
+  body(14, INK); body(0, fill);
+  for (const [k, rad] of [[0.38, h * 0.13], [0.64, h * 0.09], [0.86, h * 0.06]]) { const cx = x + (tx - x) * k, cy = y + h / 2 + (ty - y - h / 2) * k; circle(g, cx, cy, rad + 10, INK); circle(g, cx, cy, rad, fill); }
+}
+
+// ---------- LOGO: the hero looks up at a big thought cloud holding a gold "IF?". Built for a circle crop.
 registerShot('logo', { draw(g) {
   const cx = E.W / 2, cy = E.H / 2; sunburst(g, cx, cy, 14, 0.25);
-  const r = 250, fy = cy + 150;
-  bigFace(g, cx, fy, r, { outfit: outfit('you'), expr: 'surprised', look: [0.15, -0.45], rimColor: RIM, rimSide: 1 });
-  counter(g, cx, fy - r * 1.45, '?', 170, GOLD);
+  const r = 220, fx = cx - 40, fy = cy + 260;
+  bigFace(g, fx, fy, r, { outfit: outfit('you'), expr: 'surprised', look: [0.35, -0.55], rimColor: RIM, rimSide: 1 });
+  cloud(g, cx + 60, cy - 250, 500, 230, fx + r * 0.6, fy - r * 0.9);
+  text(g, 'IF?', cx + 60, cy - 240, { size: 170, color: GOLD, font: FONTS.title, weight: 700, stroke: 26, strokeColor: INK });
 } });
 
 // ---------- BANNER
@@ -38,7 +50,7 @@ registerShot('banner', { draw(g) {
   // floor strip under the cast
   const GY = cy + 150;
   // cast lineup either side of the title (outside the safe area is fine: decoration only)
-  const L = [['grandma', '47', RED, 1], ['mike', '1', RED, 1], ['boss', '212', RED, 1]], R = [['sam', '0', '#3fae4a', -1], ['jordan', '1', RED, -1], ['coworker', '2', RED, -1]];
+  const L = [['riley', '?', GOLD, 1], ['mike', '?', GOLD, 1], ['boss', '?', GOLD, 1]], R = [['sam', '?', GOLD, -1], ['greg', '?', GOLD, -1], ['dana', '?', GOLD, -1]];
   const put = (list, x0, dx) => list.forEach(([id, v, col, f], i) => {
     const o = { x: x0 + i * dx, y: GY, s: 1.0, facing: f, outfit: outfit(id), pose: i === 1 ? POSES.crossArms : POSES.relaxed, expr: i === 1 ? 'smirk' : 'smile', rim: { color: RIM, dir: [0, -1] } };
     drawFigure(g, o); const [hx, hy, hr] = headPos(o); counter(g, hx, hy - hr * 2.6, v, 48, col);
