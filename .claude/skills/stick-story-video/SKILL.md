@@ -29,9 +29,13 @@ storyboard field is in `references/storyboard-schema.md`.
 7. **Show the line, don't caption it.** The key line of dialogue appears in a typewriter
    speech bubble. There are no subtitles; on-screen text is only headings, bubbles, labels and
    clocks.
-8. **Faces do the comedy.** Narration is deadpan, and the reaction close-up (sweat drop,
+8. **Let characters speak when it matters.** By default the narrator *reports* dialogue
+   ("you say yes"). At key moments the narrator goes silent and the character says the line in
+   their **own voice**, while the bubble types in sync and the mouth moves (reference 0:29-0:31:
+   "I'm fine." / "You look great." / "I'll be there in 5 minutes!"). See *Character voices* below.
+9. **Faces do the comedy. Narration is deadpan, and the reaction close-up (sweat drop,
    worried brows, wavy mouth) lands the joke.
-9. **End on an open loop or a gut-punch**, then cut or bridge ("…and that was only day one").
+10. **End on an open loop or a gut-punch**, then cut or bridge ("…and that was only day one").
    Pair with the `viral-video-loops` skill: every sentence answers the last one and opens a new
    question.
 
@@ -54,6 +58,7 @@ storyboard field is in `references/storyboard-schema.md`.
    python3 scripts/make_video.py story.json out.mp4 --stills /tmp/stills   # one PNG per shot
    python3 scripts/make_video.py story.json out.mp4 --preview              # fast 540p draft
    python3 scripts/make_video.py story.json out.mp4                        # final 1080p
+   python3 scripts/make_video.py story.json x --stills /tmp/s --timings t.tsv  # shot start times → chapters
    ```
    Requirements: `pip install pycairo numpy pillow`, `ffmpeg`, plus `espeak-ng` for the
    offline draft voice. A 65 s video renders in about 30 s at 1080p.
@@ -62,6 +67,7 @@ storyboard field is in `references/storyboard-schema.md`.
    deep, calm, low pitch around 120 Hz, stability ~0.55, little style). Or record per-shot
    lines and use `--voice files` with `"audio": "vo/03.wav"` on each shot. Shot lengths always
    follow the narration.
+   Characters who speak get their own voices automatically (see *Character voices*).
 6. **Music & SFX**: `--music auto` synthesizes a quiet, curious minor-key bed (Am-F-C-G,
    84 bpm) about 16 dB under the voice, ducked while speaking. Pop SFX on icon, clock and
    bubble pop-ins, and typing ticks under bubbles, are added automatically. Pass a royalty-free
@@ -69,6 +75,49 @@ storyboard field is in `references/storyboard-schema.md`.
 7. **QC**: watch the preview and check that there's a shot change at least every 3 s, every
    named character looks the same in every shot, bubbles are ≤8 words, card headings are ≤4
    words with one `*keyword*`, and nothing sits under the top-left title tag.
+
+## Character voices (spoken dialogue)
+
+**When to make a character speak** (`"speak": true` on the bubble). Aim for about 1 in 6
+shots, never more than half:
+- **Example montages**: 2-4 rapid one-liners from different people, ~1.2 s each, with no
+  narration, right after a card states a principle ("Humans run on *little lies*" → "I'm fine." →
+  "You look great." → "Be there in 5!").
+- **The punchline or confession line** in a scene: the honest, absurd or devastating thing
+  ("This strategy is TERRIBLE." / "Was I an accident?").
+- **Direct questions in a confrontation**, where hearing the tone adds tension ("Why did you
+  approve this budget?").
+- **Short back-and-forth conversation** (2-3 lines) using `bubbles`.
+
+**Keep it narrated** (bubble without `speak`) when the line is long, when the narrator's deadpan
+retelling is the joke ("You say yes. Then you keep talking."), or for inner thoughts.
+Spoken lines must be ≤8 words. Don't have the narrator repeat a line a character just said:
+either leave the shot's `line` empty, or narrate only the setup ("Then she asks the question.").
+
+```json
+{"scene": "warm", "closeup": {"who": "ana", "face": "happy", "sweat": true},
+ "bubble": {"who": "ana", "text": "I'm fine.", "speak": true}}
+
+{"scene": "kitchen", "line": "Then your wife asks the question.",
+ "cast": [{"who": "ana", "x": 0.33, "face": "worried"}, {"who": "you", "x": 0.67, "facing": -1, "face": "nervous"}],
+ "bubbles": [{"who": "ana", "text": "Do you still love me?", "speak": true},
+             {"who": "you", "text": "Yes...", "say": "Yes.", "speak": true}]}
+```
+
+How it plays: narration first (unless `"dialogue_first": true`), then each spoken line in
+order, one bubble on screen at a time. The typewriter speed matches the audio, the speaker's
+mouth flaps while they talk, and the shot stretches to fit. The narrator and characters never
+talk over each other.
+
+**Casting**: every character gets a distinct voice automatically. The type comes from the look
+(long/bun/ponytail hair or a skirt → female, spiky → kid, otherwise male) or from
+`"voice_type": "f" | "m" | "kid"` on the character. Character voices are pitched above the
+narrator and are more expressive (ElevenLabs stability 0.4, style 0.45 vs the narrator's
+0.55/0.15). Override per character with `"voice": {"voice_id": "...", "espeak_voice":
+"en-us+f3", "pitch": 60, "wpm": 175, "stability": 0.4, "style": 0.5}`. For recorded audio,
+`--voice files` plus `"audio": "vo/ana_fine.wav"` on the bubble. `"say"` speaks a different
+string from what's typed (e.g. "Ye..." typed, "Yeah" spoken). `"gain"` adjusts loudness.
+`"speak_bubbles": true` at the top level voices every bubble.
 
 ## Storyboard cheat-sheet
 

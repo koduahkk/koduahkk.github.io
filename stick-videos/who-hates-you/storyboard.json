@@ -131,7 +131,7 @@
    }
   },
   {
-   "line": "Monday, seven A.M. Eight billion people wake up to it.",
+   "line": "Monday, seven A.M. Everyone wakes up to it.",
    "scene": "city",
    "clock": "MONDAY 7:00 AM",
    "focus": [
@@ -216,17 +216,6 @@
    ]
   },
   {
-   "line": "Zero. Somehow.",
-   "scene": "street",
-   "closeup": {
-    "who": "you",
-    "x": 0.5,
-    "face": "shocked",
-    "mark": "?"
-   },
-   "camera": "punch"
-  },
-  {
    "line": "But the sweet old lady who bakes cookies for the whole street? Forty seven.",
    "scene": "street",
    "cast": [
@@ -263,7 +252,7 @@
    "camera": "push"
   },
   {
-   "line": "By eight A.M., an influencer with forty million followers checks hers.",
+   "line": "By eight, an influencer with forty million followers checks hers.",
    "scene": "city",
    "clock": "8:00 AM",
    "cast": [
@@ -304,6 +293,58 @@
    "icon": "gears"
   },
   {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "coworker",
+    "x": 0.5,
+    "face": "grin"
+   },
+   "bubble": {
+    "who": "coworker",
+    "text": "I LOVE your haircut!",
+    "speak": true
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "neighbor",
+     "x": 0.35,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "who": "yeller",
+     "x": 0.68,
+     "facing": -1,
+     "face": "happy"
+    }
+   ],
+   "bubble": {
+    "who": "neighbor",
+    "text": "So good to see you!",
+    "speak": true
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "happy",
+    "facing": -1
+   },
+   "bubble": {
+    "who": "mike",
+    "text": "Great idea, boss!",
+    "speak": true
+   }
+  },
+  {
    "line": "And in one morning, pretending is over.",
    "scene": "card",
    "heading": "Pretending is *over*",
@@ -341,31 +382,10 @@
    ]
   },
   {
-   "line": "Everyone saw it.",
-   "scene": "street",
-   "closeup": {
-    "who": "yeller",
-    "x": 0.5,
-    "face": "shocked",
-    "sweat": true,
-    "tag": "6"
-   },
-   "camera": "punch"
-  },
-  {
    "line": "Within an hour, people figure it out. Be kind, and it goes down.",
    "scene": "card",
    "heading": "Kindness *works*",
    "icon": "heart"
-  },
-  {
-   "line": "By ten A.M., companies are hiring based on it.",
-   "scene": "card",
-   "heading": "New *rules*",
-   "icon": {
-    "kind": "phone",
-    "text": "Now hiring. Max number: 2"
-   }
   },
   {
    "line": "At work, your boss gives his usual Monday speech.",
@@ -466,16 +486,6 @@
    }
   },
   {
-   "line": "And then you remember.",
-   "scene": "office",
-   "closeup": {
-    "who": "you",
-    "x": 0.5,
-    "face": "worried"
-   },
-   "camera": "punch"
-  },
-  {
    "line": "Last year, Mike pitched an idea. You presented it. As yours.",
    "scene": "office",
    "cast": [
@@ -526,7 +536,7 @@
    "bubble": {
     "who": "you",
     "text": "It was your idea. I'm sorry.",
-    "at": 0.6
+    "speak": true
    }
   },
   {
@@ -541,7 +551,8 @@
    "bubble": {
     "who": "mike",
     "text": "...thanks.",
-    "at": 1.2
+    "say": "Thanks.",
+    "speak": true
    },
    "camera": "push"
   },
@@ -600,7 +611,7 @@
    "bubble": {
     "who": "grandma",
     "text": "Your grass is too tall.",
-    "at": 0.3
+    "speak": true
    }
   },
   {
@@ -608,20 +619,6 @@
    "scene": "paper",
    "title": "Who's *number two*?",
    "hide_title": true
-  },
-  {
-   "line": "You go through every name you know.",
-   "scene": "street",
-   "cast": [
-    {
-     "who": "you",
-     "x": 0.5,
-     "from_x": -0.1,
-     "face": "worried",
-     "tag": "2",
-     "mark": "dots"
-    }
-   ]
   },
   {
    "line": "Your mom. Your sister. Your best friend, Sam. Your ex.",
@@ -633,17 +630,6 @@
    }
   },
   {
-   "line": "Your ex.",
-   "scene": "street",
-   "closeup": {
-    "who": "you",
-    "x": 0.5,
-    "face": "worried",
-    "tag": "2"
-   },
-   "camera": "punch"
-  },
-  {
    "line": "You and Jordan dated for two years.",
    "scene": "warm",
    "icon": {
@@ -653,7 +639,7 @@
    }
   },
   {
-   "line": "Then one night, you stopped answering. No goodbye.",
+   "line": "Then one night, you just vanished.",
    "scene": "card",
    "heading": "You *ghosted*",
    "icon": {
@@ -674,11 +660,12 @@
    "bubble": {
     "who": "you",
     "text": "Jordan... it's me.",
-    "at": 1.2
+    "say": "Jordan. It's me.",
+    "speak": true
    }
   },
   {
-   "line": "Silence. And then,",
+   "line": "Silence.",
    "scene": "kitchen",
    "closeup": {
     "who": "jordan",
@@ -690,7 +677,7 @@
    "camera": "push"
   },
   {
-   "line": "three years, and you call now?",
+   "line": "",
    "scene": "kitchen",
    "closeup": {
     "who": "jordan",
@@ -701,11 +688,11 @@
    "bubble": {
     "who": "jordan",
     "text": "Three years. And you call NOW?",
-    "at": 0.2
+    "speak": true
    }
   },
   {
-   "line": "You tell the truth. You were scared.",
+   "line": "You tell the truth.",
    "scene": "night",
    "closeup": {
     "who": "you",
@@ -715,7 +702,7 @@
    "bubble": {
     "who": "you",
     "text": "I was scared. I'm sorry.",
-    "at": 0.4
+    "speak": true
    }
   },
   {
@@ -788,7 +775,7 @@
    "bubble": {
     "who": "you",
     "text": "Be honest. Is it you?",
-    "at": 0.6
+    "speak": true
    }
   },
   {
@@ -803,7 +790,7 @@
    "bubble": {
     "who": "sam",
     "text": "Never. Not even once.",
-    "at": 0.4
+    "speak": true
    }
   },
   {
@@ -872,7 +859,7 @@
    "camera": "push"
   },
   {
-   "line": "Not smart enough. Not brave enough. Too late for everything.",
+   "line": "Not smart enough. Not brave enough.",
    "scene": "card",
    "heading": "The *list*",
    "icon": {
@@ -929,7 +916,7 @@
    "bubble": {
     "who": "you",
     "text": "I'm sorry.",
-    "at": 1.0
+    "speak": true
    }
   },
   {

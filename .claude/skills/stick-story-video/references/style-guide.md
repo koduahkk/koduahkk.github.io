@@ -24,7 +24,12 @@
 - Expressions carry the joke. Use them in this order of usefulness: worried (+ sweat),
   shocked, smug, angry, sad, happy/grin, blank.
 - Idle life: a gentle breathing bob and a blink about every 3.7 s (randomized per character).
-  The mouth flaps while their bubble types.
+  The mouth flaps while their bubble types or while their voiced line plays.
+
+## Voices
+- Narrator: one low, calm, deadpan male voice (~110-120 Hz), ~180 wpm. Never emotional.
+- Characters: distinct voices pitched above the narrator and more expressive (smug, nervous,
+  bright). Lines are short (≤8 words). Voiced lines are rare, so they hit harder.
 
 ## Scenes
 - `office`: bright, with a big window over a blue skyline. Used for work stories.

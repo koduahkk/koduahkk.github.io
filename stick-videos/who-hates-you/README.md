@@ -1,13 +1,14 @@
 # What if you could see who secretly hates you?
 
-A 3:02 YouTube video (1920x1080) made by combining two skills: **viral-video-loops** for the
+A 3:08 YouTube video (1920x1080) made by combining two skills: **viral-video-loops** for the
 script and **stick-story-video** for the animation.
 
 | File | What it is |
 |---|---|
 | `who-hates-you.mp4` | Render with the placeholder voice (espeak). Re-render with the real voice later. |
 | `thumbnail.png` | 1280x720 YouTube thumbnail |
-| `storyboard.json` | Generated storyboard: 74 shots, 565 words |
+| `storyboard.json` | Generated storyboard: 71 shots, 518 narrated words + 13 spoken character lines |
+| `timings.tsv` | Start time of every shot (from `--timings`), for chapters and edits |
 | `build_storyboard.py` | Source of the script and shots. Edit this, then run it to rebuild `storyboard.json`. |
 
 Re-render (after `python3 build_storyboard.py`):
@@ -33,7 +34,12 @@ an `audio` file on each shot. The timing re-flows to the new narration automatic
 | 2:45 | 11:59 PM: the number goes **back to 2**. Who? At the door? | **Left open on purpose**: part 2 + comments |
 
 Escalation path: the whole planet → strangers → celebrities → work → ex → best friend →
-yourself. Hard cut every ~2.5 s (74 shots in 182 s).
+yourself. Hard cut every ~2.6 s (71 shots in 188 s).
+
+## Spoken character lines
+Characters speak in their own voices (the narrator goes silent) at the moments that matter:
+- 0:51 "pretending" montage, like the reference's "little lies" beat: "I LOVE your haircut!" / "So good to see you!" / "Great idea, boss!"
+- Confessions and confrontations: "It was your idea. I'm sorry.", "Thanks.", "Your grass is too tall.", "Jordan. It's me.", "Three years. And you call NOW?", "I was scared. I'm sorry.", "Be honest. Is it you?", "Never. Not even once.", and the mirror's "I'm sorry."
 
 ## YouTube upload pack
 
@@ -52,11 +58,11 @@ What would YOUR number be? Tell me in the comments 👇
 0:00 The number
 0:11 The rules
 0:25 The world finds out
-0:54 Then it gets weird
+0:57 Then it gets weird
 1:07 Suspect #1
-1:41 Suspect #2
-2:08 Suspect #3
-2:45 11:59 PM
+1:45 Suspect #2
+2:11 Suspect #3
+2:51 11:59 PM
 
 #whatif #animation #storytime
 ```

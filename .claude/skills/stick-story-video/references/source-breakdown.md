@@ -13,8 +13,13 @@ approximate.
   short declarative sentences. It sounds like a modern AI TTS narrator.
 - **Music bed:** continuous and soft, sitting ~15 dB below the voice (it never drops below
   -33 dB between lines, so there's no dead air).
-- Character lines are **not voiced**. They appear as typewriter speech bubbles while the narrator
-  reports them ("you say yes").
+- Most character lines are **not voiced**. They appear as typewriter speech bubbles while the
+  narrator reports them ("you say yes").
+- **Exception: 0:28.8-0:32.5, a voiced example montage.** Right after the card "Humans run on
+  *little lies*", the narrator goes silent for three ~1.2 s shots where characters speak in their
+  own voices (F0 ~220-320 Hz, clearly not the ~110 Hz narrator) as their bubbles type in sync:
+  a woman in close-up says "I'm fine." (sweat drop); in a café a man says "You look great."; a guy
+  in a beanie on his phone says "I'll be there in 5 minutes!" Then the narrator resumes.
 
 ## Shot list (≈ 2-3 s per shot)
 

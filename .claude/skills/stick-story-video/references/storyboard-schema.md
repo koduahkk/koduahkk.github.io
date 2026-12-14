@@ -11,7 +11,8 @@
     "voice_id": "pNInz6obpgDQGcFmaJgB", "model_id": "eleven_multilingual_v2",
     "stability": 0.55, "style": 0.15
   },
-  "music": "auto",             // auto | none | path/to/track.mp3
+  "music": "auto",
+  "speak_bubbles": false,      // true = every bubble is voiced unless it says "speak": false             // auto | none | path/to/track.mp3
   "pad": 0.18,                 // silence after each narration line (s)
   "seed": 1,                   // background layout seed
   "characters": {
@@ -20,7 +21,10 @@
       "hair_color": "#4a2c1d", // for long / ponytail
       "hat_color": "#2b3a67",  // for cap / fedora
       "shirt": "#8fb3e0", "jacket": "#2b2d3a", "tie": "#c0392b",
-      "pants": "#2b2d3a", "glasses": true, "skirt": false
+      "pants": "#2b2d3a", "glasses": true, "skirt": false,
+      "voice_type": "f",       // f | m | kid (otherwise guessed from hair/skirt)
+      "voice": {"voice_id": "...", "espeak_voice": "en-us+f3", "pitch": 62, "wpm": 175,
+                "stability": 0.4, "style": 0.45}   // all optional
     }
   },
   "shots": [ { ...shot... } ]
@@ -37,7 +41,9 @@
 | `cast` | Full-body characters: `who x y facing(1/-1) pose face sit sweat mark tag tag_to tag_at talk scale label from_x walk_time` |
 | `closeup` | One big head-and-shoulders: `who x facing face sweat mark tag tag_to tag_at talk label scale` |
 | `props` | `[{kind, x, y, scale, text, layer: back/front}]`. Kinds: `table papers desk bench board gift dinner_table door mirror bed` |
-| `bubble` | `{who, text, at (s), cps, side}`. Typewriter speech bubble from that character's head. |
+| `bubble` | `{who, text, at (s), cps, side, speak, say, audio, gain}`. Typewriter speech bubble from that character's head. `speak: true` = the character says it in their own voice; the typing syncs to the audio. |
+| `bubbles` | A list of bubbles played in order (a conversation). One bubble is on screen at a time. |
+| `dialogue_first` | Spoken bubbles play before the narration instead of after. |
 | `heading` | Card heading, with `*word*` in yellow. |
 | `icon` | A name, or `{kind, text, color, size}`, or a list of them (shown side by side). |
 | `icon_text` / `icon_color` | Shorthand for a single icon given by name. |
