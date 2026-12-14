@@ -9,10 +9,9 @@
    "line": "Tomorrow, you wake up with a number floating above your head.",
    "scene": "title \u00b7 bedroom",
    "set": "bedroom",
-   "bars": "scope",
+   "bars": "none",
    "in": {
-    "type": "fade",
-    "dur": 0.6
+    "type": "cut"
    },
    "sfx": [
     {
@@ -48,7 +47,7 @@
    "line": "It shows exactly how many people secretly hate you.",
    "scene": "face \u00b7 bedroom",
    "set": "bedroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -92,7 +91,7 @@
    "line": "Yours says three.",
    "scene": "face \u00b7 bedroom",
    "set": "bedroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -171,10 +170,9 @@
    "line": "Monday, seven A.M. Everyone wakes up to it.",
    "scene": "wide \u00b7 city",
    "set": "city",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -377,10 +375,9 @@
    "line": "You step outside. And right now, you're guessing what your own number would be.",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.4
+    "type": "cut"
    },
    "sfx": [],
    "params": {
@@ -410,7 +407,7 @@
    "line": "Your neighbor, who mows his lawn at six A.M.? Zero.",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -449,7 +446,7 @@
    "line": "But the sweet old lady who bakes cookies for the whole street? Forty seven.",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -493,7 +490,7 @@
    "line": "Nobody knows why. Yet.",
    "scene": "face \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -522,10 +519,9 @@
    "line": "By eight, an influencer with forty million followers checks hers.",
    "scene": "wide \u00b7 city",
    "set": "city",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.35
+    "type": "cut"
    },
    "sfx": [
     {
@@ -560,7 +556,7 @@
    "line": "Two million.",
    "scene": "face \u00b7 city",
    "set": "city",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -595,10 +591,9 @@
    "line": "A presidential candidate's number barely fits above his head.",
    "scene": "face \u00b7 cityNight",
    "set": "cityNight",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.35
+    "type": "cut"
    },
    "sfx": [
     {
@@ -662,10 +657,9 @@
    "line": "(I LOVE your haircut!)",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.3
+    "type": "cut"
    },
    "sfx": [
     {
@@ -705,10 +699,9 @@
    "line": "(So good to see you!)",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.3
+    "type": "cut"
    },
    "sfx": [
     {
@@ -758,10 +751,9 @@
    "line": "(Great idea, boss!)",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.3
+    "type": "cut"
    },
    "sfx": [
     {
@@ -836,10 +828,10 @@
    "line": "But then, something nobody expected.",
    "scene": "title \u00b7 street",
    "set": "street",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "flash",
-    "dur": 0.3
+    "dur": 0.25
    },
    "sfx": [
     {
@@ -866,7 +858,7 @@
    "line": "A man yells at a waiter. His number goes from five, to six.",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -954,10 +946,9 @@
    "line": "At work, your boss gives his usual Monday speech.",
    "scene": "wide \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1008,7 +999,7 @@
    "line": "His number is two hundred and twelve.",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1037,7 +1028,7 @@
    "line": "Then you notice. Everyone is staring at you.",
    "scene": "wide \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1089,7 +1080,7 @@
    "line": "You're the nice one. And your number is three.",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1154,7 +1145,7 @@
    "line": "Mike, from accounting, won't look at you.",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1183,7 +1174,7 @@
    "line": "Last year, Mike pitched an idea. You presented it. As yours.",
    "scene": "wide \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1258,7 +1249,7 @@
    "line": "So you finally say it.",
    "scene": "wide \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1315,7 +1306,7 @@
    "line": "He stares at you for a long time.",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1359,10 +1350,10 @@
    "line": "Then your number flips. Three. Two.",
    "scene": "face \u00b7 office",
    "set": "office",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "flash",
-    "dur": 0.25
+    "dur": 0.2
    },
    "sfx": [
     {
@@ -1431,10 +1422,9 @@
    "line": "At lunch, you find out why the cookie lady has forty seven.",
    "scene": "wide \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.35
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1478,7 +1468,7 @@
    "line": "She runs the neighborhood association.",
    "scene": "face \u00b7 street",
    "set": "street",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1521,10 +1511,9 @@
    "line": "But who else hates you?",
    "scene": "title \u00b7 street",
    "set": "street",
-   "bars": "scope",
+   "bars": "none",
    "in": {
-    "type": "fade",
-    "dur": 0.4
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1590,7 +1579,7 @@
    "line": "You and Jordan dated for two years.",
    "scene": "photo \u00b7 bedroom",
    "set": "bedroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1655,10 +1644,9 @@
    "line": "So you call, for the first time in three years.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.6
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1705,7 +1693,7 @@
    "line": "Silence.",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1735,7 +1723,7 @@
    "line": "(Three years. And you call NOW?)",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1778,7 +1766,7 @@
    "line": "You tell the truth.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1820,7 +1808,7 @@
    "line": "Jordan hangs up.",
    "scene": "face \u00b7 kitchenCool",
    "set": "kitchenCool",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1855,7 +1843,7 @@
    "line": "You look up. Still two.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -1884,10 +1872,9 @@
    "line": "Some people don't forgive. But that still leaves one more.",
    "scene": "title \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "scope",
+   "bars": "none",
    "in": {
-    "type": "fade",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1914,10 +1901,9 @@
    "line": "That night, your best friend Sam comes over.",
    "scene": "wide \u00b7 kitchen",
    "set": "kitchen",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.6
+    "type": "cut"
    },
    "sfx": [
     {
@@ -1969,7 +1955,7 @@
    "line": "You can't take it anymore. You ask.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2013,7 +1999,7 @@
    "line": "Sam laughs.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2056,7 +2042,7 @@
    "line": "And you believe it. Sam has never lied to you.",
    "scene": "face \u00b7 kitchen",
    "set": "kitchen",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2119,10 +2105,9 @@
    "line": "Almost everyone.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "scope",
+   "bars": "none",
    "in": {
-    "type": "fade",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -2149,10 +2134,9 @@
    "line": "At midnight, you brush your teeth and look in the mirror.",
    "scene": "mirror \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.6
+    "type": "cut"
    },
    "sfx": [
     {
@@ -2203,7 +2187,7 @@
    "line": "And you start listing everything you hate about the person staring back.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2276,7 +2260,7 @@
    "line": "And it hits you.",
    "scene": "mirror \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "flash",
     "dur": 0.3
@@ -2340,10 +2324,10 @@
    "line": "The third person who secretly hates you, is you.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "flash",
-    "dur": 0.25
+    "dur": 0.2
    },
    "sfx": [
     {
@@ -2370,7 +2354,7 @@
    "line": "So you say the only thing that's worked today.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2413,10 +2397,10 @@
    "line": "And the number drops. Two. One.",
    "scene": "face \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "wide",
+   "bars": "none",
    "in": {
     "type": "flash",
-    "dur": 0.25
+    "dur": 0.2
    },
    "sfx": [
     {
@@ -2456,7 +2440,7 @@
    "line": "One left. Jordan. And you can live with that.",
    "scene": "title \u00b7 bathroom",
    "set": "bathroom",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2490,10 +2474,9 @@
    "line": "You go to bed lighter than you've felt in years.",
    "scene": "wide \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.6
+    "type": "cut"
    },
    "sfx": [],
    "params": {
@@ -2530,8 +2513,7 @@
    "set": "card",
    "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -2568,10 +2550,10 @@
    "line": "the number above your head changes. Two.",
    "scene": "face \u00b7 bedroomNight",
    "set": "bedroomNight",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "flash",
-    "dur": 0.25
+    "dur": 0.2
    },
    "sfx": [
     {
@@ -2616,7 +2598,7 @@
    "line": "Someone new just started hating you.",
    "scene": "title \u00b7 hallway",
    "set": "hallway",
-   "bars": "scope",
+   "bars": "none",
    "in": {
     "type": "cut"
    },
@@ -2651,10 +2633,9 @@
    "line": "And whoever it is, just knocked on your front door.",
    "scene": "wide \u00b7 hallway",
    "set": "hallway",
-   "bars": "wide",
+   "bars": "none",
    "in": {
-    "type": "whip",
-    "dur": 0.3
+    "type": "cut"
    },
    "sfx": [
     {
@@ -2712,10 +2693,9 @@
    "line": "What would your number say? Be honest. Tell me in the comments.",
    "scene": "title \u00b7 cityNight",
    "set": "cityNight",
-   "bars": "scope",
+   "bars": "none",
    "in": {
-    "type": "dip",
-    "dur": 0.5
+    "type": "cut"
    },
    "sfx": [
     {
@@ -2749,8 +2729,7 @@
    "set": "end",
    "bars": "none",
    "in": {
-    "type": "fade",
-    "dur": 0.4
+    "type": "cut"
    },
    "sfx": [
     {

@@ -17,10 +17,7 @@ SCENE_SET = {'office': 'office', 'street': 'street', 'kitchen': 'kitchen', 'city
 SET = {0: 'bedroom', 16: 'cityNight', 22: 'street', 39: 'street', 41: 'bedroom', 44: 'kitchenCool', 45: 'kitchenCool', 47: 'kitchenCool',
        49: 'bedroomNight', 55: 'bathroom', 56: 'bathroom', 57: 'bathroom', 59: 'bathroom', 60: 'bathroom', 61: 'bathroom', 62: 'bathroom',
        63: 'bathroom', 64: 'bedroomNight', 67: 'hallway', 68: 'hallway', 69: 'cityNight', 70: 'end'}
-IN = {0: ('fade', 0.6), 4: ('dip', 0.5), 10: ('dip', 0.4), 14: ('whip', 0.35), 16: ('whip', 0.35), 18: ('whip', 0.3), 19: ('whip', 0.3), 20: ('whip', 0.3),
-      22: ('flash', 0.3), 25: ('dip', 0.5), 35: ('flash', 0.25), 37: ('whip', 0.35), 39: ('fade', 0.4), 43: ('dip', 0.6), 49: ('fade', 0.5),
-      50: ('dip', 0.6), 55: ('fade', 0.5), 56: ('dip', 0.6), 59: ('flash', 0.3), 60: ('flash', 0.25), 62: ('flash', 0.25), 64: ('dip', 0.6),
-      65: ('dip', 0.5), 66: ('flash', 0.25), 68: ('whip', 0.3), 69: ('dip', 0.5), 70: ('fade', 0.4)}
+IN = {22: ('flash', 0.25), 35: ('flash', 0.2), 59: ('flash', 0.3), 60: ('flash', 0.2), 62: ('flash', 0.2), 66: ('flash', 0.2)}  # light mode: hard cuts, flash only on reveals
 AMB = {'street': ('wind', -30), 'office': ('murmur', -30), 'kitchen': ('roomtone', -28), 'kitchenCool': ('hum', -30), 'city': ('city', -26),
        'cityNight': ('city', -28), 'bedroom': ('roomtone', -30), 'bedroomNight': ('hum', -30), 'bathroom': ('hum', -28), 'hallway': ('hum', -28)}
 POSE = {'wave': 'wave', 'point': 'point', 'hips': 'crossArms', 'present': 'explain', 'hold': 'holdFront', 'think': 'phone'}
@@ -86,7 +83,7 @@ for i, s in enumerate(shots_in):
         sfx.append(c)
     sh = {'id': f's{i + 1:03d}', 'start': start, 'end': end, 'line': s['line'] or f"({', '.join(b['text'] for b in bub)})",
           'scene': f"{k} · {st}", 'set': st,
-          'bars': 'none' if k in ('card', 'number', 'end') else ('scope' if k == 'title' or i in (59, 60, 66) else 'wide'),
+          'bars': 'none',
           'in': ({'type': IN[i][0], 'dur': IN[i][1]} if i in IN else {'type': 'cut'}),
           'sfx': sfx, 'params': params}
     if st in AMB: sh['amb'] = {'name': AMB[st][0], 'gain': AMB[st][1]}

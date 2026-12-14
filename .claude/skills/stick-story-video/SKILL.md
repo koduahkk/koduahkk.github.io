@@ -45,6 +45,11 @@ storyboard field is in `references/storyboard-schema.md`.
   installed at `aitrends-2d-studio/` in this repo). Use this skill's scripts to write the script,
   storyboard and voices and to time everything, then hand off to the plugin for the animation and
   the final MP4. The cairo renderer here (`make_video.py`) is only for quick drafts and stills.
+- **Always light mode.** Set `"style": "daylight"` and `"bars": "none"` in the plugin project's
+  `config.json`. That gives bright flat sets (office, street, kitchen, bedroom, bathroom, hallway), paper
+  title cards `#F1EFEA` with black text and one red keyword, navy info cards with a yellow keyword, and
+  black figures with an amber `#EDA33D` rim. Use hard cuts, with a flash only on big reveals. Never use the plugin's dark
+  cinematic presets (dusk/midnight/neon) unless the user asks for them.
 - **Always 1080p.** Create the plugin project with `--resolution 1080p` (16:9 for YouTube, 9:16 for Shorts).
 - **Always generate background music and sound effects** when the video needs them, which is
   almost always. Fill `music` sections, per-shot `sfx` and `amb` beds in `story/shots.json`, then

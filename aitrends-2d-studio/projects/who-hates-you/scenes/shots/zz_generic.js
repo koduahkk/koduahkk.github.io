@@ -1,11 +1,11 @@
 // shots/zz_generic.js — data-driven shots for "Who secretly hates you". Every shot in story/shots.json is drawn
 // from its params (kind: wide | face | card | number | title | photo | mirror | end). A hand-written module that
 // registers the same id first wins (files load alphabetically; this one starts with zz).
-import { E, V, S, rng, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
+import { E, V, S, rng, radGrad, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
 import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos } from '/engine/rig2d.js';
 import * as FX from '/engine/fx2d.js';
 import * as UI from '/engine/ui2d.js';
-import { SETS, mirror, board, dinnerTable, groundY } from '../sets/places.js';
+import { SETS, mirror, board, dinnerTable, groundY, paper } from '../sets/places.js';
 import { CAST, outfit } from '../cast.js';
 
 // ---------- sets + light direction (rim dir points from the figure toward the key light)
@@ -46,8 +46,8 @@ function richLine(g, str, x, y, size, o = {}) {
   const maxW = o.maxW ?? E.W * 0.86; while (width() > maxW && sz > 20) sz -= 2;
   let xx = x - width() / 2;
   for (const p of parts) {
-    const w = measure(g, p.s, sz) + sp * p.s.length, c = p.hi ? ui.gold : ui.cream;
-    text(g, p.s, xx, y, { size: sz, color: c, align: 'left', glow: p.hi ? 34 : 20, glowColor: p.hi ? alpha(ui.gold, 0.75) : 'rgba(255,140,60,.55)', spacing: sp, alpha: o.a ?? 1 });
+    const w = measure(g, p.s, sz) + sp * p.s.length, c = o.paper ? (p.hi ? (ui.red || ui.accent) : (ui.ink || S().ink)) : (p.hi ? ui.gold : ui.cream);
+    text(g, p.s, xx, y, { size: sz, color: c, align: 'left', glow: o.paper ? 0 : (p.hi ? 34 : 20), glowColor: p.hi ? alpha(ui.gold, 0.75) : 'rgba(255,140,60,.55)', spacing: sp, alpha: o.a ?? 1 });
     xx += w;
   }
 }
@@ -88,7 +88,8 @@ function speech(g, b, t, hx, hy, size = 40, side = 1) {
   g.save(); g.translate(bx + w / 2, by + h / 2); g.scale(k, k); g.translate(-(bx + w / 2), -(by + h / 2));
   g.fillStyle = 'rgba(0,0,0,.28)'; rr(g, bx + 6, by + 8, w, h, h * 0.42); g.fill();
   poly(g, [[tx - size * 0.35, by + h - 2], [tx + size * 0.35, by + h - 2], [lerp(tx, hx, 0.6), lerp(by + h, hy, 0.55)]], paper);
-  rr(g, bx, by, w, h, h * 0.42); g.fillStyle = paper; g.fill();
+  rr(g, bx, by, w, h, h * 0.42); g.fillStyle = paper; g.fill(); g.lineWidth = size * 0.08; g.strokeStyle = ink; g.stroke();
+  poly(g, [[tx - size * 0.3, by + h - size * 0.06], [tx + size * 0.3, by + h - size * 0.06], [lerp(tx, hx, 0.55), lerp(by + h, hy, 0.5)]], paper);
   text(g, shown, bx + pad, by + h / 2 + size * 0.04, { size, color: ink, font: FONTS.ui, weight: 900, align: 'left' });
   if (n < b.text.length && Math.floor(t * 6) % 2 === 0) { const cw = measure(g, shown, size, FONTS.ui, 900); g.fillStyle = ink; g.fillRect(bx + pad + cw + 4, by + h / 2 - size * 0.4, size * 0.08, size * 0.8); }
   g.restore();
@@ -141,7 +142,7 @@ function wide(g, t, info) {
 function faceShot(g, t, info) {
   const cam = camOf(info, t), set = info.shot.set, a = info.closeup, sg = info.idx % 2 ? 1 : -1;
   const M = mood(MOOD[set] || 'dusk');
-  blurLayer(g, 14, (g) => drawSet(g, set, t, { z: 1.6, x: sg * 220 + t * 6 * sg, y: -150 }, {})); veil(g, '#0b0710', 0.32);
+  blurLayer(g, 14, (g) => drawSet(g, set, t, { z: 1.6, x: sg * 220 + t * 6 * sg, y: -150 }, {})); veil(g, '#ffffff', 0.08);
   const of = outfit(a.who), sd = seedOf(a.who), hasB = (info.bubbles || []).length > 0, facing = a.facing ?? 1;
   const r = V(250, 280), cx = E.W * (hasB ? (facing > 0 ? 0.36 : 0.36) : 0.5), cy = E.H * V(0.66, 0.6);
   layer(g, cam, 1, (g) => {
@@ -216,7 +217,7 @@ function icon(g, ic, t, cx, cy) {
 
 function card(g, t, info) {
   const z = 1 + 0.04 * ease.inOut(clamp(t / info.dur)), cam = { z, x: 0 };
-  UI.blueprint(g);
+  navy(g);
   layer(g, cam, 1, (g) => {
     if (info.heading) richLine(g, info.heading, E.W / 2, V(150, 260), V(78, 84), { a: ease.out(clamp(t / 0.3)) });
     icon(g, info.icon || 'crowd', t, E.W / 2, E.H * 0.56);
@@ -226,7 +227,7 @@ function card(g, t, info) {
 
 function numberCard(g, t, info) {
   const ui = S().ui, [big, small] = (info.icon.text || '').split('|'), k = ease.outBack(clamp((t - 0.05) / 0.4));
-  UI.blueprint(g);
+  navy(g);
   layer(g, { z: 1 + 0.05 * clamp(t / info.dur) }, 1, (g) => {
     const flick = info.idx === 65 && Math.floor(t * 2) % 2 === 1 ? 0.75 : 1;
     text(g, big, E.W / 2, E.H * 0.47, { size: 300 * k + 1, color: info.idx === 65 ? ui.accent : ui.gold, font: FONTS.ui, weight: 900, glow: 60, glowColor: alpha(info.idx === 65 ? ui.accent : ui.gold, 0.7), alpha: flick });
@@ -240,21 +241,20 @@ function titleShot(g, t, info) {
     const { GY, M } = drawSet(g, set, t, cam, {});
     layer(g, cam, 1, (g) => { for (const a of info.cast) { const h = figure(g, a, info, t, GY, M, set, 1.6); hateTag(g, h.hx, h.hy - h.hr * 3.0, { ...a, tag: t > 1.2 ? '?' : null }, t - 1.2, 70); } });
     FX.dust(g, t, { count: 40, a: 0.35 });
-    richLine(g, info.title, E.W / 2, V(170, 300), V(84, 80), { a: ease.out(clamp((t - 0.3) / 0.5)) * clamp((info.dur - t) / 0.3) });
+    richLine(g, info.title, E.W / 2, V(150, 300), V(84, 80), { paper: true, a: ease.out(clamp((t - 0.3) / 0.5)) * clamp((info.dur - t) / 0.3) });
     return;
   }
-  blurLayer(g, 16, (g) => drawSet(g, set, t, { z: 1.4 + 0.05 * t, x: sg * 150, y: -100 }, {})); veil(g, '#0a0610', 0.55);
-  if (info.idx === 22) { const gl = Math.floor(t * 18) % 5 === 0 && t < 0.8; if (gl) { g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = 'rgba(255,60,90,.12)'; g.fillRect(0, E.H * ((t * 7) % 1), E.W, 60); g.restore(); } }
+  paper(g);
+  if (info.idx === 22) { const gl = Math.floor(t * 18) % 5 === 0 && t < 0.8; if (gl) { g.save(); g.fillStyle = 'rgba(204,46,51,.12)'; g.fillRect(0, E.H * ((t * 7) % 1), E.W, 60); g.restore(); } }
   const k = ease.outBack(clamp(t / 0.45)), z = 0.9 + 0.1 * k + 0.03 * t;
   g.save(); g.translate(E.W / 2, E.H / 2); g.scale(z, z); g.translate(-E.W / 2, -E.H / 2);
-  richLine(g, info.title, E.W / 2 + (info.idx === 22 && t < 0.8 ? Math.sin(t * 90) * 8 : 0), E.H / 2, V(110, 96), { a: clamp(t / 0.25) * clamp((info.dur - t) / 0.25) });
+  richLine(g, info.title, E.W / 2 + (info.idx === 22 && t < 0.8 ? Math.sin(t * 90) * 8 : 0), E.H / 2, V(110, 96), { paper: true, a: clamp(t / 0.25) * clamp((info.dur - t) / 0.25) });
   g.restore();
-  FX.dust(g, t, { count: 50, a: 0.3 });
 }
 
 function photo(g, t, info) {
   const ui = S().ui, sg = 1;
-  blurLayer(g, 14, (g) => drawSet(g, 'bedroom', t, { z: 1.5, x: 120 + t * 10, y: -120 }, {})); veil(g, '#0b0710', 0.3);
+  g.fillStyle = radGrad(g, E.W / 2, E.H / 2, 0, E.W * 0.7, ['#f6c27c', '#df8f46']); g.fillRect(-E.W, -E.H, E.W * 3, E.H * 3);
   const z = 1 + 0.06 * ease.inOut(clamp(t / info.dur));
   g.save(); g.translate(E.W / 2, E.H / 2); g.scale(z, z); g.rotate(-0.04 + 0.01 * t);
   const w = 620, h = 700; g.fillStyle = 'rgba(0,0,0,.35)'; rr(g, -w / 2 + 14, -h / 2 + 18, w, h, 8); g.fill();
@@ -285,19 +285,24 @@ function mirrorShot(g, t, info) {
     hateTag(g, h.hx, h.hy - h.hr * 2.6, real, t, 70);
   });
   if (info.freeze) {
-    g.save(); g.globalCompositeOperation = 'lighter'; FX.drops(g, t, { count: 60, rMin: 2, rMax: 9, drift: 2 }); g.restore();
-    veil(g, '#7aa0ff', 0.12, 'source-over');
-    FX.rings(g, mx - 30, GY - 600, t, { r0: 60, r1: 300, color: '#cfe0ff', a: 0.4, speed: 0.6 });
-  } else FX.dust(g, t, { count: 30, a: 0.25, color: '#cfe0ff' });
+    veil(g, '#7aa0ff', 0.14, 'source-over'); FX.drops(g, t, { count: 60, rMin: 2, rMax: 9, drift: 2, color: '#5d86c4' });
+    FX.rings(g, mx - 30, GY - 560, t, { r0: 60, r1: 300, color: '#3d5f9a', a: 0.5, speed: 0.6, w: 3 });
+  }
 }
 
 function endShot(g, t, info) {
-  UI.endScreen(g, t, { question: 'Part two?', cast: ['you', 'mike', 'boss', 'coworker', 'grandma', 'neighbor', 'jordan', 'sam'].map(outfit), rim: mood('dusk').rim });
-  // the door that knocked: small, lit, in the corner, slowly opening
+  const ui = S().ui; paper(g);
+  richLine(g, 'Part *two*?', E.W / 2, 170, 110, { paper: true, a: ease.out(clamp((t - 0.1) / 0.5)) });
+  const sp = ease.outBack(clamp((t - 0.6) / 0.5)); g.save(); g.translate(E.W / 2, 330); g.scale(sp, sp); rr(g, -170, -44, 340, 88, 44); g.fillStyle = '#e0302a'; g.fill();
+  poly(g, [[-120, -18], [-120, 18], [-90, 0]], '#fff'); text(g, 'SUBSCRIBE', 30, 2, { size: 38, color: '#fff', font: FONTS.ui, weight: 900, spacing: 2 }); g.restore();
+  const cast = ['you', 'mike', 'boss', 'coworker', 'grandma', 'neighbor', 'jordan', 'sam'], gap = 170, y0 = E.H - 150;
+  g.fillStyle = '#d8d3c8'; g.fillRect(-E.W, y0, E.W * 3, E.H);
+  cast.forEach((id, i) => { const k = ease.out(clamp((t - 0.3 - i * 0.08) / 0.4)); drawFigure(g, { x: E.W / 2 - 120 + (i - 3.5) * gap, y: y0 + (1 - k) * 40, s: 1.1, facing: 1, outfit: outfit(id), pose: breathe(POSES.relaxed, t, 1, i), expr: id === 'you' ? 'worried' : 'smile', alpha: k, blink: blinkAt(t, i * 7), rim: { color: '#eda33d', dir: [0, -1] } }); });
   const k = ease.inOut(clamp((t - 1) / 3));
-  FX.door(g, { x: E.W - 260, y: E.H - 170, w: 130, h: 260, color: '#3a2a36', open: 0.15 + 0.25 * k, light: '#ffd59a' });
-  text(g, 'WHO\'S AT THE DOOR?', E.W - 195, E.H - 470, { size: 30, color: S().ui.gold, font: FONTS.ui, weight: 900, alpha: clamp((t - 1.2) / 0.5) });
+  FX.door(g, { x: E.W - 300, y: y0, w: 150, h: 300, color: '#7a4f36', open: 0.1 + 0.3 * k, light: '#ffd59a' });
+  text(g, "WHO'S AT THE DOOR?", E.W - 225, y0 - 340, { size: 32, color: ui.red, font: FONTS.ui, weight: 900, alpha: clamp((t - 1.2) / 0.5) });
 }
+function navy(g) { g.fillStyle = radGrad(g, E.W / 2, E.H * 0.45, 0, E.W * 0.75, ['#2f355a', '#1d2140']); g.fillRect(-E.W, -E.H, E.W * 3, E.H * 3); }
 
 const KIND = { wide, face: faceShot, card, number: numberCard, title: titleShot, photo, mirror: mirrorShot, end: endShot };
 for (const sh of E.shots || []) {

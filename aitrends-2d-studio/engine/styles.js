@@ -48,5 +48,11 @@ export const STYLES = {
     grade: { contrast: 0.92, sat: 0.92, lift: [0.07, 0.055, 0.085], gamma: [1.12, 1.1, 1.06], gain: [1.06, 1.03, 0.98], vignette: 0.3, grain: 0.07, bloom: 0.45 },
     moods: { night: { sky: ['#2a2f5a', '#4a4f80', '#6a6aa0'], wall: '#3e4266' }, dusk: { sky: ['#6a5a90', '#c08aa8', '#f2b0a0', '#fbe0b8'] } },
   },
+  daylight: {
+    name: 'Flat Daylight', desc: 'The original stick-story look: bright flat scenes, paper title cards, navy info cards with a yellow keyword, black figures with an amber rim. Light mode, no heavy grade.',
+    ink: '#121214', inkFar: '#3a3a44', feature: '#ffffff', rimWidth: 4, ui: { ...UI, card: 'rgba(29,33,64,.96)', accent: '#e8423f', gold: '#fac740', cream: '#f4f1ea', blueprint: '#a9bdf0', bpBg: '#262c4d', good: '#3fae4a', ink: '#121214', red: '#cc2e33', paper: '#f1efea' },
+    grade: { contrast: 1.0, sat: 1.0, lift: [0, 0, 0], gamma: [1, 1, 1], gain: [1, 1, 1], vignette: 0.1, grain: 0.015, bloom: 0.2 },
+    moods: {"day": {"rim": "#eda33d"}, "golden": {"rim": "#eda33d"}, "dusk": {"rim": "#eda33d"}, "night": {"rim": "#eda33d"}, "storm": {"rim": "#eda33d"}, "interiorWarm": {"rim": "#eda33d"}, "interiorCool": {"rim": "#eda33d"}, "void": {"rim": "#eda33d"}},
+  },
 };
 export const STYLE_IDS = Object.keys(STYLES);
