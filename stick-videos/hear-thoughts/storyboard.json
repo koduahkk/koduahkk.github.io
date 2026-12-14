@@ -1,0 +1,2269 @@
+{
+ "title": "What if you could hear everyone's thoughts?",
+ "res": "1920x1080",
+ "fps": 30,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "stability": 0.55,
+  "style": 0.15,
+  "cast": {
+   "m": [
+    "TX3LPaxmHKxFdv7VOQHJ"
+   ],
+   "f": [
+    "cgSgspJ2msm6clMCkdW9"
+   ]
+  },
+  "espeak_voice": "en-us+m3",
+  "wpm": 180,
+  "pitch": 30
+ },
+ "music": "auto",
+ "pad": 0.15,
+ "characters": {
+  "you": {
+   "hair": "curly",
+   "shirt": "#8fb3e0"
+  },
+  "riley": {
+   "hair": "ponytail",
+   "shirt": "#f2b31a",
+   "voice_type": "f"
+  },
+  "kim": {
+   "hair": "bun",
+   "shirt": "#5aa6a0",
+   "voice_type": "f"
+  },
+  "patel": {
+   "hair": "bald",
+   "glasses": true,
+   "shirt": "#c27c3a",
+   "voice_type": "m"
+  },
+  "kid": {
+   "hair": "spiky",
+   "shirt": "#6bc46b",
+   "voice_type": "m"
+  },
+  "lady": {
+   "hair": "bun",
+   "shirt": "#d86aa8",
+   "voice_type": "f"
+  },
+  "busman": {
+   "hair": "cap",
+   "shirt": "#7a7a8a",
+   "voice_type": "m"
+  },
+  "barista": {
+   "hair": "ponytail",
+   "shirt": "#7b4a2e",
+   "voice_type": "f"
+  },
+  "boss": {
+   "hair": "bald",
+   "glasses": true,
+   "jacket": "#24222c",
+   "tie": "#d64a33",
+   "voice_type": "m"
+  },
+  "mike": {
+   "hair": "afro",
+   "shirt": "#3fb950",
+   "voice_type": "m"
+  },
+  "dana": {
+   "hair": "bun",
+   "shirt": "#8a5ad6",
+   "voice_type": "f"
+  },
+  "linda": {
+   "hair": "bun",
+   "glasses": true,
+   "shirt": "#f29ac0",
+   "voice_type": "f"
+  },
+  "frank": {
+   "hair": "bald",
+   "shirt": "#4a6fa5",
+   "voice_type": "m"
+  },
+  "tasha": {
+   "hair": "ponytail",
+   "shirt": "#e84393",
+   "voice_type": "f"
+  },
+  "stranger": {
+   "hair": "bald",
+   "jacket": "#1a1a22",
+   "voice_type": "m"
+  }
+ },
+ "shots": [
+  {
+   "line": "At seven A.M. tomorrow, your neighbor says good morning to you in the hallway.",
+   "scene": "night",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "kim",
+     "x": 0.35,
+     "face": "smile",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "sleepy"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.4
+   ]
+  },
+  {
+   "line": "Her mouth never moved.",
+   "scene": "night",
+   "closeup": {
+    "who": "kim",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "hallway",
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "kim",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "hallway",
+   "bubbles": [
+    {
+     "who": "kim",
+     "text": "Ugh. Him again.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "For the next twenty four hours, you can hear what every person around you is thinking.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "24|HOURS"
+   }
+  },
+  {
+   "line": "Every secret. Every lie. Every single thing they really think about you.",
+   "scene": "card",
+   "heading": "Every *secret*",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "And before midnight, you'll hear one thought that changes your whole life.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "And it won't come from the person you expect.",
+   "scene": "paper",
+   "title": "What if you could *hear thoughts*?",
+   "hide_title": true
+  },
+  {
+   "line": "You'd think you'd want this. Knowing what people really think. No more guessing.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "You're about to find out why nobody should have it.",
+   "scene": "paper",
+   "title": "Be *careful*.",
+   "hide_title": true
+  },
+  {
+   "line": "It starts at six fifty nine. You wake up to a voice in your bedroom.",
+   "scene": "warm",
+   "clock": "6:59 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "confused"
+    }
+   ]
+  },
+  {
+   "line": "Nobody's there.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   }
+  },
+  {
+   "line": "You check the closet. Under the bed. Nothing. But the voice keeps going, and it sounds worried.",
+   "scene": "warm",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.45,
+     "face": "scared",
+     "pose": "crouch"
+    }
+   ]
+  },
+  {
+   "line": "It's coming through the wall. From your other neighbor, Mr. Patel, making breakfast.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "patel",
+     "x": 0.5,
+     "face": "thinking",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "patel",
+    "x": 0.5,
+    "face": "thinking"
+   },
+   "bubbles": [
+    {
+     "who": "patel",
+     "text": "Did I turn off the stove? I definitely turned off the stove.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "By eight A.M., you've figured out the rules.",
+   "scene": "card",
+   "heading": "The *rules*",
+   "icon": {
+    "kind": "number",
+    "text": "3|RULES"
+   }
+  },
+  {
+   "line": "Rule one. You hear anyone within ten steps of you.",
+   "scene": "card",
+   "heading": "Ten *steps*",
+   "icon": {
+    "kind": "text",
+    "text": "10"
+   }
+  },
+  {
+   "line": "Rule two. You can't turn it off.",
+   "scene": "card",
+   "heading": "No *off switch*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "OFF"
+   }
+  },
+  {
+   "line": "Rule three. They have no idea you can hear them.",
+   "scene": "card",
+   "heading": "They *don't know*",
+   "icon": "crowd"
+  },
+  {
+   "line": "Rule three is going to matter. A lot.",
+   "scene": "paper",
+   "title": "Remember *rule three*.",
+   "hide_title": true
+  },
+  {
+   "line": "Seven forty. The bus stop.",
+   "scene": "street",
+   "clock": "7:40 AM",
+   "cast": [
+    {
+     "who": "kid",
+     "x": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "lady",
+     "x": 0.42,
+     "face": "neutral"
+    },
+    {
+     "who": "busman",
+     "x": 0.62,
+     "face": "worried"
+    },
+    {
+     "who": "you",
+     "x": 0.85,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "mood": [
+    "playful",
+    0.4
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "kid",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "kid",
+     "text": "If I was a dinosaur, I would eat the bus.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "The woman next to you has had the same song stuck in her head since Tuesday.",
+   "scene": "street",
+   "closeup": {
+    "who": "lady",
+    "x": 0.5,
+    "face": "neutral"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "lady",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "lady",
+     "text": "Doo doo doo, da da, doo doo doo...",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "busman",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "bubbles": [
+    {
+     "who": "busman",
+     "text": "Late again. She's going to fire me.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "And everyone, everyone, is thinking about food.",
+   "scene": "card",
+   "heading": "Always *food*",
+   "icon": {
+    "kind": "text",
+    "text": "LUNCH?"
+   }
+  },
+  {
+   "line": "At the coffee shop, the barista gives you the biggest smile you've ever seen.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "barista",
+     "x": 0.4,
+     "face": "joy",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "barista",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "barista",
+     "text": "Have an amazing day!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "barista",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "barista",
+     "text": "I hope you trip on the way out.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "You don't trip. But you watch your feet the whole way to the door.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   }
+  },
+  {
+   "line": "People smile at you all day long. Now you're going to find out what's behind every single one.",
+   "scene": "card",
+   "heading": "Behind the *smile*",
+   "icon": {
+    "kind": "gauge",
+    "text": "FAKE"
+   }
+  },
+  {
+   "line": "And right now, you're wondering what your friends really think of you. Hold that thought. You'll find out who should be worried.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   }
+  },
+  {
+   "line": "Nine A.M. The Monday meeting.",
+   "scene": "office",
+   "clock": "9:00 AM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.22,
+     "face": "happy",
+     "pose": "present"
+    },
+    {
+     "who": "mike",
+     "x": 0.48,
+     "face": "nervous"
+    },
+    {
+     "who": "dana",
+     "x": 0.66,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.85,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "props": [
+    {
+     "kind": "board",
+     "x": 0.36,
+     "text": "THE BIG PLAN"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "This plan is going to change everything!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "I have absolutely no idea what this plan is.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "Two more weeks. Then I'm free.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Dana from marketing is quitting. Nobody knows. Except you.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "surprised"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Please don't let him find out about the email.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Mike from accounting is hiding something. And he's sweating straight through his shirt.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "And then the boss glances at you.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "thinking"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Is he the one stealing my yogurt?",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "You are the one stealing his yogurt.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   }
+  },
+  {
+   "line": "Twelve people in that room. Eleven of them are thinking about lunch.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11|THINKING ABOUT LUNCH"
+   }
+  },
+  {
+   "line": "So you try something.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Any questions?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Just one. What is the plan, exactly?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "How does he KNOW?!",
+     "speak": true,
+     "think": true
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "line": "Ten minutes later, you're in his office, explaining his own plan to him.",
+   "scene": "card",
+   "heading": "You *explain* it",
+   "icon": "gears"
+  },
+  {
+   "line": "By lunch, you're running the whole project.",
+   "scene": "card",
+   "heading": "Running the *project*",
+   "icon": "chart_up"
+  },
+  {
+   "line": "On your way out, you pass Ben. The quiet guy from IT who never says a word to anyone.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "ben",
+     "x": 0.4,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "ben",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "ben",
+     "text": "Maybe someone will ask me to lunch today. Maybe.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Three years you've sat next to Ben. You had no idea.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "smile",
+     "pose": "wave"
+    },
+    {
+     "who": "ben",
+     "x": 0.64,
+     "facing": -1,
+     "face": "surprised"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Hey Ben. Want to grab lunch?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "ben",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "ben",
+     "text": "Don't cry. Don't cry. Don't cry.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Then you step outside for lunch.",
+   "scene": "city",
+   "clock": "12:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "happy"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.5
+   ]
+  },
+  {
+   "line": "Downtown. Lunch rush. Three hundred people within ten steps.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "300|VOICES"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Three hundred thoughts. All at the same time.",
+   "scene": "card",
+   "heading": "*Three hundred* voices",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   },
+   "sfx": [
+    [
+     0.0,
+     "murmur",
+     -6,
+     3.0
+    ]
+   ]
+  },
+  {
+   "line": "Someone's rent is late. Someone's mom is in the hospital. Someone just fell in love on the escalator.",
+   "scene": "card",
+   "heading": "*Everyone's* problems",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "And somebody, somewhere, is still humming that same song.",
+   "scene": "card",
+   "heading": "Doo doo *doo*",
+   "icon": {
+    "kind": "text",
+    "text": "\u266a"
+   }
+  },
+  {
+   "line": "It's like a stadium inside your skull.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Nobody warned you about rule four.",
+   "scene": "paper",
+   "title": "Rule *four*.",
+   "hide_title": true,
+   "glitch": true,
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "The more people around you, the louder it gets. And it never, ever stops.",
+   "scene": "card",
+   "heading": "*Louder*",
+   "icon": {
+    "kind": "gauge",
+    "text": "VOLUME"
+   }
+  },
+  {
+   "line": "You run until it's quiet. An empty park. Finally. Silence.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "from_x": -0.15,
+     "face": "sad"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.3
+   ]
+  },
+  {
+   "line": "Almost silence. There's one thought nearby.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "patel",
+     "x": 0.3,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "sleepy"
+    }
+   ]
+  },
+  {
+   "line": "Mr. Patel, from next door, on his lunch walk.",
+   "scene": "street",
+   "closeup": {
+    "who": "patel",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "bubbles": [
+    {
+     "who": "patel",
+     "text": "I'm sure I turned off the stove.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "He did not turn off the stove.",
+   "scene": "paper",
+   "title": "He did *not*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "You run home faster than you have ever run in your life.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "from_x": -0.2,
+     "face": "determined"
+    }
+   ],
+   "mood": [
+    "action",
+    0.45
+   ],
+   "sfx": [
+    [
+     0.1,
+     "footstep",
+     -10
+    ],
+    [
+     0.4,
+     "footstep",
+     -10
+    ],
+    [
+     0.7,
+     "footstep",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "There's smoke coming out from under his door.",
+   "scene": "night",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "shocked"
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "riser",
+     -12,
+     1.5
+    ]
+   ]
+  },
+  {
+   "line": "Two minutes later, the fire's out. His apartment is fine.",
+   "scene": "card",
+   "heading": "Fire's *out*",
+   "icon": {
+    "kind": "number",
+    "text": "2|MINUTES"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "patel",
+     "x": 0.38,
+     "face": "shocked",
+     "pose": "handsOnHead"
+    },
+    {
+     "who": "you",
+     "x": 0.65,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "patel",
+     "text": "How did you KNOW?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Lucky guess.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "patel",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "patel",
+     "text": "I'm going to bake this kid a cake. A big one.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Rule three. They have no idea. And you'd better keep it that way.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "mood": [
+    "mystery",
+    0.4
+   ]
+  },
+  {
+   "line": "Three P.M. You go to meet the one person whose thoughts you actually want to hear.",
+   "scene": "city",
+   "clock": "3:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "happy"
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.35
+   ]
+  },
+  {
+   "line": "Riley. Your girlfriend of two years.",
+   "scene": "warm",
+   "icon": {
+    "kind": "photo",
+    "text": "Our first date",
+    "who": [
+     "you",
+     "riley"
+    ],
+    "adult": true
+   }
+  },
+  {
+   "line": "She's waiting outside the bakery. She waves.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.3,
+     "face": "joy",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.75,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "You step closer. Ten steps. Five steps. Two. And you hear...",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   }
+  },
+  {
+   "line": "Nothing.",
+   "scene": "city",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "Nothing at all.",
+   "scene": "paper",
+   "title": "*Silence*.",
+   "hide_title": true
+  },
+  {
+   "line": "She's smiling. Talking. Laughing at your jokes. And inside her head, there is no sound at all.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.4,
+     "face": "joy",
+     "pose": "explain"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "confused"
+    }
+   ]
+  },
+  {
+   "line": "Every other person on Earth is loud. Riley is completely silent.",
+   "scene": "card",
+   "heading": "Only *Riley*",
+   "icon": {
+    "kind": "text",
+    "text": "0"
+   }
+  },
+  {
+   "line": "Why can you hear everyone except her?",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused"
+   }
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "You okay? You look weird.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yeah. Just tired.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And she looks at you like she knows you're lying.",
+   "scene": "city",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Two years together, and you've never once wondered what she was thinking. She always just... knew.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   }
+  },
+  {
+   "line": "So you listen to the people around her instead. Six P.M. Dinner at her parents' house.",
+   "scene": "kitchen",
+   "clock": "6:00 PM",
+   "cast": [
+    {
+     "who": "linda",
+     "x": 0.2,
+     "face": "happy"
+    },
+    {
+     "who": "frank",
+     "x": 0.4,
+     "face": "neutral"
+    },
+    {
+     "who": "riley",
+     "x": 0.6,
+     "face": "smile"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "props": [
+    {
+     "kind": "dinner_table",
+     "x": 0.5,
+     "layer": "front"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "linda",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "linda",
+     "text": "So good to see you, sweetheart!",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "linda",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "linda",
+     "text": "Poor thing. He still doesn't know.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "frank",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "bubbles": [
+    {
+     "who": "frank",
+     "text": "She has to tell him tonight. She can't keep hiding it.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "frank",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "frank",
+     "text": "He seems nice. Much nicer than the last one.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Doesn't know what? Hiding what?",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Then her best friend Tasha shows up with dessert.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "tasha",
+     "x": 0.3,
+     "from_x": -0.1,
+     "face": "happy",
+     "pose": "hold"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "tasha",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "tasha",
+     "text": "Did she tell him yet? He's going to freak out.",
+     "speak": true,
+     "think": true
+    }
+   ]
+  },
+  {
+   "line": "Everyone in that house knows a secret about Riley. Everyone except you.",
+   "scene": "card",
+   "heading": "*Everyone* knows",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "A secret they've kept for her whole life.",
+   "scene": "card",
+   "heading": "A *secret*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "TELL HIM"
+   }
+  },
+  {
+   "line": "And you start putting it together.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "She always knows you're sad before you say a word.",
+   "scene": "card",
+   "heading": "She *always* knows",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "She always orders your food before you've decided what you want.",
+   "scene": "warm",
+   "set": "kitchen",
+   "icon": {
+    "kind": "phone",
+    "from": "Riley",
+    "text": "Ordered your usual. Extra pickles."
+   }
+  },
+  {
+   "line": "Once, she answered a question you never asked out loud.",
+   "scene": "card",
+   "heading": "She *answers*",
+   "icon": {
+    "kind": "text",
+    "text": "?!"
+   }
+  },
+  {
+   "line": "Something is very wrong.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "Or very, very right.",
+   "scene": "paper",
+   "title": "Or very *right*?",
+   "hide_title": true
+  },
+  {
+   "line": "On the drive home, Riley holds your hand. Silent.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "worried"
+    }
+   ],
+   "mood": [
+    "sad",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Can we talk tonight? Before midnight.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Before midnight. Exactly when your twenty four hours run out.",
+   "scene": "card",
+   "heading": "Before *midnight*",
+   "icon": {
+    "kind": "number",
+    "text": "12:00|AM"
+   }
+  },
+  {
+   "line": "How does she know about midnight?",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "set": "bedroomNight",
+   "camera": "punch"
+  },
+  {
+   "line": "You never told anyone about the twenty four hours. Not one person.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "While you wait, your phone buzzes. It's Mike.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Mike",
+    "text": "The boss found my email. The one where I called him a potato."
+   }
+  },
+  {
+   "line": "He made it his profile picture.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Mike",
+    "text": "He made it his profile picture. \ud83e\udd54"
+   }
+  },
+  {
+   "line": "Then Dana.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Dana",
+    "text": "Quit today. Opening a bakery. You're the first to know."
+   }
+  },
+  {
+   "line": "Then your boss.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Boss",
+    "text": "You saved my job today. I owe you."
+   }
+  },
+  {
+   "line": "Every secret you heard today turned out fine.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Except one.",
+   "scene": "paper",
+   "title": "Except *one*.",
+   "hide_title": true
+  },
+  {
+   "line": "Eleven P.M. Riley sits down across from you.",
+   "scene": "night",
+   "clock": "11:00 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.38,
+     "face": "nervous"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I need to tell you something. You'll think I'm crazy.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You hold your breath.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "camera": "push",
+   "sfx": [
+    [
+     0.2,
+     "heartbeat",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I can hear what people think.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "She can hear thoughts.",
+   "scene": "paper",
+   "title": "She hears *thoughts*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I always could. Since I was a little girl.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Her parents know. Tasha knows. They've kept it secret her whole life.",
+   "scene": "card",
+   "heading": "Her *secret*",
+   "icon": "crowd"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "When I was seven, I heard what my teacher really thought of me. I never told anyone again.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "It explains everything. Why she hates malls. Why she never goes to concerts. Why she always wants to stay home, just the two of you.",
+   "scene": "card",
+   "heading": "It *explains* everything",
+   "icon": {
+    "kind": "xstamp",
+    "text": "CONCERTS"
+   }
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "But this morning, at six fifty nine, it just stopped.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "And at the bakery, you looked at me like you'd never seen me before.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Six fifty nine. The exact second yours started.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "It didn't start in you. It moved. From her, to you. For one day.",
+   "scene": "card",
+   "heading": "It *moved*",
+   "icon": "loop"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "It happened once before. To my mom. Exactly twenty four hours.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "That's how she knew about midnight. And why her mom kept thinking, poor thing.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "surprised"
+   }
+  },
+  {
+   "line": "That's why she's the only one you can't hear. You're holding her gift.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "You can hear them now. Can't you?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "All day. Everyone.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Then you know how loud it is.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Every fake smile. Every 'I hope you trip'. Every crowded street. Every day of her life.",
+   "scene": "card",
+   "heading": "*Every* day",
+   "icon": {
+    "kind": "gauge",
+    "text": "NOISE"
+   },
+   "mood": [
+    "sad",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Being near you was the only time it felt quiet.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Which means, for two years, she's heard every thought you've had about her.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Every. Single. One.",
+   "scene": "paper",
+   "title": "*Every* thought.",
+   "hide_title": true
+  },
+  {
+   "line": "Including the one about her cooking.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   }
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Especially the one about my cooking.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "But everything else you thought about her, for two years, was kind.",
+   "scene": "card",
+   "heading": "*Kind*. Every time.",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "That's why I stayed.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "All day you heard people say one thing and think another. She's lived with that since she was seven.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   }
+  },
+  {
+   "line": "Eleven fifty eight. Two minutes until her gift goes back to her.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11:58|PM"
+   },
+   "alarm": true,
+   "mood": [
+    "hopeful",
+    0.4
+   ]
+  },
+  {
+   "line": "You spent all day hearing what people really think.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "Some people would use a day like this to get rich. You used it to find out who people really are.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   }
+  },
+  {
+   "line": "And most people aren't cruel. They're tired, and hungry, and scared, and not sure they turned off the stove.",
+   "scene": "card",
+   "heading": "People are just *people*",
+   "icon": "crowd"
+  },
+  {
+   "line": "In two minutes, she'll hear your thoughts again. So you think one thing. As loud as you can.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Will you marry me?",
+     "speak": true,
+     "think": true
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "shimmer",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Midnight.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12:00|AM"
+   },
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "Riley's eyes go wide.",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Yes! Obviously, yes!",
+     "speak": true
+    }
+   ],
+   "mood": [
+    "triumph",
+    0.45
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "joy",
+     "pose": "cheer"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer"
+    }
+   ],
+   "sfx": [
+    [
+     0.0,
+     "cheer",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "The next morning, you close your door quietly. Mrs. Kim smiles at you. You'll never know what she's thinking. And that's fine.",
+   "scene": "night",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "kim",
+     "x": 0.35,
+     "face": "smile"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "happy"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.35
+   ]
+  },
+  {
+   "line": "You leave the barista a twenty dollar tip.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "barista",
+     "x": 0.4,
+     "face": "shocked"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "And you have lunch with Ben. Every Monday.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "ben",
+     "x": 0.4,
+     "face": "joy"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "line": "But at exactly midnight, as the voices fade out of your head, you hear one last thought.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "surprised"
+   },
+   "mood": [
+    "dark",
+    0.5
+   ]
+  },
+  {
+   "line": "Not Riley's. Not anyone in the room.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   }
+  },
+  {
+   "line": "It's coming from the street outside.",
+   "scene": "city",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "stranger",
+     "x": 0.5,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "riser",
+     -12,
+     1.5
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "set": "cityNight",
+   "closeup": {
+    "who": "stranger",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "stranger",
+     "text": "Two of them now. Interesting.",
+     "speak": true,
+     "think": true
+    }
+   ],
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "So who else can hear?",
+   "scene": "paper",
+   "title": "Who *else*?",
+   "hide_title": true,
+   "glitch": true
+  },
+  {
+   "line": "If you could hear one person's thoughts for a day, whose would you pick? Tell me in the comments.",
+   "scene": "paper",
+   "title": "Whose *thoughts*?",
+   "hide_title": true,
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "And subscribe. Because next week, we find out who was listening.",
+   "scene": "paper",
+   "end": {
+    "title": "Part *two*?"
+   }
+  }
+ ]
+}
