@@ -1,0 +1,2427 @@
+{
+ "title": "What if every lie you told came true?",
+ "res": "1920x1080",
+ "fps": 30,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "stability": 0.55,
+  "style": 0.15,
+  "cast": {
+   "m": [
+    "TX3LPaxmHKxFdv7VOQHJ"
+   ],
+   "f": [
+    "cgSgspJ2msm6clMCkdW9"
+   ]
+  },
+  "espeak_voice": "en-us+m3",
+  "wpm": 180,
+  "pitch": 30
+ },
+ "music": "auto",
+ "pad": 0.15,
+ "characters": {
+  "you": {
+   "hair": "curly",
+   "shirt": "#8fb3e0",
+   "voice_type": "m"
+  },
+  "riley": {
+   "hair": "ponytail",
+   "shirt": "#f2b31a",
+   "voice_type": "f"
+  },
+  "mike": {
+   "hair": "afro",
+   "shirt": "#3fb950",
+   "voice_type": "m"
+  },
+  "boss": {
+   "hair": "bald",
+   "glasses": true,
+   "jacket": "#24222c",
+   "tie": "#d64a33",
+   "voice_type": "m"
+  },
+  "dana": {
+   "hair": "bun",
+   "shirt": "#8a5ad6",
+   "voice_type": "f"
+  },
+  "linda": {
+   "hair": "bun",
+   "glasses": true,
+   "shirt": "#f29ac0",
+   "voice_type": "f"
+  },
+  "mom": {
+   "hair": "bun",
+   "shirt": "#d86aa8",
+   "voice_type": "f"
+  },
+  "stranger": {
+   "hair": "bald",
+   "jacket": "#1a1a22",
+   "voice_type": "m"
+  }
+ },
+ "shots": [
+  {
+   "line": "At seven oh two tomorrow morning, you'll call your boss and tell him you're sick.",
+   "scene": "warm",
+   "clock": "7:02 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "smirk",
+     "pose": "phone"
+    }
+   ],
+   "mood": [
+    "playful",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Hey Greg. I can't come in today. I've got a terrible fever.",
+     "speak": true,
+     "lie": 1
+    }
+   ]
+  },
+  {
+   "line": "You're not sick. You feel great.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   }
+  },
+  {
+   "line": "Then you hang up, and the room starts spinning.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "came": true,
+   "camera": "punch"
+  },
+  {
+   "line": "A hundred and three degrees.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "103\u00b0|FAHRENHEIT"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Thirty seconds ago, you were fine.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Here's what you don't know yet. Starting this morning, every lie you say out loud comes true.",
+   "scene": "card",
+   "heading": "Every *lie*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "LIE",
+    "flip": "TRUE"
+   },
+   "mood": [
+    "mystery",
+    0.4
+   ]
+  },
+  {
+   "line": "Every single one.",
+   "scene": "paper",
+   "title": "Every *single* one.",
+   "hide_title": true
+  },
+  {
+   "line": "The average person tells about two lies a day.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "2|LIES A DAY"
+   }
+  },
+  {
+   "line": "Today, you'll tell twelve.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12|LIES TODAY"
+   },
+   "alarm": true
+  },
+  {
+   "line": "One will make you rich.",
+   "scene": "card",
+   "heading": "One makes you *rich*",
+   "icon": "chart_up"
+  },
+  {
+   "line": "One will get your best friend in trouble.",
+   "scene": "card",
+   "heading": "One gets a friend *in trouble*",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "And at eleven fifty eight tonight, the person you love most will ask you one simple question, and you'll be too scared to answer.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "paper",
+   "title": "What if every lie *came true*?",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "But let's go back three minutes. Six fifty nine.",
+   "scene": "night",
+   "set": "hallway",
+   "clock": "6:59 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "sleepy"
+    }
+   ],
+   "nolies": true,
+   "mood": [
+    "calm",
+    0.3
+   ]
+  },
+  {
+   "line": "You walk past the hallway. Riley's on the phone with her sister.",
+   "scene": "night",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.32,
+     "face": "smile",
+     "pose": "phone"
+    },
+    {
+     "who": "you",
+     "x": 0.72,
+     "facing": -1,
+     "face": "sleepy",
+     "from_x": 0.95
+    }
+   ],
+   "nolies": true
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "hallway",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "No. He never lies to me. Never.",
+     "speak": true
+    }
+   ],
+   "nolies": true
+  },
+  {
+   "line": "You smile. You don't think about it.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "hallway",
+   "nolies": true
+  },
+  {
+   "line": "Remember that sentence. It's the most important thing anyone says all day.",
+   "scene": "paper",
+   "title": "*Remember* that.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Back to the fever. You grab your phone and text Greg: just kidding, feeling better.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "To: Greg \u00b7 Boss",
+    "text": "jk feeling better!"
+   },
+   "clock": "7:04 AM",
+   "mood": [
+    "playful",
+    0.35
+   ]
+  },
+  {
+   "line": "Nothing happens. Still a hundred and three.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "103\u00b0|STILL"
+   },
+   "alarm": true
+  },
+  {
+   "line": "So you try something stupid. Out loud, to an empty room.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I'm feeling much better.",
+     "speak": true,
+     "lie": 2
+    }
+   ]
+  },
+  {
+   "line": "The fever's gone. Not slowly. Instantly. Like someone flipped a switch.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "came": true,
+   "camera": "punch"
+  },
+  {
+   "line": "Rule one. Only lies you say out loud.",
+   "scene": "card",
+   "heading": "Rule *one*",
+   "icon": {
+    "kind": "text",
+    "text": "1"
+   }
+  },
+  {
+   "line": "Texting doesn't count. Thinking doesn't count. Your voice is the trigger.",
+   "scene": "card",
+   "heading": "Out *loud*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "TEXT"
+   }
+  },
+  {
+   "line": "Rule two. They come true the second you finish the sentence. Completely.",
+   "scene": "card",
+   "heading": "Rule *two*",
+   "icon": {
+    "kind": "text",
+    "text": "2"
+   }
+  },
+  {
+   "line": "And there's no taking them back, unless you lie again.",
+   "scene": "card",
+   "heading": "No *take-backs*",
+   "icon": {
+    "kind": "loop",
+    "a": "LIE",
+    "b": "UNDO"
+   }
+  },
+  {
+   "line": "Seven thirty. Riley's in the kitchen, holding an empty donut box.",
+   "scene": "kitchen",
+   "clock": "7:30 AM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.35,
+     "face": "confused",
+     "pose": "hold"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Did you eat the last donut?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You did. At midnight. Standing in the dark.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   }
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Nope. Wasn't me.",
+     "speak": true,
+     "lie": 3
+    }
+   ]
+  },
+  {
+   "line": "The box in her hands gets heavier. One donut. Sitting right there. Sprinkles and everything.",
+   "scene": "card",
+   "heading": "One *donut*",
+   "icon": {
+    "kind": "donut"
+   },
+   "came": true
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Huh. I could have sworn...",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Then she smiles, and says the words that stop your heart.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   }
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Happy anniversary, by the way.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Five years. Today.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "5|YEARS TODAY"
+   }
+  },
+  {
+   "line": "You forgot. Completely.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I didn't forget! Your present's... in the car.",
+     "speak": true,
+     "lie": 4
+    }
+   ]
+  },
+  {
+   "line": "You don't have a present. You don't know what's in the car now.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   }
+  },
+  {
+   "line": "Neither do we. Not yet.",
+   "scene": "paper",
+   "title": "What's in the *car*?",
+   "hide_title": true
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Don't worry. I'm not mad.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And weirdly, she isn't. Not even a little.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "happy"
+   }
+  },
+  {
+   "line": "Remember that too.",
+   "scene": "paper",
+   "title": "Remember *that* too.",
+   "hide_title": true
+  },
+  {
+   "line": "Eight fifteen. You missed the bus.",
+   "scene": "street",
+   "clock": "8:15 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "worried",
+     "pose": "handsOnHead"
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "carpass",
+     -16
+    ]
+   ]
+  },
+  {
+   "line": "Mike calls.",
+   "scene": "warm",
+   "set": "street",
+   "icon": {
+    "kind": "phone",
+    "from": "Mike",
+    "text": "Incoming call..."
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Dude, where are you? Greg's asking for you.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I'm almost there. Two minutes away.",
+     "speak": true,
+     "lie": 5
+    }
+   ]
+  },
+  {
+   "line": "Your ears pop. The street changes.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "shocked"
+    }
+   ],
+   "came": true,
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "You're standing outside your office. Exactly two minutes away.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "confused"
+    }
+   ]
+  },
+  {
+   "line": "Twelve miles from where you were one second ago.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12|MILES IN 1 SECOND"
+   }
+  },
+  {
+   "line": "That's when it clicks.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "awe"
+   }
+  },
+  {
+   "line": "Lies don't just change facts. They change the whole world to fit them.",
+   "scene": "card",
+   "heading": "The *whole world*",
+   "icon": {
+    "kind": "globe"
+   },
+   "mood": [
+    "tension",
+    0.35
+   ]
+  },
+  {
+   "line": "Nine A.M. Greg is staring at you.",
+   "scene": "office",
+   "clock": "9:00 AM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.3,
+     "face": "angry",
+     "pose": "hips"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Did you finish the quarterly report? It was due Friday.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You didn't start it.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yep. It's on your desk.",
+     "speak": true,
+     "lie": 6
+    }
+   ]
+  },
+  {
+   "line": "It is. Forty pages. Charts. Color coded.",
+   "scene": "card",
+   "heading": "*Forty* pages",
+   "icon": "chart_up",
+   "came": true
+  },
+  {
+   "line": "Greg flips through it like it's a love letter.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.35,
+     "face": "joy",
+     "pose": "hold"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "This is the best work you've ever done.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You've never seen it before in your life.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   }
+  },
+  {
+   "line": "And right now, be honest, you've already picked the first lie you'd tell.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "The job. The money. Someone's heart.",
+   "scene": "card",
+   "heading": "Your *first* lie?",
+   "icon": {
+    "kind": "text",
+    "text": "?"
+   }
+  },
+  {
+   "line": "Hold that thought. Because you're about to find out what it costs.",
+   "scene": "paper",
+   "title": "What does it *cost*?",
+   "hide_title": true
+  },
+  {
+   "line": "Ten thirty. You jam the printer. Not a little jam.",
+   "scene": "office",
+   "clock": "10:30 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "nervous",
+     "pose": "reach"
+    }
+   ],
+   "props": [
+    {
+     "kind": "printer",
+     "x": 0.62
+    }
+   ],
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "Something snaps, and a plastic piece falls into your hand.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "scared",
+     "pose": "holdFront"
+    }
+   ],
+   "props": [
+    {
+     "kind": "printer",
+     "x": 0.62,
+     "broken": true
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "hit",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Who broke the printer?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Everyone turns. You panic.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "surprised"
+    },
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "surprised"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "face": "scared"
+    },
+    {
+     "who": "boss",
+     "x": 0.84,
+     "facing": -1,
+     "face": "angry"
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Mike did.",
+     "speak": true,
+     "lie": 7
+    }
+   ]
+  },
+  {
+   "line": "The piece is gone from your hand. It's in Mike's.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.4,
+     "face": "confused",
+     "pose": "holdFront"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "came": true
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "What? I didn't... Why am I holding this?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Mike. My office. Now.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Mike looks at you.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "sad"
+   }
+  },
+  {
+   "line": "You look at the floor.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   }
+  },
+  {
+   "line": "Lie number seven. The first one that feels bad.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "7|THE FIRST ONE THAT HURTS"
+   }
+  },
+  {
+   "line": "Twelve thirty. Lunch with Mike. He got a written warning. He's barely talking.",
+   "scene": "city",
+   "clock": "12:30 PM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.38,
+     "face": "sad"
+    },
+    {
+     "who": "you",
+     "x": 0.64,
+     "facing": -1,
+     "face": "worried"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.3
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Weirdest day of my life, man. I don't even remember touching that printer.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You want to make him laugh. So you say the biggest lie you can think of.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   }
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Cheer up. I won the lottery last night. Lunch is on me.",
+     "speak": true,
+     "lie": 8
+    }
+   ]
+  },
+  {
+   "line": "Your phone buzzes. Your bank.",
+   "scene": "warm",
+   "set": "city",
+   "icon": {
+    "kind": "phone",
+    "from": "Bank",
+    "text": "Deposit received: $2,400,000.00"
+   },
+   "came": true
+  },
+  {
+   "line": "Two million, four hundred thousand dollars.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "$2.4M|IN YOUR ACCOUNT"
+   },
+   "mood": [
+    "triumph",
+    0.4
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "surprised"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Wait. Why are you shaking?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "For about ten minutes, you're the luckiest person alive.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "joy"
+   }
+  },
+  {
+   "line": "A house. A car. A boat you don't even need.",
+   "scene": "card",
+   "heading": "A *boat*?",
+   "icon": "chart_up"
+  },
+  {
+   "line": "And then a tiny question ruins everything.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking"
+   },
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "Where did the money come from?",
+   "scene": "paper",
+   "title": "Where did it *come from*?",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "Two P.M. The answer is on the news.",
+   "scene": "office",
+   "clock": "2:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "pose": "phone"
+    }
+   ]
+  },
+  {
+   "line": "A grandmother across town bought a winning ticket on Sunday.",
+   "scene": "city",
+   "closeup": {
+    "who": "linda",
+    "x": 0.5,
+    "face": "sad",
+    "label": "Breaking news"
+   }
+  },
+  {
+   "line": "At twelve thirty one today, it vanished from her hand.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12:31|PM"
+   },
+   "alarm": true
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "linda",
+    "x": 0.5,
+    "face": "cry",
+    "label": "Breaking news"
+   },
+   "bubbles": [
+    {
+     "who": "linda",
+     "text": "It was right here. I was going to fix my roof. Help my grandkids.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Twelve thirty one. One minute after your lie.",
+   "scene": "card",
+   "heading": "*One minute* after",
+   "icon": {
+    "kind": "loop",
+    "a": "12:30",
+    "b": "12:31"
+   }
+  },
+  {
+   "line": "Then you hear crying from the next desk. Dana.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.35,
+     "face": "cry"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "worried"
+    }
+   ],
+   "mood": [
+    "sad",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "cry"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "My report is gone. The whole folder. I worked on it all weekend for Greg.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Forty pages. Charts. Color coded.",
+   "scene": "card",
+   "heading": "*Her* report",
+   "icon": "chart_down"
+  },
+  {
+   "line": "Rule three. Lies don't create anything. They take.",
+   "scene": "card",
+   "heading": "Rule *three*",
+   "icon": {
+    "kind": "text",
+    "text": "3"
+   },
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "Every lie that comes true makes something else stop being true.",
+   "scene": "card",
+   "heading": "They *take*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "TRUE"
+   }
+  },
+  {
+   "line": "Two thirty. Your phone rings. Unknown number. It goes to voicemail.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "Unknown number",
+    "text": "New voicemail (0:07)"
+   },
+   "clock": "2:30 PM",
+   "mood": [
+    "dark",
+    0.45
+   ],
+   "sfx": [
+    [
+     0.1,
+     "phonering",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "set": "cityNight",
+   "closeup": {
+    "who": "stranger",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "stranger",
+     "text": "You've noticed by now. Whatever you've said today, at midnight, it stays said. Forever.",
+     "speak": true
+    }
+   ],
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "The line clicks. You call back.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   }
+  },
+  {
+   "line": "The number doesn't exist.",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "Unknown number",
+    "text": "This number is not in service."
+   },
+   "sfx": [
+    [
+     0.3,
+     "buzz",
+     -14
+    ]
+   ]
+  },
+  {
+   "line": "Rule four.",
+   "scene": "paper",
+   "title": "Rule *four*.",
+   "hide_title": true,
+   "glitch": true,
+   "sfx": [
+    [
+     0.0,
+     "glitch",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "At midnight, every lie becomes permanent.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12:00|PERMANENT"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Linda's ticket. Dana's weekend. Mike's warning. Forever.",
+   "scene": "card",
+   "heading": "*Forever*",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "You have nine and a half hours to un-say everything.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "9.5|HOURS LEFT"
+   },
+   "mood": [
+    "action",
+    0.4
+   ]
+  },
+  {
+   "line": "And there's only one way to undo a lie.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "Another lie.",
+   "scene": "paper",
+   "title": "Another *lie*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "Three P.M. You start with the money. You lock yourself in the bathroom and say it to the mirror.",
+   "scene": "warm",
+   "set": "bathroom",
+   "clock": "3:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "determined"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "set": "bathroom",
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I never won the lottery.",
+     "speak": true,
+     "lie": 9
+    }
+   ]
+  },
+  {
+   "line": "Your balance drops to forty three dollars and twelve cents.",
+   "scene": "warm",
+   "set": "bathroom",
+   "icon": {
+    "kind": "phone",
+    "from": "Bank",
+    "text": "Balance: $43.12"
+   },
+   "came": true
+  },
+  {
+   "line": "Across town, a grandmother is screaming. The ticket is back in her hand.",
+   "scene": "city",
+   "closeup": {
+    "who": "linda",
+    "x": 0.5,
+    "face": "joy",
+    "label": "Breaking news"
+   },
+   "sfx": [
+    [
+     0.3,
+     "cheer",
+     -16
+    ]
+   ]
+  },
+  {
+   "line": "Four P.M. You walk into Greg's office.",
+   "scene": "office",
+   "clock": "4:00 PM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.32,
+     "face": "happy",
+     "pose": "hold"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "nervous",
+     "from_x": 0.95
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "That report? I never finished it.",
+     "speak": true,
+     "lie": 10
+    }
+   ]
+  },
+  {
+   "line": "The folder on his desk is gone. Back on Dana's laptop. She gasps.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "shocked",
+     "pose": "handsOnHead"
+    }
+   ],
+   "came": true
+  },
+  {
+   "line": "Greg stares at you.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "confused"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Then what did I just read?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You don't have an answer. And for the first time today, you don't make one up.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "We'll talk about this tomorrow.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Five P.M. Mike's warning letter is still on his desk.",
+   "scene": "office",
+   "clock": "5:00 PM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.36,
+     "face": "sad"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "determined"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Mike didn't break the printer.",
+     "speak": true,
+     "lie": 11
+    }
+   ]
+  },
+  {
+   "line": "The letter goes blank. The plastic piece is back in your hand.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "sad",
+     "pose": "holdFront"
+    }
+   ],
+   "came": true
+  },
+  {
+   "line": "So you walk into Greg's office for the second time today.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.32,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "nervous",
+     "from_x": 0.95
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "It was me. I broke it.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "That one's true. Nothing glows. Nothing moves. It just costs you.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "mood": [
+    "hopeful",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "You're really having a day, huh?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.36,
+     "face": "joy",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.64,
+     "facing": -1,
+     "face": "smile"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Thanks, man. I owe you lunch. Real lunch.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Nine P.M. Your mom calls. She always calls on Thursdays.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Mom",
+    "text": "Incoming call..."
+   },
+   "clock": "9:00 PM",
+   "mood": [
+    "playful",
+    0.3
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "mom",
+     "text": "Are you eating properly, sweetheart?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You're eating cereal. For dinner. For the third night in a row.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yes, Mom. Vegetables every day.",
+     "speak": true,
+     "lie": 12
+    }
+   ]
+  },
+  {
+   "line": "There's a salad in your bowl. Floating in the milk.",
+   "scene": "card",
+   "heading": "A *salad*",
+   "icon": {
+    "kind": "salad"
+   },
+   "came": true
+  },
+  {
+   "line": "Lie number twelve.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12|LIES TODAY"
+   }
+  },
+  {
+   "line": "That's it. No more lies. Not one. Not tonight.",
+   "scene": "paper",
+   "title": "*No more* lies.",
+   "hide_title": true
+  },
+  {
+   "line": "Eleven P.M. Riley walks in holding a small box.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "clock": "11:00 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.34,
+     "face": "happy",
+     "pose": "hold",
+     "from_x": 0.05
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I checked the car. You actually got me something.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Lie number four. You forgot about it. You have no idea what's inside.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "She opens it. A snow globe.",
+   "scene": "card",
+   "heading": "A *snow globe*",
+   "icon": {
+    "kind": "snowglobe"
+   }
+  },
+  {
+   "line": "From the little shop where you had your first date.",
+   "scene": "warm",
+   "icon": {
+    "kind": "photo",
+    "text": "Our first date",
+    "who": [
+     "you",
+     "riley"
+    ],
+    "adult": true
+   }
+  },
+  {
+   "line": "She picked it up that night, five years ago, and put it back because it cost too much.",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "You never bought it. You didn't even remember it.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "surprised"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "The lie did.",
+   "scene": "paper",
+   "title": "The *lie* did.",
+   "hide_title": true
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "You remembered.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Somewhere, a little shop is missing one snow globe. You'll pay them tomorrow. Twice.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Eleven fifty eight. Two minutes until everything you said today becomes permanent.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11:58|PM"
+   },
+   "alarm": true,
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "Riley looks at you. Really looks.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.4,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "nervous"
+    }
+   ],
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Can I ask you something? You have to be honest.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Are you happy? With us?",
+     "speak": true
+    }
+   ],
+   "camera": "push",
+   "sfx": [
+    [
+     0.2,
+     "heartbeat",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "And you freeze.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "set": "bedroomNight",
+   "camera": "punch"
+  },
+  {
+   "line": "Because lately you've been distant. Tired. Quiet.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "And if yes is a lie, it will come true.",
+   "scene": "card",
+   "heading": "If it's a *lie*...",
+   "icon": {
+    "kind": "xstamp",
+    "text": "YES"
+   }
+  },
+  {
+   "line": "You'd be happy forever, but only because a lie made you.",
+   "scene": "card",
+   "heading": "*Forced* happy",
+   "icon": {
+    "kind": "gauge",
+    "text": "HAPPY"
+   }
+  },
+  {
+   "line": "You'd never know what you really felt.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "You think about saying nothing. You think about walking out the door.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yes.",
+     "speak": true
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "heartbeat",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "You wait.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Nothing glows. Nothing moves. Nothing changes.",
+   "scene": "paper",
+   "title": "*Nothing* changes.",
+   "hide_title": true
+  },
+  {
+   "line": "It was true. It was always true.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight",
+   "mood": [
+    "hopeful",
+    0.4
+   ]
+  },
+  {
+   "line": "You just needed the scariest day of your life to find out.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Midnight. The clock clicks over.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12:00|AM"
+   },
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -12
+    ]
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "Riley takes your hand.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "neutral"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I have to tell you something. This morning, my sister asked if you ever lie to me. And I said never.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Six fifty nine. The hallway. You remember.",
+   "scene": "night",
+   "set": "hallway",
+   "clock": "6:59 AM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.32,
+     "face": "smile",
+     "pose": "phone"
+    },
+    {
+     "who": "you",
+     "x": 0.72,
+     "facing": -1,
+     "face": "sleepy"
+    }
+   ],
+   "nolies": true,
+   "sfx": [
+    [
+     0.0,
+     "freeze",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "That was a lie. Everybody lies.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "But it came true, didn't it? Every lie you told today had to become true. Because I said you never lie.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "It was never your power.",
+   "scene": "card",
+   "heading": "Never *yours*",
+   "icon": {
+    "kind": "loop",
+    "a": "RILEY",
+    "b": "YOU"
+   },
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "It was hers.",
+   "scene": "paper",
+   "title": "It was *hers*.",
+   "hide_title": true
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "It started for me last week. Someone left me a voicemail.",
+     "speak": true
+    }
+   ],
+   "mood": [
+    "dark",
+    0.45
+   ]
+  },
+  {
+   "line": "Unknown number. A number that doesn't exist.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Unknown number",
+    "text": "New voicemail (0:07)"
+   },
+   "sfx": [
+    [
+     0.1,
+     "glitch",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Which means I'm not mad this morning came true.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "And everything she's told you all week...",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I love you.",
+     "speak": true
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "shimmer",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "And for the first time in five years, you don't know if that's true.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "Or if it just became true.",
+   "scene": "paper",
+   "title": "Or did it just *become* true?",
+   "hide_title": true,
+   "glitch": true,
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "So, what's the first lie you'd tell? Tell me in the comments.",
+   "scene": "paper",
+   "title": "Your *first* lie?",
+   "hide_title": true,
+   "mood": [
+    "tension",
+    0.35
+   ]
+  },
+  {
+   "line": "And then go tell someone something true.",
+   "scene": "paper",
+   "end": {
+    "title": "Was it *true*?"
+   }
+  }
+ ]
+}
