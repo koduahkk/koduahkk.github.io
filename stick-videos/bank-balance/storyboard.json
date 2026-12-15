@@ -1,0 +1,1972 @@
+{
+ "title": "What if everyone could see your bank balance?",
+ "res": "1920x1080",
+ "fps": 30,
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+  "stability": 0.55,
+  "style": 0.15,
+  "cast": {
+   "m": [
+    "TX3LPaxmHKxFdv7VOQHJ"
+   ],
+   "f": [
+    "cgSgspJ2msm6clMCkdW9"
+   ]
+  },
+  "espeak_voice": "en-us+m3",
+  "wpm": 180,
+  "pitch": 30
+ },
+ "music": "auto",
+ "pad": 0.15,
+ "characters": {
+  "you": {
+   "voice_type": "m"
+  },
+  "riley": {
+   "voice_type": "f"
+  },
+  "mike": {
+   "voice_type": "m"
+  },
+  "boss": {
+   "voice_type": "m"
+  },
+  "dana": {
+   "voice_type": "f"
+  },
+  "jo": {
+   "voice_type": "f"
+  },
+  "walt": {
+   "voice_type": "m"
+  },
+  "suitman": {
+   "voice_type": "m"
+  },
+  "grandma": {
+   "voice_type": "f"
+  },
+  "kid": {
+   "voice_type": "m"
+  },
+  "host": {
+   "voice_type": "m"
+  }
+ },
+ "shots": [
+  {
+   "line": "At seven A.M. tomorrow, a number appears above every head on Earth.",
+   "scene": "warm",
+   "clock": "7:00 AM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.55,
+     "face": "sleepy",
+     "tag_to": "-$2,960",
+     "tag_at": 2.2,
+     "tag": "?"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.4
+   ]
+  },
+  {
+   "line": "Yours is red.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "-$2,960"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "Minus two thousand, nine hundred and sixty dollars.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "-$2,960|YOUR NUMBER"
+   },
+   "alarm": true
+  },
+  {
+   "line": "And everyone can see it.",
+   "scene": "paper",
+   "title": "Everyone can *see* it.",
+   "hide_title": true
+  },
+  {
+   "line": "It's your bank balance. Your real one. Live, to the cent.",
+   "scene": "card",
+   "heading": "Your *bank balance*",
+   "icon": "chart_down"
+  },
+  {
+   "line": "Your boss's. Your neighbor's. The stranger on the bus. Everyone's money, floating in the air.",
+   "scene": "card",
+   "heading": "*Everyone's* money",
+   "icon": {
+    "kind": "crowd",
+    "color": "#e0475b"
+   }
+  },
+  {
+   "line": "And before midnight, you'll find out the person you love has been hiding a number of her own.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "-$2,960"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "And it's not the number you'd expect.",
+   "scene": "paper",
+   "title": "What if everyone could see your *bank balance*?",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "First question. Why is yours red?",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "Because last night, you spent every dollar you had, and three thousand you didn't, on this.",
+   "scene": "card",
+   "heading": "*Every* dollar",
+   "icon": {
+    "kind": "ring"
+   }
+  },
+  {
+   "line": "A ring. Tonight, at dinner, you're asking Riley to marry you.",
+   "scene": "card",
+   "heading": "*Tonight*",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "She doesn't know about the ring. But in about five hours, she's going to see that number.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "Your phone is already buzzing. Your mom.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "Mom",
+    "text": "Honey, why is your number RED?? Call me."
+   },
+   "clock": "7:12 AM"
+  },
+  {
+   "line": "Your landlord.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "Landlord",
+    "text": "Rent is due Friday. Just a reminder. \ud83d\ude42"
+   }
+  },
+  {
+   "line": "And forty one messages in the family group chat. Your uncle has posted a screenshot of your head.",
+   "scene": "warm",
+   "set": "bedroom",
+   "icon": {
+    "kind": "phone",
+    "from": "Family Chat",
+    "text": "41 new messages"
+   }
+  },
+  {
+   "line": "Hashtag what's your number is trending in a hundred and ninety countries.",
+   "scene": "card",
+   "heading": "#WhatsYourNumber",
+   "icon": {
+    "kind": "globe"
+   }
+  },
+  {
+   "line": "By seven thirty, you've figured out the rules.",
+   "scene": "card",
+   "heading": "The *rules*",
+   "icon": {
+    "kind": "number",
+    "text": "3|RULES"
+   }
+  },
+  {
+   "line": "Rule one. Everyone sees everyone's. You can't hide it. Hats don't work. You tried.",
+   "scene": "card",
+   "heading": "Rule *one*",
+   "icon": {
+    "kind": "text",
+    "text": "1"
+   }
+  },
+  {
+   "line": "Rule two. It's live. Buy a coffee, and you watch it drop.",
+   "scene": "card",
+   "heading": "Rule *two*",
+   "icon": {
+    "kind": "text",
+    "text": "2"
+   }
+  },
+  {
+   "line": "Rule three. Nobody knows why it happened. Or when it stops. Scientists are on the news. They look just as confused as you.",
+   "scene": "card",
+   "heading": "Rule *three*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "OFF"
+   }
+  },
+  {
+   "line": "Seven forty. The bus stop.",
+   "scene": "street",
+   "clock": "7:40 AM",
+   "cast": [
+    {
+     "who": "kid",
+     "x": 0.18,
+     "face": "happy",
+     "tag": "$12"
+    },
+    {
+     "who": "suitman",
+     "x": 0.4,
+     "face": "smirk",
+     "tag": "-$212,400"
+    },
+    {
+     "who": "grandma",
+     "x": 0.62,
+     "face": "smile",
+     "tag": "$4,800,000"
+    },
+    {
+     "who": "you",
+     "x": 0.85,
+     "facing": -1,
+     "face": "nervous",
+     "tag": "-$2,960"
+    }
+   ],
+   "mood": [
+    "playful",
+    0.4
+   ]
+  },
+  {
+   "line": "The man in the expensive suit, with the gold watch? Minus two hundred and twelve thousand.",
+   "scene": "street",
+   "closeup": {
+    "who": "suitman",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "-$212,400"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "suitman",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$212,400"
+   },
+   "bubbles": [
+    {
+     "who": "suitman",
+     "text": "Stop looking at me. It's a lease.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "The grandma next to him, cutting coupons out of the newspaper? Four point eight million.",
+   "scene": "street",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$4,800,000"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "grandma",
+    "x": 0.5,
+    "face": "happy",
+    "tag": "$4,800,000"
+   },
+   "bubbles": [
+    {
+     "who": "grandma",
+     "text": "A dollar saved is a dollar saved, sweetie.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And the kid has twelve dollars. He has never been prouder of anything in his life.",
+   "scene": "street",
+   "closeup": {
+    "who": "kid",
+    "x": 0.5,
+    "face": "joy",
+    "tag": "$12"
+   }
+  },
+  {
+   "line": "Nobody's number looks like what you'd guess.",
+   "scene": "card",
+   "heading": "Nothing *matches*",
+   "icon": {
+    "kind": "text",
+    "text": "?"
+   }
+  },
+  {
+   "line": "Eight ten. Coffee. Your barista, Jo. The one who draws a smiley face on your cup.",
+   "scene": "city",
+   "clock": "8:10 AM",
+   "cast": [
+    {
+     "who": "jo",
+     "x": 0.38,
+     "face": "happy",
+     "pose": "wave",
+     "tag": "$3,200,000"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "happy",
+     "tag": "-$2,960"
+    }
+   ]
+  },
+  {
+   "line": "Three point two million dollars.",
+   "scene": "city",
+   "closeup": {
+    "who": "jo",
+    "x": 0.5,
+    "face": "joy",
+    "tag": "$3,200,000"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "jo",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$3,200,000"
+   },
+   "bubbles": [
+    {
+     "who": "jo",
+     "text": "I sold an app when I was twenty two. I just like making coffee.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You pay for your coffee. Five dollars. And the whole line watches your number get worse.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,960",
+    "tag_to": "-$2,965",
+    "tag_at": 2.6
+   }
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "jo",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$3,200,000"
+   },
+   "bubbles": [
+    {
+     "who": "jo",
+     "text": "Put that away. This one's on me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Nine A.M. The office has gone very, very quiet.",
+   "scene": "office",
+   "clock": "9:00 AM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "surprised",
+     "tag": "$2,340"
+    },
+    {
+     "who": "dana",
+     "x": 0.42,
+     "face": "neutral",
+     "tag": "$18,900"
+    },
+    {
+     "who": "you",
+     "x": 0.64,
+     "face": "nervous",
+     "tag": "-$2,960"
+    },
+    {
+     "who": "boss",
+     "x": 0.86,
+     "facing": -1,
+     "face": "sad",
+     "tag": "-$61,000"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "surprised",
+    "tag": "$2,340"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Dude. Why is your number red?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Everyone's thinking it. Mike's the only one who says it.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "But nobody looks at you for long. Because Greg, your boss, the man who drives a convertible, is minus sixty one thousand.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "$18,900"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "I heard he gambles.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "By nine fifteen, there are three rumors. By nine thirty, there are eleven.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "11|RUMORS"
+   }
+  },
+  {
+   "line": "Greg locks himself in his office.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   }
+  },
+  {
+   "line": "At ten, Mike walks over to your desk. He doesn't say anything. He just holds up his phone.",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$2,340"
+   }
+  },
+  {
+   "line": "",
+   "scene": "warm",
+   "set": "office",
+   "icon": {
+    "kind": "phone",
+    "from": "Mike",
+    "text": "Sent you $500. Pay me back whenever. Or don't."
+   }
+  },
+  {
+   "line": "Five hundred dollars. From a guy with two thousand, three hundred and forty. You send it straight back.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$2,340"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "Worth a try. Whatever it is, man, I've got you.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And right now, you're doing the math on your own number. Who'd be surprised. Who'd be disappointed. Hold that thought.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "Twelve P.M. And the world has already changed.",
+   "scene": "city",
+   "clock": "12:00 PM",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "tag": "-$2,960"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "Restaurants seat people by their number.",
+   "scene": "card",
+   "heading": "Seated by *number*",
+   "icon": "crowd"
+  },
+  {
+   "line": "Landlords raise the rent on anyone in green.",
+   "scene": "card",
+   "heading": "Rent *goes up*",
+   "icon": "chart_up"
+  },
+  {
+   "line": "A man with forty million dollars can't walk ten steps without someone asking him for a loan.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "$40M|AND 300 NEW FRIENDS"
+   }
+  },
+  {
+   "line": "Dating apps add the number to every profile. By lunch, it's the only thing anyone looks at.",
+   "scene": "card",
+   "heading": "Swipe by *number*",
+   "icon": {
+    "kind": "heart"
+   }
+  },
+  {
+   "line": "And half the people you know have stopped spending money. Because now, everyone is watching.",
+   "scene": "card",
+   "heading": "Nobody *spends*",
+   "icon": "chart_down"
+  },
+  {
+   "line": "And if you think you'd be fine, ask yourself one question. Who would you not want seeing yours?",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "You meet Riley at your favorite restaurant. The host looks at your number.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "host",
+     "x": 0.36,
+     "face": "smirk",
+     "pose": "hips",
+     "tag": "$7,450"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "happy",
+     "tag": "-$2,960"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "host",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "$7,450"
+   },
+   "bubbles": [
+    {
+     "who": "host",
+     "text": "Sorry. We're fully booked.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "There are eleven empty tables behind him.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "So you eat on a bench outside. And Riley walks up.",
+   "scene": "street",
+   "clock": "12:30 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.3,
+     "face": "smile",
+     "pose": "wave",
+     "from_x": 0.05,
+     "tag": "?"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "nervous",
+     "tag": "-$2,960"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "Three years together. You've never once talked about money.",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "?"
+   }
+  },
+  {
+   "line": "One point four million dollars.",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "?",
+    "tag_to": "$1,400,000",
+    "tag_at": 0.3
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.2,
+     "stinger",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "Riley. Who splits every bill. Who drives a fourteen year old car. Who told you she was saving for a couch.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "$1.4M|RILEY"
+   }
+  },
+  {
+   "line": "She has never said a word.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "-$2,960"
+   },
+   "camera": "punch"
+  },
+  {
+   "line": "And she's staring at your number the same way you're staring at hers.",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "$1,400,000"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "$1,400,000"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Is there something you're not telling me?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "$1,400,000"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Since when are you in debt? Is it gambling? Is it a loan? Is it someone else?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "There is. A ring. In your pocket. That you can't tell her about for ten more hours.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,960"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "No. Is there something you're not telling me?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$1,400,000"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "I have to get back to work.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "She's never left lunch early. Not once.",
+   "scene": "paper",
+   "title": "She *left*.",
+   "hide_title": true
+  },
+  {
+   "line": "And now you're the one wondering. What else hasn't she told you? Where did a nurse get a million dollars?",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "Is there someone else? Has she been planning to leave?",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared",
+    "tag": "-$2,960"
+   },
+   "camera": "push"
+  },
+  {
+   "line": "One P.M. You walk it off in the park. There's a man on the bench in a torn coat, with a cardboard sign.",
+   "scene": "street",
+   "clock": "1:00 PM",
+   "cast": [
+    {
+     "who": "walt",
+     "x": 0.4,
+     "face": "neutral",
+     "pose": "sit",
+     "tag": "$9,400,000"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "sad",
+     "from_x": 0.95,
+     "tag": "-$2,960"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.35
+   ]
+  },
+  {
+   "line": "His sign says, spare change. His number says nine point four million.",
+   "scene": "street",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$9,400,000"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Richer than everyone in your office. Combined. Times ten.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "$9.4M|ON A PARK BENCH"
+   }
+  },
+  {
+   "line": "Everyone walks past him. Why would they stop?",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused",
+    "tag": "-$2,960"
+   }
+  },
+  {
+   "line": "You give him five dollars anyway. You don't really know why.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "-$2,960",
+    "tag_to": "-$2,965",
+    "tag_at": 2.4
+   }
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "joy",
+    "tag": "$9,400,000"
+   },
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "Huh. You're the first person today who looked at me, not above me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$9,400,000"
+   },
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "Come back tonight, kid. I'll tell you why I sit here.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "paper",
+   "title": "Why does a millionaire *beg*?",
+   "hide_title": true
+  },
+  {
+   "line": "Three P.M. Greg finally opens his door. And he calls you in.",
+   "scene": "office",
+   "clock": "3:00 PM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.34,
+     "face": "sad",
+     "tag": "-$61,000"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "nervous",
+     "from_x": 0.95,
+     "tag": "-$2,965"
+    }
+   ],
+   "mood": [
+    "sad",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Six months ago we lost our biggest client. I didn't tell anyone.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "I've been paying your salaries out of my own savings.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "confused",
+    "tag": "-$2,965"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Why didn't you tell anyone?",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Because the moment you knew, you'd all start looking for new jobs. And I'd deserve it.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Sixty one thousand dollars. On all of you. The man everyone said was gambling.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "-$61,000|SPENT ON YOU"
+   }
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "-$61,000"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Next month, there's nothing left.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And then you remember a number. Three point two million. And a smiley face on a coffee cup.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking",
+    "tag": "-$2,965"
+   },
+   "mood": [
+    "hopeful",
+    0.4
+   ]
+  },
+  {
+   "line": "Five P.M. Jo walks into your office, still wearing her apron.",
+   "scene": "office",
+   "clock": "5:00 PM",
+   "cast": [
+    {
+     "who": "jo",
+     "x": 0.3,
+     "face": "smirk",
+     "from_x": 0.05,
+     "tag": "$3,200,000"
+    },
+    {
+     "who": "boss",
+     "x": 0.56,
+     "face": "nervous",
+     "tag": "-$61,000"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "smile",
+     "tag": "-$2,965"
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "jo",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "$3,200,000"
+   },
+   "bubbles": [
+    {
+     "who": "jo",
+     "text": "So. Pitch me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "Greg pitches for forty minutes. Jo asks four questions.",
+   "scene": "card",
+   "heading": "*Forty* minutes",
+   "icon": "gears"
+  },
+  {
+   "line": "And right there in the room, her number drops by half a million dollars.",
+   "scene": "office",
+   "closeup": {
+    "who": "jo",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$3,200,000",
+    "tag_to": "$2,700,000",
+    "tag_at": 2.4
+   }
+  },
+  {
+   "line": "And Greg's turns green.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "joy",
+    "tag": "-$61,000",
+    "tag_to": "$439,000",
+    "tag_at": 0.6
+   },
+   "sfx": [
+    [
+     0.6,
+     "cheer",
+     -14
+    ]
+   ],
+   "mood": [
+    "triumph",
+    0.4
+   ]
+  },
+  {
+   "line": "The whole office watches it happen. Nobody says the word gambling again.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "$2,340"
+    },
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "$18,900"
+    },
+    {
+     "who": "boss",
+     "x": 0.6,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "$439,000"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "-$2,965"
+    }
+   ]
+  },
+  {
+   "line": "Six P.M. Your phone buzzes. Riley.",
+   "scene": "warm",
+   "set": "city",
+   "icon": {
+    "kind": "phone",
+    "from": "Riley",
+    "text": "We need to talk tonight. Don't be late."
+   },
+   "clock": "6:00 PM",
+   "mood": [
+    "tension",
+    0.4
+   ]
+  },
+  {
+   "line": "We need to talk. The four scariest words in the English language.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "-$2,965"
+   }
+  },
+  {
+   "line": "You check your pocket. The ring is still there. Your number is still red. And you have no idea what she's going to say.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,965"
+   }
+  },
+  {
+   "line": "Eight P.M. You go back to the park. Walt's still on the bench.",
+   "scene": "city",
+   "set": "cityNight",
+   "clock": "8:00 PM",
+   "cast": [
+    {
+     "who": "walt",
+     "x": 0.4,
+     "face": "smile",
+     "pose": "sit",
+     "tag": "$9,400,000"
+    },
+    {
+     "who": "you",
+     "x": 0.68,
+     "facing": -1,
+     "face": "neutral",
+     "tag": "-$2,965"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$9,400,000"
+   },
+   "set": "cityNight",
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "Twenty years ago, I got rich. Overnight.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "$9,400,000"
+   },
+   "set": "cityNight",
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "And I watched everyone I loved start looking at my money instead of me.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$9,400,000"
+   },
+   "set": "cityNight",
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "Out here, people are honest with me. Even if they're honest that I'm nobody.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "smirk",
+    "tag": "$9,400,000"
+   },
+   "set": "cityNight",
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "You gave me five dollars when you had less than nothing. That tells me more than any number.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "walt",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$9,400,000"
+   },
+   "set": "cityNight",
+   "bubbles": [
+    {
+     "who": "walt",
+     "text": "Whoever you're worried about, kid? Ask them why they hid it. Not how much.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And you finally understand why someone would hide a number.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "thinking",
+    "tag": "-$2,965"
+   },
+   "set": "cityNight"
+  },
+  {
+   "line": "Riley.",
+   "scene": "paper",
+   "title": "*Riley*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "You run home.",
+   "scene": "city",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "from_x": -0.2,
+     "face": "determined",
+     "tag": "-$2,965"
+    }
+   ],
+   "mood": [
+    "action",
+    0.4
+   ],
+   "sfx": [
+    [
+     0.1,
+     "footstep",
+     -10
+    ],
+    [
+     0.4,
+     "footstep",
+     -10
+    ],
+    [
+     0.7,
+     "footstep",
+     -10
+    ]
+   ]
+  },
+  {
+   "line": "Eleven P.M. Riley's waiting on the couch. Her number's still there. So is yours.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "clock": "11:00 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.38,
+     "face": "worried",
+     "tag": "$1,400,000"
+    },
+    {
+     "who": "you",
+     "x": 0.64,
+     "facing": -1,
+     "face": "nervous",
+     "from_x": 0.95,
+     "tag": "-$2,965"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Your number is red. Are you in trouble? Just tell me the truth.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "You'd planned it all. The dinner. The candles. The speech. None of that happened.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "nervous",
+    "tag": "-$2,965"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "And you realize, if she's going to leave tonight, she should at least leave knowing the truth.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "worried",
+    "tag": "-$2,965"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "So you just take it out of your pocket.",
+   "scene": "card",
+   "heading": "The *ring*",
+   "icon": {
+    "kind": "ring"
+   }
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "That's why your number is red?",
+     "speak": true
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "-$2,965"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "It cost everything I had. And three thousand I didn't.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And Riley starts crying. Not the way you'd hoped.",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "cry",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "mood": [
+    "sad",
+    0.35
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "My grandma left me that money. Two years before I met you.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "The last guy I dated found out. After that, every conversation was about it.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "neutral",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "So I promised myself. I'd only marry someone who didn't know.",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "line": "And today, of all days, the whole world found out.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "surprised",
+    "tag": "-$2,965"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "But you didn't know. You spent everything on a girl you thought was saving for a couch.",
+     "speak": true
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.4
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "joy",
+    "tag": "$1,400,000"
+   },
+   "set": "bedroomNight",
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Yes. Obviously, yes.",
+     "speak": true
+    }
+   ],
+   "mood": [
+    "triumph",
+    0.45
+   ]
+  },
+  {
+   "line": "",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "$1,400,000"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer",
+     "tag": "-$2,965"
+    }
+   ],
+   "sfx": [
+    [
+     0.0,
+     "cheer",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "The happiest red number in the world.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy",
+    "tag": "-$2,965"
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Across town, Greg is still staring at his green number, like it might disappear.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.5,
+     "face": "joy",
+     "tag": "$439,000"
+    }
+   ]
+  },
+  {
+   "line": "Walt is still on his bench. With your five dollars folded in his pocket.",
+   "scene": "city",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "walt",
+     "x": 0.5,
+     "face": "smile",
+     "pose": "sit",
+     "tag": "$9,400,000"
+    }
+   ]
+  },
+  {
+   "line": "And tomorrow, Jo will draw a smiley face on a stranger's cup. Whatever number is floating over their head.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "jo",
+     "x": 0.5,
+     "face": "happy",
+     "pose": "wave",
+     "tag": "$2,700,000"
+    }
+   ]
+  },
+  {
+   "line": "Midnight.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "12:00|AM"
+   },
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -12
+    ]
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ]
+  },
+  {
+   "line": "And every number disappears. Just like that.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "happy",
+     "tag": null
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "happy",
+     "tag": null
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "shimmer",
+     -12
+    ]
+   ]
+  },
+  {
+   "line": "You laugh. Riley laughs. It's over.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile",
+    "tag": null
+   },
+   "set": "bedroomNight"
+  },
+  {
+   "line": "Then a new number fades in above your head.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "shocked",
+    "tag": "?",
+    "tag_to": "18,262",
+    "tag_at": 1.4
+   },
+   "set": "bedroomNight",
+   "camera": "punch",
+   "mood": [
+    "dark",
+    0.5
+   ],
+   "sfx": [
+    [
+     1.3,
+     "glitch",
+     -8
+    ]
+   ]
+  },
+  {
+   "line": "It's not money. There's no dollar sign. And it's going down.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "18,262|AND FALLING"
+   },
+   "alarm": true
+  },
+  {
+   "line": "Riley's is smaller than yours. Much smaller.",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile",
+    "tag": "9,140"
+   },
+   "set": "bedroomNight",
+   "camera": "push",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -6
+    ]
+   ]
+  },
+  {
+   "line": "She hasn't noticed hers yet. She's still looking at the ring.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "scared",
+    "tag": "18,261"
+   },
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "line": "Your phone lights up. Mike.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Mike",
+    "text": "Dude. Is everyone's number going DOWN?"
+   }
+  },
+  {
+   "line": "So what is it counting down to?",
+   "scene": "paper",
+   "title": "What's it *counting*?",
+   "hide_title": true,
+   "glitch": true
+  },
+  {
+   "line": "What number would you want to see above your own head? Tell me in the comments.",
+   "scene": "paper",
+   "title": "Your *number*?",
+   "hide_title": true,
+   "mood": [
+    "tension",
+    0.35
+   ]
+  },
+  {
+   "line": "And subscribe. Because next time, we find out what it's counting.",
+   "scene": "paper",
+   "end": {
+    "title": "Counting *down*?"
+   }
+  }
+ ]
+}
