@@ -24,20 +24,29 @@ function hurt(g, r) {
   g.strokeStyle = W; g.lineWidth = r * 0.08; g.beginPath(); g.arc(0, r * 0.58, r * 0.2, Math.PI + 0.5, Math.PI * 2 - 0.5); g.stroke();
   drop(g, -r * 0.4, r * 0.25, r * 0.09);
 }
-// ---------- 1: "Sure!" — your mouth agrees, your face screams, your hand gives Dave your keys
+// ---------- 1: Dave: "Give me your car keys." You: "SURE!" — your face screams, your hand obeys
+function hand(g, x, y, ang, open) {
+  g.save(); g.translate(x, y); g.rotate(ang);
+  if (open) { rr(g, -58, -40, 116, 80, 36); g.fillStyle = RIM; g.fill(); rr(g, -52, -34, 104, 68, 30); g.fillStyle = INK; g.fill(); for (const dx of [-36, -12, 12, 36]) { rr(g, dx - 12, -86, 24, 60, 12); g.fillStyle = RIM; g.fill(); rr(g, dx - 9, -83, 18, 56, 9); g.fillStyle = INK; g.fill(); } }
+  else { circle(g, 0, 0, 58, RIM); circle(g, 0, 0, 52, INK); for (const dy of [-30, -4, 22]) { circle(g, 44, dy, 20, RIM); circle(g, 44, dy, 16, INK); } }
+  g.restore();
+}
 registerShot('t1', { draw(g) {
-  sunburst(g, E.W * 0.55, E.H * 0.5, ['#fffbe8', '#ffd98a', '#f08a2c']);
-  // Dave, grinning, hand out
-  bigFace(g, 1650, 720, 250, { outfit: outfit('dave'), expr: 'joy', look: [-0.6, 0.1], rimColor: RIM, rimSide: -1 });
-  seg(g, [[1480, 1080], [1300, 650]], 60, RIM); seg(g, [[1480, 1080], [1300, 650]], 48, INK); circle(g, 1295, 640, 50, RIM); circle(g, 1295, 640, 44, INK);
-  // your arm, giving the keys
-  seg(g, [[640, 1080], [1080, 600]], 66, RIM); seg(g, [[640, 1080], [1080, 600]], 54, INK);
-  glow(g, 1150, 600, 260, GOLD, 0.8);
-  keys(g, 1170, 520, 2.1, 0.3);
-  circle(g, 1085, 600, 54, RIM); circle(g, 1085, 600, 48, INK);
+  sunburst(g, E.W * 0.6, E.H * 0.5, ['#fffbe8', '#ffd98a', '#f08a2c']);
+  // Dave: grinning, palm open under the keys
+  bigFace(g, 1640, 760, 260, { outfit: outfit('dave'), expr: 'joy', look: [-0.6, 0.1], rimColor: RIM, rimSide: -1 });
+
+  // your arm: shaking, fighting it
+  seg(g, [[640, 1090], [1060, 560]], 68, RIM); seg(g, [[640, 1090], [1060, 560]], 56, INK);
+  for (const k of [0, 1]) { g.strokeStyle = 'rgba(255,255,255,.95)'; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.arc(860, 830, 150 + k * 40, -2.4, -1.9); g.stroke(); g.beginPath(); g.arc(860, 830, 150 + k * 40, 0.75, 1.2); g.stroke(); }
+  glow(g, 1150, 600, 300, GOLD, 0.85);
+  keys(g, 1140, 570, 2.3, 0.15);
+  hand(g, 1070, 560, -0.9, false);
+  seg(g, [[1500, 1100], [1230, 985]], 60, RIM); seg(g, [[1500, 1100], [1230, 985]], 48, INK);
+  hand(g, 1180, 975, -1.35, true);
   head(g, 380, 640, 320, panic, { look: [0.8, -0.1], tilt: 0.05 });
-  bubble(g, 430, 50, ['"SURE!"'], 120, [560, 340, 0.25]);
-  words(g, 'MY HAND?!', 1530, 150, 125, RED);
+  bubble(g, 1210, 50, ['"Give me your', 'car keys."'], 76, [1560, 470, 0.55]);
+  bubble(g, 330, 40, ['"SURE!"'], 120, [500, 330, 0.3]);
 } });
 
 // ---------- 2: "Will you stay?" — Riley in the doorway, your legs walk you out anyway
