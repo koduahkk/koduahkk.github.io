@@ -5,7 +5,7 @@
 - **Always render at 1080p** (`--resolution 1080p`).
 - **Always light mode**: plugin style `daylight` (engine/styles.js), `bars: none`, paper title cards and the light sets in `projects/who-hates-you/scenes/sets/places.js`. No dark cinematic grade unless asked.
 - **Always generate background music and sound effects** when a video needs them: `music` sections, per-shot `sfx` and `amb` in `story/shots.json`, then `python3 audio/mix.py`.
-- Write scripts with the `viral-video-loops` skill and storyboards/voices with `stick-story-video`. Bridge them into the plugin as that skill's *Standing rules* describe (`make_video.py --export` → `new_project.py` → `build_shots.py`).
+- Write scripts with the `domino-script` skill (every sentence causes the next; no rewinds, seeds or rule cards after 0:20). `viral-video-loops` is only for short-form hooks. Storyboards/voices with `stick-story-video`. Bridge them into the plugin as that skill's *Standing rules* describe (`make_video.py --export` → `new_project.py` → `build_shots.py`).
 - **Voices (ElevenLabs)**: narrator Alice `Xb7hH8MSUJpSbSDYk0k2`, male characters Liam `TX3LPaxmHKxFdv7VOQHJ`, female characters Jessica `cgSgspJ2msm6clMCkdW9`. Free plan: built-in voices only. The key is a proxy-injected network secret, so use `ELEVENLABS_API_KEY=proxy-injected`.
 - In this cloud container, run `export PW_CHROMIUM=/opt/pw-browsers/chromium` before `node render.mjs`.
 - Don't commit `node_modules/` or `build/`. Commit the final MP4 from `out/`.
