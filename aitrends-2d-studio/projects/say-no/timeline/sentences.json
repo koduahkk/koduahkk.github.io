@@ -1,0 +1,680 @@
+[
+ {
+  "i": 0,
+  "start": 0.05,
+  "end": 3.542,
+  "text": "Monday, 8 AM. Your neighbour Dave knocks on your door."
+ },
+ {
+  "i": 1,
+  "start": 4.142,
+  "end": 5.351,
+  "text": "Hey. Can I borrow your car?"
+ },
+ {
+  "i": 2,
+  "start": 5.801,
+  "end": 8.675,
+  "text": "You open your mouth to say no. It says something else."
+ },
+ {
+  "i": 3,
+  "start": 9.275,
+  "end": 9.615,
+  "text": "Sure."
+ },
+ {
+  "i": 4,
+  "start": 10.575,
+  "end": 15.403,
+  "text": "Your hand gives him the keys. You watch it happen, like it's someone else's hand."
+ },
+ {
+  "i": 5,
+  "start": 16.203,
+  "end": 19.519,
+  "text": "Starting this morning, nobody on Earth can say no."
+ },
+ {
+  "i": 6,
+  "start": 20.319,
+  "end": 26.571,
+  "text": "Not the word. Not a head shake. Not walking away. Ask anyone for anything, and their body does it."
+ },
+ {
+  "i": 7,
+  "start": 27.371,
+  "end": 29.11,
+  "text": "For the next twenty-four hours."
+ },
+ {
+  "i": 8,
+  "start": 29.91,
+  "end": 33.712,
+  "text": "At first, it's funny. A kid asks the ice cream man for a free cone."
+ },
+ {
+  "i": 9,
+  "start": 34.162,
+  "end": 38.006,
+  "text": "So does every kid on the street. By 8:20, the truck is empty."
+ },
+ {
+  "i": 10,
+  "start": 38.806,
+  "end": 45.013,
+  "text": "But by 9, a bank is empty too. A man walks in and asks for all the money. The teller can't say no."
+ },
+ {
+  "i": 11,
+  "start": 45.813,
+  "end": 55.059,
+  "text": "Traffic stops working next. Every driver asks to cut in. Every other driver lets them. By 8:45, the main bridge is a parking lot."
+ },
+ {
+  "i": 12,
+  "start": 55.509,
+  "end": 60.119,
+  "text": "The police catch him in ten minutes. He asks them to let him go. They hold the door."
+ },
+ {
+  "i": 13,
+  "start": 60.919,
+  "end": 64.061,
+  "text": "Because the whole world runs on one tiny word."
+ },
+ {
+  "i": 14,
+  "start": 64.661,
+  "end": 66.042,
+  "text": "No, you can't have a raise."
+ },
+ {
+  "i": 15,
+  "start": 66.642,
+  "end": 67.624,
+  "text": "Sorry, we're closed."
+ },
+ {
+  "i": 16,
+  "start": 68.224,
+  "end": 69.696,
+  "text": "No. You're not on the list."
+ },
+ {
+  "i": 17,
+  "start": 70.496,
+  "end": 75.244,
+  "text": "Take that word away, and people don't just get generous. They get robbed."
+ },
+ {
+  "i": 18,
+  "start": 76.044,
+  "end": 78.247,
+  "text": "You need your car. So you call Dave."
+ },
+ {
+  "i": 19,
+  "start": 78.847,
+  "end": 79.74,
+  "text": "Can you bring it back?"
+ },
+ {
+  "i": 20,
+  "start": 80.19,
+  "end": 85.877,
+  "text": "He can't say no. He's already turning around. But at a red light, a teenager knocks on his window."
+ },
+ {
+  "i": 21,
+  "start": 86.477,
+  "end": 87.328,
+  "text": "Can I have your car?"
+ },
+ {
+  "i": 22,
+  "start": 88.128,
+  "end": 95.723,
+  "text": "Dave gets out. The teenager drives off. At a gas station, a woman asks the teenager for it. Then a man asks her."
+ },
+ {
+  "i": 23,
+  "start": 96.523,
+  "end": 101.637,
+  "text": "By 9:30, your car has had five drivers. The last one is on the highway to Ohio."
+ },
+ {
+  "i": 24,
+  "start": 102.087,
+  "end": 105.278,
+  "text": "So you take the bus. Usually, the driver ignores everyone."
+ },
+ {
+  "i": 25,
+  "start": 106.078,
+  "end": 110.739,
+  "text": "Today, every passenger asks for a different stop. He says yes to all of them."
+ },
+ {
+  "i": 26,
+  "start": 111.189,
+  "end": 115.465,
+  "text": "The bus drives in circles for an hour. You walk the last two miles."
+ },
+ {
+  "i": 27,
+  "start": 116.265,
+  "end": 122.715,
+  "text": "By ten, someone asks a prison guard to open the doors. By eleven, every prison in the country is empty."
+ },
+ {
+  "i": 28,
+  "start": 123.515,
+  "end": 130.907,
+  "text": "Airports are worse. A passenger asks the pilot to go to Hawaii. So the flight to Chicago lands in Honolulu."
+ },
+ {
+  "i": 29,
+  "start": 131.707,
+  "end": 134.746,
+  "text": "Then it takes off again, because someone else asked for Paris."
+ },
+ {
+  "i": 30,
+  "start": 135.546,
+  "end": 140.547,
+  "text": "Restaurants close by half past ten. Every customer asks for their meal on the house."
+ },
+ {
+  "i": 31,
+  "start": 141.347,
+  "end": 146.946,
+  "text": "Eleven AM. You walk into work, three hours late. Greg is waiting at your desk."
+ },
+ {
+  "i": 32,
+  "start": 147.546,
+  "end": 148.15,
+  "text": "Where were you?"
+ },
+ {
+  "i": 33,
+  "start": 148.846,
+  "end": 152.091,
+  "text": "Usually, you'd apologise. Today, you get an idea."
+ },
+ {
+  "i": 34,
+  "start": 152.691,
+  "end": 154.096,
+  "text": "Greg… can I have a raise?"
+ },
+ {
+  "i": 35,
+  "start": 154.546,
+  "end": 157.111,
+  "text": "Greg's face fights it. His mouth loses."
+ },
+ {
+  "i": 36,
+  "start": 157.711,
+  "end": 158.769,
+  "text": "Yes. Double."
+ },
+ {
+  "i": 37,
+  "start": 159.219,
+  "end": 164.562,
+  "text": "Mike heard that. Mike asks for triple. Then the whole office lines up at Greg's desk."
+ },
+ {
+  "i": 38,
+  "start": 165.012,
+  "end": 170.088,
+  "text": "Then Dana from accounting walks past the line and asks the only question that matters."
+ },
+ {
+  "i": 39,
+  "start": 170.688,
+  "end": 171.929,
+  "text": "Greg, can I have the company?"
+ },
+ {
+  "i": 40,
+  "start": 172.729,
+  "end": 174.261,
+  "text": "He signs it over on a napkin."
+ },
+ {
+  "i": 41,
+  "start": 174.711,
+  "end": 175.909,
+  "text": "Greg runs after her."
+ },
+ {
+  "i": 42,
+  "start": 176.509,
+  "end": 177.287,
+  "text": "Can I have it back?"
+ },
+ {
+  "i": 43,
+  "start": 177.809,
+  "end": 185.767,
+  "text": "She can't say no either. She hands him the napkin. So she asks for it again. He hands it back. Four times."
+ },
+ {
+  "i": 44,
+  "start": 186.217,
+  "end": 187.499,
+  "text": "Then Dana gets smart."
+ },
+ {
+  "i": 45,
+  "start": 188.099,
+  "end": 190.376,
+  "text": "Greg, can you never ask me for anything again?"
+ },
+ {
+  "i": 46,
+  "start": 190.976,
+  "end": 191.787,
+  "text": "…Yes."
+ },
+ {
+  "i": 47,
+  "start": 192.626,
+  "end": 193.772,
+  "text": "And that's the end of Greg."
+ },
+ {
+  "i": 48,
+  "start": 194.222,
+  "end": 199.532,
+  "text": "Dana climbs onto a desk. She's the boss now. And she's figured it out faster than anyone."
+ },
+ {
+  "i": 49,
+  "start": 200.132,
+  "end": 201.573,
+  "text": "Can everyone give their raises back?"
+ },
+ {
+  "i": 50,
+  "start": 202.023,
+  "end": 204.326,
+  "text": "Forty people say yes. Including you."
+ },
+ {
+  "i": 51,
+  "start": 204.926,
+  "end": 209.837,
+  "text": "And can you all work every night this week? Starting tonight. Nine o'clock."
+ },
+ {
+  "i": 52,
+  "start": 210.287,
+  "end": 212.22,
+  "text": "Forty people say yes again."
+ },
+ {
+  "i": 53,
+  "start": 213.02,
+  "end": 220.467,
+  "text": "By noon, Greg is sweeping the floor. Dana has his office. And your nights belong to the woman who used to borrow your stapler."
+ },
+ {
+  "i": 54,
+  "start": 221.267,
+  "end": 226.678,
+  "text": "One PM. The whole office is watching the news. That's how the world finds out it works through a screen."
+ },
+ {
+  "i": 55,
+  "start": 227.128,
+  "end": 229.451,
+  "text": "A man on Channel 9 leans into the camera."
+ },
+ {
+  "i": 56,
+  "start": 230.051,
+  "end": 231.832,
+  "text": "If you can hear me, send me one dollar."
+ },
+ {
+  "i": 57,
+  "start": 232.632,
+  "end": 238.034,
+  "text": "Forty million phones open at once. Including yours. By 1:05, he's a billionaire."
+ },
+ {
+  "i": 58,
+  "start": 238.834,
+  "end": 245.574,
+  "text": "A pizza chain sees it and asks everyone watching to order a large. By two, the country is out of cheese."
+ },
+ {
+  "i": 59,
+  "start": 246.374,
+  "end": 254.295,
+  "text": "Then every channel wants a piece. Buy this. Vote for me. Quit your job. People who were watching cartoons are selling their houses."
+ },
+ {
+  "i": 60,
+  "start": 255.095,
+  "end": 258.517,
+  "text": "So at three, the President goes on air. One sentence."
+ },
+ {
+  "i": 61,
+  "start": 259.117,
+  "end": 261.983,
+  "text": "Please turn off your TV, and don't turn it back on until tomorrow."
+ },
+ {
+  "i": 62,
+  "start": 262.783,
+  "end": 267.84,
+  "text": "Three hundred million screens go black. It's the best request anyone makes all day."
+ },
+ {
+  "i": 63,
+  "start": 268.64,
+  "end": 272.168,
+  "text": "It also means nobody can warn anyone about what happens next."
+ },
+ {
+  "i": 64,
+  "start": 272.968,
+  "end": 277.117,
+  "text": "Four PM. Mike runs back into the office. He's pale."
+ },
+ {
+  "i": 65,
+  "start": 277.717,
+  "end": 280.817,
+  "text": "A guy on the street asked for my wallet. Then my house keys."
+ },
+ {
+  "i": 66,
+  "start": 281.267,
+  "end": 285.975,
+  "text": "So you go with him to get them back. You find the guy two blocks away, in a long coat."
+ },
+ {
+  "i": 67,
+  "start": 286.425,
+  "end": 288.796,
+  "text": "You open your mouth to ask. He's faster."
+ },
+ {
+  "i": 68,
+  "start": 289.396,
+  "end": 290.701,
+  "text": "Can I have your wallet too?"
+ },
+ {
+  "i": 69,
+  "start": 291.151,
+  "end": 296.104,
+  "text": "Your hand is already holding it out. That's when you learn the most important rule of the day."
+ },
+ {
+  "i": 70,
+  "start": 296.904,
+  "end": 298.24,
+  "text": "Whoever asks first, wins."
+ },
+ {
+  "i": 71,
+  "start": 299.04,
+  "end": 303.573,
+  "text": "By five, the whole city knows it. Strangers shout requests across the street."
+ },
+ {
+  "i": 72,
+  "start": 304.023,
+  "end": 308.248,
+  "text": "People walk with their hands over their mouths. Nobody makes eye contact."
+ },
+ {
+  "i": 73,
+  "start": 308.698,
+  "end": 315.311,
+  "text": "Then Mike shoves his earbuds in and turns the music all the way up. Because if you can't hear the question, it can't touch you."
+ },
+ {
+  "i": 74,
+  "start": 316.111,
+  "end": 323.388,
+  "text": "It works. By six, everyone in the city has music blasting in their ears. It's the quietest rush hour in history."
+ },
+ {
+  "i": 75,
+  "start": 323.838,
+  "end": 330.505,
+  "text": "Which gives you an idea. You find the stranger again. He's got earbuds in too. You walk up behind him and pull one out."
+ },
+ {
+  "i": 76,
+  "start": 331.105,
+  "end": 332.296,
+  "text": "Can we have everything back?"
+ },
+ {
+  "i": 77,
+  "start": 332.746,
+  "end": 339.095,
+  "text": "He empties his pockets onto the sidewalk. Mike's wallet. Mike's keys. Yours. And forty other wallets."
+ },
+ {
+  "i": 78,
+  "start": 339.545,
+  "end": 343.236,
+  "text": "Mike runs home with his keys. Ten minutes later, he calls you."
+ },
+ {
+  "i": 79,
+  "start": 343.836,
+  "end": 345.415,
+  "text": "There's a family in my living room."
+ },
+ {
+  "i": 80,
+  "start": 346.215,
+  "end": 351.767,
+  "text": "At noon, they knocked and asked to move in. His roommate said yes. They've already painted the kitchen."
+ },
+ {
+  "i": 81,
+  "start": 352.217,
+  "end": 357.129,
+  "text": "You walk home with your music up and your wallet back. For the first time all day, you're winning."
+ },
+ {
+  "i": 82,
+  "start": 357.929,
+  "end": 362.439,
+  "text": "Eight PM. Twelve hours left. The banks are empty. The prisons are empty."
+ },
+ {
+  "i": 83,
+  "start": 362.889,
+  "end": 369.4,
+  "text": "And the billionaire from Channel 9 is broke again. Because at seven, someone knocked on his door and asked for the money back."
+ },
+ {
+  "i": 84,
+  "start": 370.2,
+  "end": 378.909,
+  "text": "So people start asking for the big things. A man on a rooftop asks the whole street for their shoes. A woman asks her ex to take her back."
+ },
+ {
+  "i": 85,
+  "start": 379.709,
+  "end": 382.351,
+  "text": "By nine, someone has asked the mayor for the city."
+ },
+ {
+  "i": 86,
+  "start": 383.151,
+  "end": 385.101,
+  "text": "He signs it over. On a napkin."
+ },
+ {
+  "i": 87,
+  "start": 385.901,
+  "end": 391.189,
+  "text": "You get home. Earbuds in. Door locked. At least here, nobody can ask you for anything."
+ },
+ {
+  "i": 88,
+  "start": 391.639,
+  "end": 393.839,
+  "text": "Riley gently takes one earbud out."
+ },
+ {
+  "i": 89,
+  "start": 394.289,
+  "end": 399.389,
+  "text": "Usually, Riley lets things go. Today, she has five years of questions saved up."
+ },
+ {
+  "i": 90,
+  "start": 399.989,
+  "end": 401.333,
+  "text": "Will you come to my sister's wedding?"
+ },
+ {
+  "i": 91,
+  "start": 401.783,
+  "end": 404.143,
+  "text": "You've said no for six months. Not tonight."
+ },
+ {
+  "i": 92,
+  "start": 404.743,
+  "end": 405.13,
+  "text": "Yes."
+ },
+ {
+  "i": 93,
+  "start": 406.043,
+  "end": 408.457,
+  "text": "She smiles. So she tries a bigger one."
+ },
+ {
+  "i": 94,
+  "start": 409.057,
+  "end": 411.329,
+  "text": "Will you stop working weekends? For us?"
+ },
+ {
+  "i": 95,
+  "start": 411.929,
+  "end": 412.396,
+  "text": "Yes."
+ },
+ {
+  "i": 96,
+  "start": 413.229,
+  "end": 416.689,
+  "text": "And for one second, it's the best night of your relationship."
+ },
+ {
+  "i": 97,
+  "start": 417.489,
+  "end": 422.366,
+  "text": "Then the clock hits nine. Your legs stand up on their own. Your hand grabs your coat."
+ },
+ {
+  "i": 98,
+  "start": 422.966,
+  "end": 424.321,
+  "text": "Where are you going? Will you stay?"
+ },
+ {
+  "i": 99,
+  "start": 424.771,
+  "end": 429.849,
+  "text": "Your body stops in the doorway. Two requests. One body. But Dana asked first."
+ },
+ {
+  "i": 100,
+  "start": 430.299,
+  "end": 435.157,
+  "text": "Your legs carry you out the door. Riley watches you choose your boss over her. Again."
+ },
+ {
+  "i": 101,
+  "start": 435.607,
+  "end": 446.723,
+  "text": "You work all night. At midnight, Dana asks for coffee. At two, a report. At four, she asks you to re-file the whole archive by hand. You say yes every time."
+ },
+ {
+  "i": 102,
+  "start": 447.523,
+  "end": 449.105,
+  "text": "And at 8 AM, it ends."
+ },
+ {
+  "i": 103,
+  "start": 449.905,
+  "end": 456.148,
+  "text": "All over the city, people try the word they've missed for a whole day. The bank teller. The police. Dave."
+ },
+ {
+  "i": 104,
+  "start": 456.748,
+  "end": 457.09,
+  "text": "No."
+ },
+ {
+  "i": 105,
+  "start": 458.198,
+  "end": 458.562,
+  "text": "No!"
+ },
+ {
+  "i": 106,
+  "start": 459.648,
+  "end": 460.672,
+  "text": "Absolutely not."
+ },
+ {
+  "i": 107,
+  "start": 461.122,
+  "end": 470.43,
+  "text": "You can say no again. So you run home. Riley's at the kitchen table, still in yesterday's clothes. She doesn't ask you anything. She's done asking."
+ },
+ {
+  "i": 108,
+  "start": 470.88,
+  "end": 472.449,
+  "text": "Your phone buzzes. Dana."
+ },
+ {
+  "i": 109,
+  "start": 473.049,
+  "end": 474.049,
+  "text": "Can you stay late tonight?"
+ },
+ {
+  "i": 110,
+  "start": 474.499,
+  "end": 477.625,
+  "text": "Riley looks up. Nothing's stopping you now. One word."
+ },
+ {
+  "i": 111,
+  "start": 478.075,
+  "end": 479.026,
+  "text": "You say yes."
+ },
+ {
+  "i": 112,
+  "start": 479.875,
+  "end": 484.587,
+  "text": "Who's the one person you can't say no to? Tell me in the comments. And subscribe."
+ }
+]

@@ -1,0 +1,4529 @@
+{
+ "title": "What If Nobody Could Say No for 24 Hours?",
+ "duration": 486.237,
+ "shots": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 3.942,
+   "line": "Monday, 8 AM. Your neighbour Dave knocks on your door.",
+   "scene": "wide \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    },
+    {
+     "at": 0.3,
+     "name": "knock",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 0,
+    "clock": "8:00 AM",
+    "cast": [
+     {
+      "who": "dave",
+      "x": 0.32,
+      "face": "happy",
+      "pose": "wave",
+      "expr": "happy"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "sleepy",
+      "expr": "sleepy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s002",
+   "start": 3.942,
+   "end": 5.751,
+   "line": "(Hey. Can I borrow your car?)",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 1,
+    "closeup": {
+     "who": "dave",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "dave",
+      "text": "Hey. Can I borrow your car?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.209,
+      "cps": 26.26
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s003",
+   "start": 5.751,
+   "end": 9.075,
+   "line": "You open your mouth to say no. It says something else.",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 2,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "determined",
+     "expr": "determined"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s004",
+   "start": 9.075,
+   "end": 10.525,
+   "line": "(Sure.)",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 3,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "scared",
+     "expr": "afraid"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Sure.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.34,
+      "cps": 16.67
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s005",
+   "start": 10.525,
+   "end": 16.153,
+   "line": "Your hand gives him the keys. You watch it happen, like it's someone else's hand.",
+   "scene": "wide \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 4,
+    "props": [
+     {
+      "kind": "keys",
+      "x": 0.49
+     }
+    ],
+    "cast": [
+     {
+      "who": "dave",
+      "x": 0.36,
+      "face": "joy",
+      "pose": "reach",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.62,
+      "facing": -1,
+      "face": "scared",
+      "pose": "reach",
+      "expr": "afraid"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s006",
+   "start": 16.153,
+   "end": 20.269,
+   "line": "Starting this morning, nobody on Earth can say no.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 5,
+    "title": "Nobody can say *no*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s007",
+   "start": 20.269,
+   "end": 27.321,
+   "line": "Not the word. Not a head shake. Not walking away. Ask anyone for anything, and their body does it.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 6,
+    "heading": "Not the *word*",
+    "icon": {
+     "kind": "xstamp",
+     "text": "NO"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s008",
+   "start": 27.321,
+   "end": 29.86,
+   "line": "For the next twenty-four hours.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 7,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "24|HOURS"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s009",
+   "start": 29.86,
+   "end": 34.112,
+   "line": "At first, it's funny. A kid asks the ice cream man for a free cone.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 8,
+    "clock": "8:10 AM",
+    "props": [
+     {
+      "kind": "icetruck",
+      "x": 0.2
+     }
+    ],
+    "cast": [
+     {
+      "who": "icecream",
+      "x": 0.32,
+      "face": "happy",
+      "expr": "happy"
+     },
+     {
+      "who": "kid",
+      "x": 0.6,
+      "facing": -1,
+      "face": "joy",
+      "pose": "reach",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s010",
+   "start": 34.112,
+   "end": 38.756,
+   "line": "So does every kid on the street. By 8:20, the truck is empty.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 9,
+    "props": [
+     {
+      "kind": "icetruck",
+      "x": 0.1
+     }
+    ],
+    "cast": [
+     {
+      "who": "icecream",
+      "x": 0.22,
+      "face": "shocked",
+      "pose": "handsOnHead",
+      "expr": "shocked"
+     },
+     {
+      "who": "kid",
+      "x": 0.45,
+      "facing": -1,
+      "face": "joy",
+      "pose": "cheer",
+      "expr": "joy"
+     },
+     {
+      "who": "kid2",
+      "x": 0.62,
+      "facing": -1,
+      "face": "joy",
+      "pose": "cheer",
+      "expr": "joy"
+     },
+     {
+      "who": "kid3",
+      "x": 0.8,
+      "facing": -1,
+      "face": "joy",
+      "pose": "cheer",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s011",
+   "start": 38.756,
+   "end": 45.763,
+   "line": "But by 9, a bank is empty too. A man walks in and asks for all the money. The teller can't say no.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 10,
+    "heading": "The *bank*",
+    "icon": {
+     "kind": "bank"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s012",
+   "start": 45.763,
+   "end": 55.459,
+   "line": "Traffic stops working next. Every driver asks to cut in. Every other driver lets them. By 8:45, the main bridge is a parking lot.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 11,
+    "heading": "*Gridlock*",
+    "icon": {
+     "kind": "traffic"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s013",
+   "start": 55.459,
+   "end": 60.869,
+   "line": "The police catch him in ten minutes. He asks them to let him go. They hold the door.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 12,
+    "cast": [
+     {
+      "who": "cop",
+      "x": 0.3,
+      "face": "sweaty",
+      "pose": "explain",
+      "expr": "sweaty"
+     },
+     {
+      "who": "robber",
+      "x": 0.66,
+      "facing": -1,
+      "face": "smirk",
+      "pose": "wave",
+      "from_x": 0.3,
+      "expr": "smirk"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s014",
+   "start": 60.869,
+   "end": 64.461,
+   "line": "Because the whole world runs on one tiny word.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 13,
+    "heading": "The world runs on *NO*",
+    "icon": {
+     "kind": "gears",
+     "text": "NO"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s015",
+   "start": 64.461,
+   "end": 66.442,
+   "line": "(No, you can't have a raise.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 14,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "No, you can't have a raise.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.38,
+      "cps": 23.01
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s016",
+   "start": 66.442,
+   "end": 68.024,
+   "line": "(Sorry, we're closed.)",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 15,
+    "closeup": {
+     "who": "waitress",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    },
+    "bubbles": [
+     {
+      "who": "waitress",
+      "text": "Sorry, we're closed.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.982,
+      "cps": 23.96
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s017",
+   "start": 68.024,
+   "end": 70.446,
+   "line": "(No. You're not on the list.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 16,
+    "closeup": {
+     "who": "bouncer",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "bouncer",
+      "text": "No. You're not on the list.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.472,
+      "cps": 21.58
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s018",
+   "start": 70.446,
+   "end": 75.994,
+   "line": "Take that word away, and people don't just get generous. They get robbed.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 17,
+    "title": "Not generous. *Robbed*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s019",
+   "start": 75.994,
+   "end": 78.647,
+   "line": "You need your car. So you call Dave.",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 18,
+    "clock": "8:15 AM",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "worried",
+     "expr": "uneasy"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s020",
+   "start": 78.647,
+   "end": 80.14,
+   "line": "(Can you bring it back?)",
+   "scene": "face \u00b7 hallway",
+   "set": "hallway",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 19,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "sweaty",
+     "expr": "sweaty"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Can you bring it back?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.893,
+      "cps": 28.99
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s021",
+   "start": 80.14,
+   "end": 86.277,
+   "line": "He can't say no. He's already turning around. But at a red light, a teenager knocks on his window.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 20,
+    "closeup": {
+     "who": "dave",
+     "x": 0.5,
+     "face": "sweaty",
+     "expr": "sweaty"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s022",
+   "start": 86.277,
+   "end": 88.078,
+   "line": "(Can I have your car?)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 21,
+    "closeup": {
+     "who": "teen",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "teen",
+      "text": "Can I have your car?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.852,
+      "cps": 27.63
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s023",
+   "start": 88.078,
+   "end": 96.473,
+   "line": "Dave gets out. The teenager drives off. At a gas station, a woman asks the teenager for it. Then a man asks her.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 22,
+    "heading": "*Five* drivers",
+    "icon": {
+     "kind": "carmap",
+     "n": 5
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s024",
+   "start": 96.473,
+   "end": 102.037,
+   "line": "By 9:30, your car has had five drivers. The last one is on the highway to Ohio.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 23,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "OHIO|YOUR CAR IS IN"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s025",
+   "start": 102.037,
+   "end": 106.028,
+   "line": "So you take the bus. Usually, the driver ignores everyone.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 24,
+    "props": [
+     {
+      "kind": "busstop",
+      "x": 0.3
+     }
+    ],
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.55,
+      "face": "down",
+      "pose": "stand",
+      "expr": "down"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s026",
+   "start": 106.028,
+   "end": 111.139,
+   "line": "Today, every passenger asks for a different stop. He says yes to all of them.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 25,
+    "heading": "Every *stop*",
+    "icon": {
+     "kind": "bus"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s027",
+   "start": 111.139,
+   "end": 116.215,
+   "line": "The bus drives in circles for an hour. You walk the last two miles.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.5,
+     "name": "footstep",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "footstep",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 26,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.6,
+      "from_x": -0.2,
+      "face": "down",
+      "expr": "down"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s028",
+   "start": 116.215,
+   "end": 123.465,
+   "line": "By ten, someone asks a prison guard to open the doors. By eleven, every prison in the country is empty.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 27,
+    "heading": "*Empty* prisons",
+    "icon": {
+     "kind": "prison"
+    },
+    "clock": "10:00 AM"
+   },
+   "captions": false
+  },
+  {
+   "id": "s029",
+   "start": 123.465,
+   "end": 131.657,
+   "line": "Airports are worse. A passenger asks the pilot to go to Hawaii. So the flight to Chicago lands in Honolulu.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 28,
+    "heading": "Next stop: *Hawaii*",
+    "icon": {
+     "kind": "plane",
+     "text": "HONOLULU"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s030",
+   "start": 131.657,
+   "end": 135.496,
+   "line": "Then it takes off again, because someone else asked for Paris.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 29,
+    "heading": "",
+    "icon": {
+     "kind": "plane",
+     "text": "PARIS"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s031",
+   "start": 135.496,
+   "end": 141.297,
+   "line": "Restaurants close by half past ten. Every customer asks for their meal on the house.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 30,
+    "heading": "On the *house*",
+    "icon": {
+     "kind": "xstamp",
+     "text": "CLOSED"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s032",
+   "start": 141.297,
+   "end": 147.346,
+   "line": "Eleven AM. You walk into work, three hours late. Greg is waiting at your desk.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 31,
+    "clock": "11:00 AM",
+    "cast": [
+     {
+      "who": "boss",
+      "x": 0.34,
+      "face": "angry",
+      "pose": "crossArms",
+      "expr": "angry"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "sweaty",
+      "from_x": 0.95,
+      "expr": "sweaty"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s033",
+   "start": 147.346,
+   "end": 148.796,
+   "line": "(Where were you?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 32,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "Where were you?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.604,
+      "cps": 29.22
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s034",
+   "start": 148.796,
+   "end": 152.491,
+   "line": "Usually, you'd apologise. Today, you get an idea.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 33,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s035",
+   "start": 152.491,
+   "end": 154.496,
+   "line": "(Greg\u2026 can I have a raise?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 34,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Greg\u2026 can I have a raise?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.405,
+      "cps": 20.94
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s036",
+   "start": 154.496,
+   "end": 157.511,
+   "line": "Greg's face fights it. His mouth loses.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 35,
+    "camera": "push",
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "sweaty",
+     "expr": "sweaty"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s037",
+   "start": 157.511,
+   "end": 159.169,
+   "line": "(Yes. Double.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.6,
+     "name": "cash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 36,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "shocked",
+     "expr": "shocked"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "Yes. Double.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.058,
+      "cps": 13.35
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s038",
+   "start": 159.169,
+   "end": 164.962,
+   "line": "Mike heard that. Mike asks for triple. Then the whole office lines up at Greg's desk.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 37,
+    "cast": [
+     {
+      "who": "boss",
+      "x": 0.16,
+      "face": "afraid",
+      "expr": "afraid"
+     },
+     {
+      "who": "mike",
+      "x": 0.36,
+      "facing": -1,
+      "face": "joy",
+      "pose": "reach",
+      "expr": "joy"
+     },
+     {
+      "who": "ben",
+      "x": 0.54,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     },
+     {
+      "who": "tasha",
+      "x": 0.7,
+      "facing": -1,
+      "face": "happy",
+      "expr": "happy"
+     },
+     {
+      "who": "you",
+      "x": 0.86,
+      "facing": -1,
+      "face": "joy",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s039",
+   "start": 164.962,
+   "end": 170.488,
+   "line": "Then Dana from accounting walks past the line and asks the only question that matters.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 38,
+    "camera": "push",
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s040",
+   "start": 170.488,
+   "end": 172.679,
+   "line": "(Greg, can I have the company?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 39,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "Greg, can I have the company?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.24,
+      "cps": 27.5
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s041",
+   "start": 172.679,
+   "end": 174.661,
+   "line": "He signs it over on a napkin.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 40,
+    "heading": "On a *napkin*",
+    "icon": {
+     "kind": "napkin",
+     "text": "THE COMPANY \u2192 DANA"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s042",
+   "start": 174.661,
+   "end": 176.309,
+   "line": "Greg runs after her.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 41,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s043",
+   "start": 176.309,
+   "end": 177.759,
+   "line": "(Can I have it back?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 42,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "sweaty",
+     "expr": "sweaty"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "Can I have it back?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.778,
+      "cps": 28.74
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s044",
+   "start": 177.759,
+   "end": 186.167,
+   "line": "She can't say no either. She hands him the napkin. So she asks for it again. He hands it back. Four times.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 43,
+    "props": [
+     {
+      "kind": "napkin",
+      "x": 0.5,
+      "flip": true
+     }
+    ],
+    "cast": [
+     {
+      "who": "dana",
+      "x": 0.4,
+      "face": "angry",
+      "pose": "reach",
+      "expr": "angry"
+     },
+     {
+      "who": "boss",
+      "x": 0.6,
+      "facing": -1,
+      "face": "sweaty",
+      "pose": "reach",
+      "expr": "sweaty"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s045",
+   "start": 186.167,
+   "end": 187.899,
+   "line": "Then Dana gets smart.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 44,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "thinking",
+     "expr": "thinking"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s046",
+   "start": 187.899,
+   "end": 190.776,
+   "line": "(Greg, can you never ask me for anything again?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 45,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "Greg, can you never ask me for anything again?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 2.277,
+      "cps": 23.77
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s047",
+   "start": 190.776,
+   "end": 192.576,
+   "line": "(\u2026Yes.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 46,
+    "closeup": {
+     "who": "boss",
+     "x": 0.5,
+     "face": "down",
+     "expr": "down"
+    },
+    "bubbles": [
+     {
+      "who": "boss",
+      "text": "\u2026Yes.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.811,
+      "cps": 8
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s048",
+   "start": 192.576,
+   "end": 194.172,
+   "line": "And that's the end of Greg.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 47,
+    "title": "The end of *Greg*."
+   },
+   "captions": false
+  },
+  {
+   "id": "s049",
+   "start": 194.172,
+   "end": 199.932,
+   "line": "Dana climbs onto a desk. She's the boss now. And she's figured it out faster than anyone.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 48,
+    "props": [
+     {
+      "kind": "desk",
+      "x": 0.5
+     }
+    ],
+    "cast": [
+     {
+      "who": "dana",
+      "x": 0.5,
+      "face": "smirk",
+      "pose": "explain",
+      "y": 0.71,
+      "expr": "smirk"
+     },
+     {
+      "who": "mike",
+      "x": 0.22,
+      "face": "worried",
+      "expr": "uneasy"
+     },
+     {
+      "who": "you",
+      "x": 0.8,
+      "facing": -1,
+      "face": "worried",
+      "expr": "uneasy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s050",
+   "start": 199.932,
+   "end": 201.973,
+   "line": "(Can everyone give their raises back?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 49,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "Can everyone give their raises back?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.441,
+      "cps": 29.4
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s051",
+   "start": 201.973,
+   "end": 204.726,
+   "line": "Forty people say yes. Including you.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 50,
+    "cast": [
+     {
+      "who": "mike",
+      "x": 0.2,
+      "face": "down",
+      "expr": "down"
+     },
+     {
+      "who": "ben",
+      "x": 0.4,
+      "face": "down",
+      "expr": "down"
+     },
+     {
+      "who": "tasha",
+      "x": 0.6,
+      "face": "down",
+      "expr": "down"
+     },
+     {
+      "who": "you",
+      "x": 0.8,
+      "facing": -1,
+      "face": "down",
+      "expr": "down"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s052",
+   "start": 204.726,
+   "end": 210.237,
+   "line": "(And can you all work every night this week? Starting tonight. Nine o'clock.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 51,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "And can you all work every night this week? Starting tonight. Nine o'clock.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 4.911,
+      "cps": 17.97
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s053",
+   "start": 210.237,
+   "end": 212.97,
+   "line": "Forty people say yes again.",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -10
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 52,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    }
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s054",
+   "start": 212.97,
+   "end": 221.217,
+   "line": "By noon, Greg is sweeping the floor. Dana has his office. And your nights belong to the woman who used to borrow your stapler.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 53,
+    "clock": "12:00 PM",
+    "props": [
+     {
+      "kind": "broom",
+      "x": 0.34
+     }
+    ],
+    "cast": [
+     {
+      "who": "boss",
+      "x": 0.3,
+      "face": "down",
+      "pose": "holdFront",
+      "expr": "down"
+     },
+     {
+      "who": "dana",
+      "x": 0.7,
+      "facing": -1,
+      "face": "smirk",
+      "pose": "crossArms",
+      "expr": "smirk"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s055",
+   "start": 221.217,
+   "end": 227.078,
+   "line": "One PM. The whole office is watching the news. That's how the world finds out it works through a screen.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 54,
+    "clock": "1:00 PM",
+    "props": [
+     {
+      "kind": "tv",
+      "x": 0.85
+     }
+    ],
+    "cast": [
+     {
+      "who": "mike",
+      "x": 0.25,
+      "face": "surprised",
+      "expr": "surprised"
+     },
+     {
+      "who": "you",
+      "x": 0.45,
+      "face": "surprised",
+      "expr": "surprised"
+     },
+     {
+      "who": "dana",
+      "x": 0.65,
+      "face": "surprised",
+      "expr": "surprised"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s056",
+   "start": 227.078,
+   "end": 229.851,
+   "line": "A man on Channel 9 leans into the camera.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 55,
+    "camera": "push",
+    "closeup": {
+     "who": "tvman",
+     "x": 0.5,
+     "face": "smirk",
+     "label": "Channel 9 news",
+     "news": "LIVE: ASK ANYTHING",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s057",
+   "start": 229.851,
+   "end": 232.582,
+   "line": "(If you can hear me, send me one dollar.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 56,
+    "closeup": {
+     "who": "tvman",
+     "x": 0.5,
+     "face": "smirk",
+     "label": "Channel 9 news",
+     "news": "LIVE: ASK ANYTHING",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "tvman",
+      "text": "If you can hear me, send me one dollar.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.781,
+      "cps": 25.77
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s058",
+   "start": 232.582,
+   "end": 238.784,
+   "line": "Forty million phones open at once. Including yours. By 1:05, he's a billionaire.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.4,
+     "name": "cash",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 57,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "$40,000,000|IN FIVE MINUTES"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s059",
+   "start": 238.784,
+   "end": 246.324,
+   "line": "A pizza chain sees it and asks everyone watching to order a large. By two, the country is out of cheese.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 58,
+    "heading": "Out of *cheese*",
+    "icon": {
+     "kind": "pizza"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s060",
+   "start": 246.324,
+   "end": 255.045,
+   "line": "Then every channel wants a piece. Buy this. Vote for me. Quit your job. People who were watching cartoons are selling their houses.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 59,
+    "heading": "Every *channel*",
+    "icon": {
+     "kind": "tv",
+     "text": "QUIT YOUR JOB"
+    },
+    "alarm": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s061",
+   "start": 255.045,
+   "end": 258.917,
+   "line": "So at three, the President goes on air. One sentence.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 60,
+    "clock": "3:00 PM",
+    "closeup": {
+     "who": "president",
+     "x": 0.5,
+     "face": "determined",
+     "label": "Presidential news",
+     "news": "ADDRESS TO THE NATION",
+     "expr": "determined"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s062",
+   "start": 258.917,
+   "end": 262.733,
+   "line": "(Please turn off your TV, and don't turn it back on until tomorrow.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 61,
+    "closeup": {
+     "who": "president",
+     "x": 0.5,
+     "face": "determined",
+     "label": "Presidential news",
+     "news": "ADDRESS TO THE NATION",
+     "expr": "determined"
+    },
+    "bubbles": [
+     {
+      "who": "president",
+      "text": "Please turn off your TV, and don't turn it back on until tomorrow.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 2.866,
+      "cps": 27.09
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s063",
+   "start": 262.733,
+   "end": 268.59,
+   "line": "Three hundred million screens go black. It's the best request anyone makes all day.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.6,
+     "name": "powerdown",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 62,
+    "heading": "",
+    "icon": {
+     "kind": "tv",
+     "off": true
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s064",
+   "start": 268.59,
+   "end": 272.918,
+   "line": "It also means nobody can warn anyone about what happens next.",
+   "scene": "title \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "title",
+    "idx": 63,
+    "title": "Nobody can *warn* you."
+   },
+   "captions": false
+  },
+  {
+   "id": "s065",
+   "start": 272.918,
+   "end": 277.517,
+   "line": "Four PM. Mike runs back into the office. He's pale.",
+   "scene": "wide \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 64,
+    "clock": "4:00 PM",
+    "cast": [
+     {
+      "who": "mike",
+      "x": 0.4,
+      "face": "afraid",
+      "from_x": 0.05,
+      "expr": "afraid"
+     },
+     {
+      "who": "you",
+      "x": 0.7,
+      "facing": -1,
+      "face": "surprised",
+      "expr": "surprised"
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s066",
+   "start": 277.517,
+   "end": 281.217,
+   "line": "(A guy on the street asked for my wallet. Then my house keys.)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 65,
+    "closeup": {
+     "who": "mike",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    },
+    "bubbles": [
+     {
+      "who": "mike",
+      "text": "A guy on the street asked for my wallet. Then my house keys.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 3.1,
+      "cps": 22.77
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s067",
+   "start": 281.217,
+   "end": 286.375,
+   "line": "So you go with him to get them back. You find the guy two blocks away, in a long coat.",
+   "scene": "wide \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 66,
+    "cast": [
+     {
+      "who": "stranger",
+      "x": 0.25,
+      "face": "smirk",
+      "expr": "smirk"
+     },
+     {
+      "who": "mike",
+      "x": 0.6,
+      "facing": -1,
+      "face": "angry",
+      "expr": "angry"
+     },
+     {
+      "who": "you",
+      "x": 0.78,
+      "facing": -1,
+      "face": "determined",
+      "expr": "determined"
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s068",
+   "start": 286.375,
+   "end": 289.196,
+   "line": "You open your mouth to ask. He's faster.",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 67,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "determined",
+     "expr": "determined"
+    }
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s069",
+   "start": 289.196,
+   "end": 291.101,
+   "line": "(Can I have your wallet too?)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    },
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 68,
+    "camera": "punch",
+    "closeup": {
+     "who": "stranger",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "stranger",
+      "text": "Can I have your wallet too?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.304,
+      "cps": 24.35
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s070",
+   "start": 291.101,
+   "end": 296.854,
+   "line": "Your hand is already holding it out. That's when you learn the most important rule of the day.",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 69,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    }
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s071",
+   "start": 296.854,
+   "end": 298.99,
+   "line": "Whoever asks first, wins.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 70,
+    "heading": "First *ask* wins",
+    "icon": {
+     "kind": "text",
+     "text": "1ST"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s072",
+   "start": 298.99,
+   "end": 303.973,
+   "line": "By five, the whole city knows it. Strangers shout requests across the street.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 71,
+    "clock": "5:00 PM",
+    "cast": [
+     {
+      "who": "teen",
+      "x": 0.25,
+      "face": "angry",
+      "pose": "point",
+      "expr": "angry"
+     },
+     {
+      "who": "teller",
+      "x": 0.55,
+      "face": "afraid",
+      "expr": "afraid"
+     },
+     {
+      "who": "cop",
+      "x": 0.8,
+      "facing": -1,
+      "face": "angry",
+      "pose": "point",
+      "expr": "angry"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s073",
+   "start": 303.973,
+   "end": 308.648,
+   "line": "People walk with their hands over their mouths. Nobody makes eye contact.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 72,
+    "cast": [
+     {
+      "who": "ben",
+      "x": 0.25,
+      "face": "afraid",
+      "pose": "facepalm",
+      "expr": "afraid"
+     },
+     {
+      "who": "tasha",
+      "x": 0.5,
+      "facing": -1,
+      "face": "afraid",
+      "pose": "facepalm",
+      "expr": "afraid"
+     },
+     {
+      "who": "waitress",
+      "x": 0.75,
+      "face": "afraid",
+      "pose": "facepalm",
+      "expr": "afraid"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s074",
+   "start": 308.648,
+   "end": 316.061,
+   "line": "Then Mike shoves his earbuds in and turns the music all the way up. Because if you can't hear the question, it can't touch you.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 73,
+    "closeup": {
+     "who": "mike",
+     "x": 0.5,
+     "face": "determined",
+     "expr": "determined"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s075",
+   "start": 316.061,
+   "end": 323.788,
+   "line": "It works. By six, everyone in the city has music blasting in their ears. It's the quietest rush hour in history.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 74,
+    "heading": "The quietest *rush hour*",
+    "icon": {
+     "kind": "earbuds"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s076",
+   "start": 323.788,
+   "end": 330.905,
+   "line": "Which gives you an idea. You find the stranger again. He's got earbuds in too. You walk up behind him and pull one out.",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 75,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s077",
+   "start": 330.905,
+   "end": 332.696,
+   "line": "(Can we have everything back?)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 76,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Can we have everything back?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.191,
+      "cps": 27.66
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s078",
+   "start": 332.696,
+   "end": 339.495,
+   "line": "He empties his pockets onto the sidewalk. Mike's wallet. Mike's keys. Yours. And forty other wallets.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "cash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 77,
+    "props": [
+     {
+      "kind": "wallets",
+      "x": 0.52
+     }
+    ],
+    "cast": [
+     {
+      "who": "stranger",
+      "x": 0.4,
+      "face": "afraid",
+      "pose": "holdFront",
+      "expr": "afraid"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "joy",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s079",
+   "start": 339.495,
+   "end": 343.636,
+   "line": "Mike runs home with his keys. Ten minutes later, he calls you.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 78,
+    "cast": [
+     {
+      "who": "mike",
+      "x": 0.5,
+      "from_x": 0.1,
+      "face": "joy",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s080",
+   "start": 343.636,
+   "end": 346.165,
+   "line": "(There's a family in my living room.)",
+   "scene": "phone \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    },
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 79,
+    "icon": {
+     "kind": "phone",
+     "from": "Mike",
+     "text": "There's a family in my living room."
+    },
+    "bubbles": [
+     {
+      "who": "mike",
+      "text": "There's a family in my living room.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.579,
+      "cps": 26.08
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s081",
+   "start": 346.165,
+   "end": 352.167,
+   "line": "At noon, they knocked and asked to move in. His roommate said yes. They've already painted the kitchen.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 80,
+    "heading": "New *roommates*",
+    "icon": {
+     "kind": "house"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s082",
+   "start": 352.167,
+   "end": 357.879,
+   "line": "You walk home with your music up and your wallet back. For the first time all day, you're winning.",
+   "scene": "wide \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 81,
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.55,
+      "from_x": 0.1,
+      "face": "joy",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s083",
+   "start": 357.879,
+   "end": 362.839,
+   "line": "Eight PM. Twelve hours left. The banks are empty. The prisons are empty.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 82,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "12|HOURS LEFT"
+    },
+    "clock": "8:00 PM"
+   },
+   "captions": false
+  },
+  {
+   "id": "s084",
+   "start": 362.839,
+   "end": 370.15,
+   "line": "And the billionaire from Channel 9 is broke again. Because at seven, someone knocked on his door and asked for the money back.",
+   "scene": "face \u00b7 cityNight",
+   "set": "cityNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 83,
+    "closeup": {
+     "who": "tvman",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    }
+   },
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s085",
+   "start": 370.15,
+   "end": 379.659,
+   "line": "So people start asking for the big things. A man on a rooftop asks the whole street for their shoes. A woman asks her ex to take her back.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 84,
+    "heading": "The *big* things",
+    "icon": {
+     "kind": "crowd",
+     "color": "#e0475b"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s086",
+   "start": 379.659,
+   "end": 383.101,
+   "line": "By nine, someone has asked the mayor for the city.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 85,
+    "heading": "The *city*",
+    "icon": {
+     "kind": "globe"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s087",
+   "start": 383.101,
+   "end": 385.851,
+   "line": "He signs it over. On a napkin.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 86,
+    "heading": "",
+    "icon": {
+     "kind": "napkin",
+     "text": "THE CITY \u2192 ???"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s088",
+   "start": 385.851,
+   "end": 391.589,
+   "line": "You get home. Earbuds in. Door locked. At least here, nobody can ask you for anything.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "wide",
+    "idx": 87,
+    "clock": "9:00 PM",
+    "cast": [
+     {
+      "who": "you",
+      "x": 0.5,
+      "face": "happy",
+      "expr": "happy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s089",
+   "start": 391.589,
+   "end": 394.239,
+   "line": "Riley gently takes one earbud out.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 88,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.38,
+      "face": "smile",
+      "pose": "reach",
+      "expr": "smile"
+     },
+     {
+      "who": "you",
+      "x": 0.6,
+      "facing": -1,
+      "face": "surprised",
+      "expr": "surprised"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s090",
+   "start": 394.239,
+   "end": 399.789,
+   "line": "Usually, Riley lets things go. Today, she has five years of questions saved up.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 89,
+    "camera": "push",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s091",
+   "start": 399.789,
+   "end": 401.733,
+   "line": "(Will you come to my sister's wedding?)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 90,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Will you come to my sister's wedding?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.345,
+      "cps": 32.37
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s092",
+   "start": 401.733,
+   "end": 404.543,
+   "line": "You've said no for six months. Not tonight.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 91,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "neutral",
+     "expr": "neutral"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s093",
+   "start": 404.543,
+   "end": 405.993,
+   "line": "(Yes.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 92,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Yes.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.387,
+      "cps": 12.17
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s094",
+   "start": 405.993,
+   "end": 408.857,
+   "line": "She smiles. So she tries a bigger one.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 93,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "joy",
+     "expr": "joy"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s095",
+   "start": 408.857,
+   "end": 411.729,
+   "line": "(Will you stop working weekends? For us?)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 94,
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "smile",
+     "expr": "smile"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Will you stop working weekends? For us?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 2.272,
+      "cps": 20.19
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s096",
+   "start": 411.729,
+   "end": 413.179,
+   "line": "(Yes.)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 95,
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "happy",
+     "expr": "happy"
+    },
+    "bubbles": [
+     {
+      "who": "you",
+      "text": "Yes.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.467,
+      "cps": 10.08
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s097",
+   "start": 413.179,
+   "end": 417.439,
+   "line": "And for one second, it's the best night of your relationship.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 96,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.42,
+      "face": "joy",
+      "expr": "joy"
+     },
+     {
+      "who": "you",
+      "x": 0.6,
+      "facing": -1,
+      "face": "joy",
+      "expr": "joy"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s098",
+   "start": 417.439,
+   "end": 422.766,
+   "line": "Then the clock hits nine. Your legs stand up on their own. Your hand grabs your coat.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.3,
+     "name": "buzz",
+     "gain": -14
+    },
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 97,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "9:00|PM"
+    },
+    "alarm": true
+   },
+   "captions": false
+  },
+  {
+   "id": "s099",
+   "start": 422.766,
+   "end": 424.721,
+   "line": "(Where are you going? Will you stay?)",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 98,
+    "camera": "push",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "uneasy",
+     "expr": "uneasy"
+    },
+    "bubbles": [
+     {
+      "who": "riley",
+      "text": "Where are you going? Will you stay?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.355,
+      "cps": 30.39
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s100",
+   "start": 424.721,
+   "end": 430.249,
+   "line": "Your body stops in the doorway. Two requests. One body. But Dana asked first.",
+   "scene": "face \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 99,
+    "camera": "push",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "afraid",
+     "expr": "afraid"
+    }
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s101",
+   "start": 430.249,
+   "end": 435.557,
+   "line": "Your legs carry you out the door. Riley watches you choose your boss over her. Again.",
+   "scene": "wide \u00b7 bedroomNight",
+   "set": "bedroomNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 100,
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.3,
+      "face": "down",
+      "expr": "down"
+     },
+     {
+      "who": "you",
+      "x": 0.9,
+      "from_x": 0.6,
+      "face": "afraid",
+      "expr": "afraid"
+     }
+    ]
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s102",
+   "start": 435.557,
+   "end": 447.473,
+   "line": "You work all night. At midnight, Dana asks for coffee. At two, a report. At four, she asks you to re-file the whole archive by hand. You say yes every time.",
+   "scene": "wide \u00b7 officeNight",
+   "set": "officeNight",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 101,
+    "props": [
+     {
+      "kind": "papers",
+      "x": 0.66
+     }
+    ],
+    "cast": [
+     {
+      "who": "dana",
+      "x": 0.3,
+      "face": "smirk",
+      "pose": "point",
+      "expr": "smirk"
+     },
+     {
+      "who": "you",
+      "x": 0.66,
+      "facing": -1,
+      "face": "sleepy",
+      "pose": "holdFront",
+      "expr": "sleepy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s103",
+   "start": 447.473,
+   "end": 449.855,
+   "line": "And at 8 AM, it ends.",
+   "scene": "number \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -13
+    },
+    {
+     "at": 0.2,
+     "name": "clock",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "kind": "number",
+    "idx": 102,
+    "heading": "",
+    "icon": {
+     "kind": "number",
+     "text": "8:00|AM"
+    },
+    "clock": "8:00 AM"
+   },
+   "captions": false
+  },
+  {
+   "id": "s104",
+   "start": 449.855,
+   "end": 456.548,
+   "line": "All over the city, people try the word they've missed for a whole day. The bank teller. The police. Dave.",
+   "scene": "card \u00b7 card",
+   "set": "card",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.25,
+     "name": "blip",
+     "gain": -13
+    }
+   ],
+   "params": {
+    "kind": "card",
+    "idx": 103,
+    "heading": "The first *no*",
+    "icon": {
+     "kind": "crowd",
+     "say": "NO!"
+    }
+   },
+   "captions": false
+  },
+  {
+   "id": "s105",
+   "start": 456.548,
+   "end": 457.998,
+   "line": "(No.)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 104,
+    "closeup": {
+     "who": "dave",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "dave",
+      "text": "No.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.342,
+      "cps": 10.0
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s106",
+   "start": 457.998,
+   "end": 459.448,
+   "line": "(No!)",
+   "scene": "face \u00b7 city",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 105,
+    "closeup": {
+     "who": "teller",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "teller",
+      "text": "No!",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 0.365,
+      "cps": 9.68
+     }
+    ]
+   },
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s107",
+   "start": 459.448,
+   "end": 461.072,
+   "line": "(Absolutely not.)",
+   "scene": "face \u00b7 street",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 106,
+    "closeup": {
+     "who": "cop",
+     "x": 0.5,
+     "face": "angry",
+     "expr": "angry"
+    },
+    "bubbles": [
+     {
+      "who": "cop",
+      "text": "Absolutely not.",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.024,
+      "cps": 17.23
+     }
+    ]
+   },
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s108",
+   "start": 461.072,
+   "end": 470.83,
+   "line": "You can say no again. So you run home. Riley's at the kitchen table, still in yesterday's clothes. She doesn't ask you anything. She's done asking.",
+   "scene": "wide \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "wide",
+    "idx": 107,
+    "props": [
+     {
+      "kind": "dinner_table",
+      "x": 0.45
+     }
+    ],
+    "cast": [
+     {
+      "who": "riley",
+      "x": 0.4,
+      "face": "down",
+      "pose": "sit",
+      "expr": "down"
+     },
+     {
+      "who": "you",
+      "x": 0.72,
+      "facing": -1,
+      "face": "sweaty",
+      "from_x": 0.95,
+      "expr": "sweaty"
+     }
+    ]
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s109",
+   "start": 470.83,
+   "end": 472.849,
+   "line": "Your phone buzzes. Dana.",
+   "scene": "phone \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "phonebuzz",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "kind": "phone",
+    "idx": 108,
+    "icon": {
+     "kind": "phone",
+     "from": "Dana",
+     "text": "Can you stay late tonight?"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s110",
+   "start": 472.849,
+   "end": 474.449,
+   "line": "(Can you stay late tonight?)",
+   "scene": "face \u00b7 office",
+   "set": "office",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "pop",
+     "gain": -15
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 109,
+    "closeup": {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "expr": "smirk"
+    },
+    "bubbles": [
+     {
+      "who": "dana",
+      "text": "Can you stay late tonight?",
+      "think": false,
+      "lie": null,
+      "at": 0.2,
+      "len": 1.0,
+      "cps": 30.59
+     }
+    ]
+   },
+   "amb": {
+    "name": "murmur",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s111",
+   "start": 474.449,
+   "end": 478.025,
+   "line": "Riley looks up. Nothing's stopping you now. One word.",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "face",
+    "idx": 110,
+    "camera": "push",
+    "closeup": {
+     "who": "riley",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "down"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s112",
+   "start": 478.025,
+   "end": 479.825,
+   "line": "You say yes.",
+   "scene": "face \u00b7 kitchen",
+   "set": "kitchen",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "kind": "face",
+    "idx": 111,
+    "camera": "punch",
+    "closeup": {
+     "who": "you",
+     "x": 0.5,
+     "face": "sad",
+     "expr": "down"
+    }
+   },
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s113",
+   "start": 479.825,
+   "end": 486.237,
+   "line": "Who's the one person you can't say no to? Tell me in the comments. And subscribe.",
+   "scene": "end \u00b7 paper",
+   "set": "paper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "params": {
+    "kind": "end",
+    "idx": 112,
+    "title": "Can you say *no*?",
+    "cast": [
+     "you",
+     "riley",
+     "dave",
+     "mike",
+     "dana",
+     "boss",
+     "tvman"
+    ]
+   },
+   "captions": false
+  }
+ ],
+ "music": [
+  {
+   "start": 0.0,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 29.86
+  },
+  {
+   "start": 29.86,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 38.756
+  },
+  {
+   "start": 38.756,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 75.994
+  },
+  {
+   "start": 75.994,
+   "mood": "playful",
+   "intensity": 0.45,
+   "end": 116.215
+  },
+  {
+   "start": 116.215,
+   "mood": "tension",
+   "intensity": 0.45,
+   "end": 141.297
+  },
+  {
+   "start": 141.297,
+   "mood": "playful",
+   "intensity": 0.4,
+   "end": 164.962
+  },
+  {
+   "start": 164.962,
+   "mood": "tension",
+   "intensity": 0.4,
+   "end": 194.172
+  },
+  {
+   "start": 194.172,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 221.217
+  },
+  {
+   "start": 221.217,
+   "mood": "mystery",
+   "intensity": 0.45,
+   "end": 255.045
+  },
+  {
+   "start": 255.045,
+   "mood": "tension",
+   "intensity": 0.45,
+   "end": 268.59
+  },
+  {
+   "start": 268.59,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 281.217
+  },
+  {
+   "start": 281.217,
+   "mood": "tension",
+   "intensity": 0.5,
+   "end": 316.061
+  },
+  {
+   "start": 316.061,
+   "mood": "calm",
+   "intensity": 0.4,
+   "end": 352.167
+  },
+  {
+   "start": 352.167,
+   "mood": "triumph",
+   "intensity": 0.4,
+   "end": 357.879
+  },
+  {
+   "start": 357.879,
+   "mood": "dark",
+   "intensity": 0.4,
+   "end": 385.851
+  },
+  {
+   "start": 385.851,
+   "mood": "calm",
+   "intensity": 0.35,
+   "end": 394.239
+  },
+  {
+   "start": 394.239,
+   "mood": "hopeful",
+   "intensity": 0.35,
+   "end": 413.179
+  },
+  {
+   "start": 413.179,
+   "mood": "hopeful",
+   "intensity": 0.45,
+   "end": 417.439
+  },
+  {
+   "start": 417.439,
+   "mood": "dark",
+   "intensity": 0.45,
+   "end": 430.249
+  },
+  {
+   "start": 430.249,
+   "mood": "sad",
+   "intensity": 0.4,
+   "end": 447.473
+  },
+  {
+   "start": 447.473,
+   "mood": "mystery",
+   "intensity": 0.4,
+   "end": 461.072
+  },
+  {
+   "start": 461.072,
+   "mood": "sad",
+   "intensity": 0.4,
+   "end": 479.825
+  },
+  {
+   "start": 479.825,
+   "mood": "calm",
+   "intensity": 0.3,
+   "end": 486.237
+  }
+ ],
+ "sfx": []
+}

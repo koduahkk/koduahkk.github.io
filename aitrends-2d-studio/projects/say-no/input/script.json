@@ -1,0 +1,793 @@
+[
+ {
+  "start": 0.05,
+  "end": 3.542,
+  "text": "Monday, 8 AM. Your neighbour Dave knocks on your door.",
+  "speaker": "narrator",
+  "shot": 0
+ },
+ {
+  "start": 4.142,
+  "end": 5.351,
+  "text": "Hey. Can I borrow your car?",
+  "speaker": "dave",
+  "shot": 1
+ },
+ {
+  "start": 5.801,
+  "end": 8.675,
+  "text": "You open your mouth to say no. It says something else.",
+  "speaker": "narrator",
+  "shot": 2
+ },
+ {
+  "start": 9.275,
+  "end": 9.615,
+  "text": "Sure.",
+  "speaker": "you",
+  "shot": 3
+ },
+ {
+  "start": 10.575,
+  "end": 15.403,
+  "text": "Your hand gives him the keys. You watch it happen, like it's someone else's hand.",
+  "speaker": "narrator",
+  "shot": 4
+ },
+ {
+  "start": 16.203,
+  "end": 19.519,
+  "text": "Starting this morning, nobody on Earth can say no.",
+  "speaker": "narrator",
+  "shot": 5
+ },
+ {
+  "start": 20.319,
+  "end": 26.571,
+  "text": "Not the word. Not a head shake. Not walking away. Ask anyone for anything, and their body does it.",
+  "speaker": "narrator",
+  "shot": 6
+ },
+ {
+  "start": 27.371,
+  "end": 29.11,
+  "text": "For the next twenty-four hours.",
+  "speaker": "narrator",
+  "shot": 7
+ },
+ {
+  "start": 29.91,
+  "end": 33.712,
+  "text": "At first, it's funny. A kid asks the ice cream man for a free cone.",
+  "speaker": "narrator",
+  "shot": 8
+ },
+ {
+  "start": 34.162,
+  "end": 38.006,
+  "text": "So does every kid on the street. By 8:20, the truck is empty.",
+  "speaker": "narrator",
+  "shot": 9
+ },
+ {
+  "start": 38.806,
+  "end": 45.013,
+  "text": "But by 9, a bank is empty too. A man walks in and asks for all the money. The teller can't say no.",
+  "speaker": "narrator",
+  "shot": 10
+ },
+ {
+  "start": 45.813,
+  "end": 55.059,
+  "text": "Traffic stops working next. Every driver asks to cut in. Every other driver lets them. By 8:45, the main bridge is a parking lot.",
+  "speaker": "narrator",
+  "shot": 11
+ },
+ {
+  "start": 55.509,
+  "end": 60.119,
+  "text": "The police catch him in ten minutes. He asks them to let him go. They hold the door.",
+  "speaker": "narrator",
+  "shot": 12
+ },
+ {
+  "start": 60.919,
+  "end": 64.061,
+  "text": "Because the whole world runs on one tiny word.",
+  "speaker": "narrator",
+  "shot": 13
+ },
+ {
+  "start": 64.661,
+  "end": 66.042,
+  "text": "No, you can't have a raise.",
+  "speaker": "boss",
+  "shot": 14
+ },
+ {
+  "start": 66.642,
+  "end": 67.624,
+  "text": "Sorry, we're closed.",
+  "speaker": "waitress",
+  "shot": 15
+ },
+ {
+  "start": 68.224,
+  "end": 69.696,
+  "text": "No. You're not on the list.",
+  "speaker": "bouncer",
+  "shot": 16
+ },
+ {
+  "start": 70.496,
+  "end": 75.244,
+  "text": "Take that word away, and people don't just get generous. They get robbed.",
+  "speaker": "narrator",
+  "shot": 17
+ },
+ {
+  "start": 76.044,
+  "end": 78.247,
+  "text": "You need your car. So you call Dave.",
+  "speaker": "narrator",
+  "shot": 18
+ },
+ {
+  "start": 78.847,
+  "end": 79.74,
+  "text": "Can you bring it back?",
+  "speaker": "you",
+  "shot": 19
+ },
+ {
+  "start": 80.19,
+  "end": 85.877,
+  "text": "He can't say no. He's already turning around. But at a red light, a teenager knocks on his window.",
+  "speaker": "narrator",
+  "shot": 20
+ },
+ {
+  "start": 86.477,
+  "end": 87.328,
+  "text": "Can I have your car?",
+  "speaker": "teen",
+  "shot": 21
+ },
+ {
+  "start": 88.128,
+  "end": 95.723,
+  "text": "Dave gets out. The teenager drives off. At a gas station, a woman asks the teenager for it. Then a man asks her.",
+  "speaker": "narrator",
+  "shot": 22
+ },
+ {
+  "start": 96.523,
+  "end": 101.637,
+  "text": "By 9:30, your car has had five drivers. The last one is on the highway to Ohio.",
+  "speaker": "narrator",
+  "shot": 23
+ },
+ {
+  "start": 102.087,
+  "end": 105.278,
+  "text": "So you take the bus. Usually, the driver ignores everyone.",
+  "speaker": "narrator",
+  "shot": 24
+ },
+ {
+  "start": 106.078,
+  "end": 110.739,
+  "text": "Today, every passenger asks for a different stop. He says yes to all of them.",
+  "speaker": "narrator",
+  "shot": 25
+ },
+ {
+  "start": 111.189,
+  "end": 115.465,
+  "text": "The bus drives in circles for an hour. You walk the last two miles.",
+  "speaker": "narrator",
+  "shot": 26
+ },
+ {
+  "start": 116.265,
+  "end": 122.715,
+  "text": "By ten, someone asks a prison guard to open the doors. By eleven, every prison in the country is empty.",
+  "speaker": "narrator",
+  "shot": 27
+ },
+ {
+  "start": 123.515,
+  "end": 130.907,
+  "text": "Airports are worse. A passenger asks the pilot to go to Hawaii. So the flight to Chicago lands in Honolulu.",
+  "speaker": "narrator",
+  "shot": 28
+ },
+ {
+  "start": 131.707,
+  "end": 134.746,
+  "text": "Then it takes off again, because someone else asked for Paris.",
+  "speaker": "narrator",
+  "shot": 29
+ },
+ {
+  "start": 135.546,
+  "end": 140.547,
+  "text": "Restaurants close by half past ten. Every customer asks for their meal on the house.",
+  "speaker": "narrator",
+  "shot": 30
+ },
+ {
+  "start": 141.347,
+  "end": 146.946,
+  "text": "Eleven AM. You walk into work, three hours late. Greg is waiting at your desk.",
+  "speaker": "narrator",
+  "shot": 31
+ },
+ {
+  "start": 147.546,
+  "end": 148.15,
+  "text": "Where were you?",
+  "speaker": "boss",
+  "shot": 32
+ },
+ {
+  "start": 148.846,
+  "end": 152.091,
+  "text": "Usually, you'd apologise. Today, you get an idea.",
+  "speaker": "narrator",
+  "shot": 33
+ },
+ {
+  "start": 152.691,
+  "end": 154.096,
+  "text": "Greg\u2026 can I have a raise?",
+  "speaker": "you",
+  "shot": 34
+ },
+ {
+  "start": 154.546,
+  "end": 157.111,
+  "text": "Greg's face fights it. His mouth loses.",
+  "speaker": "narrator",
+  "shot": 35
+ },
+ {
+  "start": 157.711,
+  "end": 158.769,
+  "text": "Yes. Double.",
+  "speaker": "boss",
+  "shot": 36
+ },
+ {
+  "start": 159.219,
+  "end": 164.562,
+  "text": "Mike heard that. Mike asks for triple. Then the whole office lines up at Greg's desk.",
+  "speaker": "narrator",
+  "shot": 37
+ },
+ {
+  "start": 165.012,
+  "end": 170.088,
+  "text": "Then Dana from accounting walks past the line and asks the only question that matters.",
+  "speaker": "narrator",
+  "shot": 38
+ },
+ {
+  "start": 170.688,
+  "end": 171.929,
+  "text": "Greg, can I have the company?",
+  "speaker": "dana",
+  "shot": 39
+ },
+ {
+  "start": 172.729,
+  "end": 174.261,
+  "text": "He signs it over on a napkin.",
+  "speaker": "narrator",
+  "shot": 40
+ },
+ {
+  "start": 174.711,
+  "end": 175.909,
+  "text": "Greg runs after her.",
+  "speaker": "narrator",
+  "shot": 41
+ },
+ {
+  "start": 176.509,
+  "end": 177.287,
+  "text": "Can I have it back?",
+  "speaker": "boss",
+  "shot": 42
+ },
+ {
+  "start": 177.809,
+  "end": 185.767,
+  "text": "She can't say no either. She hands him the napkin. So she asks for it again. He hands it back. Four times.",
+  "speaker": "narrator",
+  "shot": 43
+ },
+ {
+  "start": 186.217,
+  "end": 187.499,
+  "text": "Then Dana gets smart.",
+  "speaker": "narrator",
+  "shot": 44
+ },
+ {
+  "start": 188.099,
+  "end": 190.376,
+  "text": "Greg, can you never ask me for anything again?",
+  "speaker": "dana",
+  "shot": 45
+ },
+ {
+  "start": 190.976,
+  "end": 191.787,
+  "text": "\u2026Yes.",
+  "speaker": "boss",
+  "shot": 46
+ },
+ {
+  "start": 192.626,
+  "end": 193.772,
+  "text": "And that's the end of Greg.",
+  "speaker": "narrator",
+  "shot": 47
+ },
+ {
+  "start": 194.222,
+  "end": 199.532,
+  "text": "Dana climbs onto a desk. She's the boss now. And she's figured it out faster than anyone.",
+  "speaker": "narrator",
+  "shot": 48
+ },
+ {
+  "start": 200.132,
+  "end": 201.573,
+  "text": "Can everyone give their raises back?",
+  "speaker": "dana",
+  "shot": 49
+ },
+ {
+  "start": 202.023,
+  "end": 204.326,
+  "text": "Forty people say yes. Including you.",
+  "speaker": "narrator",
+  "shot": 50
+ },
+ {
+  "start": 204.926,
+  "end": 209.837,
+  "text": "And can you all work every night this week? Starting tonight. Nine o'clock.",
+  "speaker": "dana",
+  "shot": 51
+ },
+ {
+  "start": 210.287,
+  "end": 212.22,
+  "text": "Forty people say yes again.",
+  "speaker": "narrator",
+  "shot": 52
+ },
+ {
+  "start": 213.02,
+  "end": 220.467,
+  "text": "By noon, Greg is sweeping the floor. Dana has his office. And your nights belong to the woman who used to borrow your stapler.",
+  "speaker": "narrator",
+  "shot": 53
+ },
+ {
+  "start": 221.267,
+  "end": 226.678,
+  "text": "One PM. The whole office is watching the news. That's how the world finds out it works through a screen.",
+  "speaker": "narrator",
+  "shot": 54
+ },
+ {
+  "start": 227.128,
+  "end": 229.451,
+  "text": "A man on Channel 9 leans into the camera.",
+  "speaker": "narrator",
+  "shot": 55
+ },
+ {
+  "start": 230.051,
+  "end": 231.832,
+  "text": "If you can hear me, send me one dollar.",
+  "speaker": "tvman",
+  "shot": 56
+ },
+ {
+  "start": 232.632,
+  "end": 238.034,
+  "text": "Forty million phones open at once. Including yours. By 1:05, he's a billionaire.",
+  "speaker": "narrator",
+  "shot": 57
+ },
+ {
+  "start": 238.834,
+  "end": 245.574,
+  "text": "A pizza chain sees it and asks everyone watching to order a large. By two, the country is out of cheese.",
+  "speaker": "narrator",
+  "shot": 58
+ },
+ {
+  "start": 246.374,
+  "end": 254.295,
+  "text": "Then every channel wants a piece. Buy this. Vote for me. Quit your job. People who were watching cartoons are selling their houses.",
+  "speaker": "narrator",
+  "shot": 59
+ },
+ {
+  "start": 255.095,
+  "end": 258.517,
+  "text": "So at three, the President goes on air. One sentence.",
+  "speaker": "narrator",
+  "shot": 60
+ },
+ {
+  "start": 259.117,
+  "end": 261.983,
+  "text": "Please turn off your TV, and don't turn it back on until tomorrow.",
+  "speaker": "president",
+  "shot": 61
+ },
+ {
+  "start": 262.783,
+  "end": 267.84,
+  "text": "Three hundred million screens go black. It's the best request anyone makes all day.",
+  "speaker": "narrator",
+  "shot": 62
+ },
+ {
+  "start": 268.64,
+  "end": 272.168,
+  "text": "It also means nobody can warn anyone about what happens next.",
+  "speaker": "narrator",
+  "shot": 63
+ },
+ {
+  "start": 272.968,
+  "end": 277.117,
+  "text": "Four PM. Mike runs back into the office. He's pale.",
+  "speaker": "narrator",
+  "shot": 64
+ },
+ {
+  "start": 277.717,
+  "end": 280.817,
+  "text": "A guy on the street asked for my wallet. Then my house keys.",
+  "speaker": "mike",
+  "shot": 65
+ },
+ {
+  "start": 281.267,
+  "end": 285.975,
+  "text": "So you go with him to get them back. You find the guy two blocks away, in a long coat.",
+  "speaker": "narrator",
+  "shot": 66
+ },
+ {
+  "start": 286.425,
+  "end": 288.796,
+  "text": "You open your mouth to ask. He's faster.",
+  "speaker": "narrator",
+  "shot": 67
+ },
+ {
+  "start": 289.396,
+  "end": 290.701,
+  "text": "Can I have your wallet too?",
+  "speaker": "stranger",
+  "shot": 68
+ },
+ {
+  "start": 291.151,
+  "end": 296.104,
+  "text": "Your hand is already holding it out. That's when you learn the most important rule of the day.",
+  "speaker": "narrator",
+  "shot": 69
+ },
+ {
+  "start": 296.904,
+  "end": 298.24,
+  "text": "Whoever asks first, wins.",
+  "speaker": "narrator",
+  "shot": 70
+ },
+ {
+  "start": 299.04,
+  "end": 303.573,
+  "text": "By five, the whole city knows it. Strangers shout requests across the street.",
+  "speaker": "narrator",
+  "shot": 71
+ },
+ {
+  "start": 304.023,
+  "end": 308.248,
+  "text": "People walk with their hands over their mouths. Nobody makes eye contact.",
+  "speaker": "narrator",
+  "shot": 72
+ },
+ {
+  "start": 308.698,
+  "end": 315.311,
+  "text": "Then Mike shoves his earbuds in and turns the music all the way up. Because if you can't hear the question, it can't touch you.",
+  "speaker": "narrator",
+  "shot": 73
+ },
+ {
+  "start": 316.111,
+  "end": 323.388,
+  "text": "It works. By six, everyone in the city has music blasting in their ears. It's the quietest rush hour in history.",
+  "speaker": "narrator",
+  "shot": 74
+ },
+ {
+  "start": 323.838,
+  "end": 330.505,
+  "text": "Which gives you an idea. You find the stranger again. He's got earbuds in too. You walk up behind him and pull one out.",
+  "speaker": "narrator",
+  "shot": 75
+ },
+ {
+  "start": 331.105,
+  "end": 332.296,
+  "text": "Can we have everything back?",
+  "speaker": "you",
+  "shot": 76
+ },
+ {
+  "start": 332.746,
+  "end": 339.095,
+  "text": "He empties his pockets onto the sidewalk. Mike's wallet. Mike's keys. Yours. And forty other wallets.",
+  "speaker": "narrator",
+  "shot": 77
+ },
+ {
+  "start": 339.545,
+  "end": 343.236,
+  "text": "Mike runs home with his keys. Ten minutes later, he calls you.",
+  "speaker": "narrator",
+  "shot": 78
+ },
+ {
+  "start": 343.836,
+  "end": 345.415,
+  "text": "There's a family in my living room.",
+  "speaker": "mike",
+  "shot": 79
+ },
+ {
+  "start": 346.215,
+  "end": 351.767,
+  "text": "At noon, they knocked and asked to move in. His roommate said yes. They've already painted the kitchen.",
+  "speaker": "narrator",
+  "shot": 80
+ },
+ {
+  "start": 352.217,
+  "end": 357.129,
+  "text": "You walk home with your music up and your wallet back. For the first time all day, you're winning.",
+  "speaker": "narrator",
+  "shot": 81
+ },
+ {
+  "start": 357.929,
+  "end": 362.439,
+  "text": "Eight PM. Twelve hours left. The banks are empty. The prisons are empty.",
+  "speaker": "narrator",
+  "shot": 82
+ },
+ {
+  "start": 362.889,
+  "end": 369.4,
+  "text": "And the billionaire from Channel 9 is broke again. Because at seven, someone knocked on his door and asked for the money back.",
+  "speaker": "narrator",
+  "shot": 83
+ },
+ {
+  "start": 370.2,
+  "end": 378.909,
+  "text": "So people start asking for the big things. A man on a rooftop asks the whole street for their shoes. A woman asks her ex to take her back.",
+  "speaker": "narrator",
+  "shot": 84
+ },
+ {
+  "start": 379.709,
+  "end": 382.351,
+  "text": "By nine, someone has asked the mayor for the city.",
+  "speaker": "narrator",
+  "shot": 85
+ },
+ {
+  "start": 383.151,
+  "end": 385.101,
+  "text": "He signs it over. On a napkin.",
+  "speaker": "narrator",
+  "shot": 86
+ },
+ {
+  "start": 385.901,
+  "end": 391.189,
+  "text": "You get home. Earbuds in. Door locked. At least here, nobody can ask you for anything.",
+  "speaker": "narrator",
+  "shot": 87
+ },
+ {
+  "start": 391.639,
+  "end": 393.839,
+  "text": "Riley gently takes one earbud out.",
+  "speaker": "narrator",
+  "shot": 88
+ },
+ {
+  "start": 394.289,
+  "end": 399.389,
+  "text": "Usually, Riley lets things go. Today, she has five years of questions saved up.",
+  "speaker": "narrator",
+  "shot": 89
+ },
+ {
+  "start": 399.989,
+  "end": 401.333,
+  "text": "Will you come to my sister's wedding?",
+  "speaker": "riley",
+  "shot": 90
+ },
+ {
+  "start": 401.783,
+  "end": 404.143,
+  "text": "You've said no for six months. Not tonight.",
+  "speaker": "narrator",
+  "shot": 91
+ },
+ {
+  "start": 404.743,
+  "end": 405.13,
+  "text": "Yes.",
+  "speaker": "you",
+  "shot": 92
+ },
+ {
+  "start": 406.043,
+  "end": 408.457,
+  "text": "She smiles. So she tries a bigger one.",
+  "speaker": "narrator",
+  "shot": 93
+ },
+ {
+  "start": 409.057,
+  "end": 411.329,
+  "text": "Will you stop working weekends? For us?",
+  "speaker": "riley",
+  "shot": 94
+ },
+ {
+  "start": 411.929,
+  "end": 412.396,
+  "text": "Yes.",
+  "speaker": "you",
+  "shot": 95
+ },
+ {
+  "start": 413.229,
+  "end": 416.689,
+  "text": "And for one second, it's the best night of your relationship.",
+  "speaker": "narrator",
+  "shot": 96
+ },
+ {
+  "start": 417.489,
+  "end": 422.366,
+  "text": "Then the clock hits nine. Your legs stand up on their own. Your hand grabs your coat.",
+  "speaker": "narrator",
+  "shot": 97
+ },
+ {
+  "start": 422.966,
+  "end": 424.321,
+  "text": "Where are you going? Will you stay?",
+  "speaker": "riley",
+  "shot": 98
+ },
+ {
+  "start": 424.771,
+  "end": 429.849,
+  "text": "Your body stops in the doorway. Two requests. One body. But Dana asked first.",
+  "speaker": "narrator",
+  "shot": 99
+ },
+ {
+  "start": 430.299,
+  "end": 435.157,
+  "text": "Your legs carry you out the door. Riley watches you choose your boss over her. Again.",
+  "speaker": "narrator",
+  "shot": 100
+ },
+ {
+  "start": 435.607,
+  "end": 446.723,
+  "text": "You work all night. At midnight, Dana asks for coffee. At two, a report. At four, she asks you to re-file the whole archive by hand. You say yes every time.",
+  "speaker": "narrator",
+  "shot": 101
+ },
+ {
+  "start": 447.523,
+  "end": 449.105,
+  "text": "And at 8 AM, it ends.",
+  "speaker": "narrator",
+  "shot": 102
+ },
+ {
+  "start": 449.905,
+  "end": 456.148,
+  "text": "All over the city, people try the word they've missed for a whole day. The bank teller. The police. Dave.",
+  "speaker": "narrator",
+  "shot": 103
+ },
+ {
+  "start": 456.748,
+  "end": 457.09,
+  "text": "No.",
+  "speaker": "dave",
+  "shot": 104
+ },
+ {
+  "start": 458.198,
+  "end": 458.562,
+  "text": "No!",
+  "speaker": "teller",
+  "shot": 105
+ },
+ {
+  "start": 459.648,
+  "end": 460.672,
+  "text": "Absolutely not.",
+  "speaker": "cop",
+  "shot": 106
+ },
+ {
+  "start": 461.122,
+  "end": 470.43,
+  "text": "You can say no again. So you run home. Riley's at the kitchen table, still in yesterday's clothes. She doesn't ask you anything. She's done asking.",
+  "speaker": "narrator",
+  "shot": 107
+ },
+ {
+  "start": 470.88,
+  "end": 472.449,
+  "text": "Your phone buzzes. Dana.",
+  "speaker": "narrator",
+  "shot": 108
+ },
+ {
+  "start": 473.049,
+  "end": 474.049,
+  "text": "Can you stay late tonight?",
+  "speaker": "dana",
+  "shot": 109
+ },
+ {
+  "start": 474.499,
+  "end": 477.625,
+  "text": "Riley looks up. Nothing's stopping you now. One word.",
+  "speaker": "narrator",
+  "shot": 110
+ },
+ {
+  "start": 478.075,
+  "end": 479.026,
+  "text": "You say yes.",
+  "speaker": "narrator",
+  "shot": 111
+ },
+ {
+  "start": 479.875,
+  "end": 484.587,
+  "text": "Who's the one person you can't say no to? Tell me in the comments. And subscribe.",
+  "speaker": "narrator",
+  "shot": 112
+ }
+]

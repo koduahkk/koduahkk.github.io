@@ -132,11 +132,16 @@ Iffingo · ~8.5–9 min · 1080p light mode · narrator Alice, men Liam, women J
 **NARRATOR:** Which gives you an idea. You find the stranger again. He's got earbuds in too. You walk up behind him and pull one out.
 **YOU:** "Can we have everything back?"
 **NARRATOR:** He empties his pockets onto the sidewalk. Mike's wallet. Mike's keys. Yours. And forty other wallets.
+**NARRATOR:** Mike runs home with his keys. Ten minutes later, he calls you.
+**MIKE:** "There's a family in my living room."
+**NARRATOR:** At noon, they knocked and asked to move in. His roommate said yes. They've already painted the kitchen.
 **NARRATOR:** You walk home with your music up and your wallet back. For the first time all day, you're winning.
 
 ### 8:00 PM — twelve hours left
 **NARRATOR:** Eight PM. Twelve hours left. The banks are empty. The prisons are empty.
 **NARRATOR:** And the billionaire from Channel 9 is broke again. Because at seven, someone knocked on his door and asked for the money back.
+**NARRATOR:** So people start asking for the big things. A man on a rooftop asks the whole street for their shoes. A woman asks her ex to take her back. By nine, someone has asked the mayor for the city.
+**NARRATOR:** He signs it over. On a napkin.
 
 ### 9:00 PM — home
 **NARRATOR:** You get home. Earbuds in. Door locked. At least here, nobody can ask you for anything.
