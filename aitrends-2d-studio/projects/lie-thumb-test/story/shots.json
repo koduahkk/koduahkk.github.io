@@ -1,0 +1,47 @@
+{
+ "title": "thumbnail",
+ "duration": 6,
+ "shots": [
+  {
+   "id": "tA",
+   "start": 0,
+   "end": 2,
+   "line": "",
+   "scene": "thumb A",
+   "set": "none",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "params": {}
+  },
+  {
+   "id": "tB",
+   "start": 2,
+   "end": 4,
+   "line": "",
+   "scene": "thumb B",
+   "set": "none",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "params": {}
+  },
+  {
+   "id": "tC",
+   "start": 4,
+   "end": 6,
+   "line": "",
+   "scene": "thumb C",
+   "set": "none",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "params": {}
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
