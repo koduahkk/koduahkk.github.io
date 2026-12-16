@@ -9,3 +9,4 @@
 - **Voices (ElevenLabs)**: narrator Alice `Xb7hH8MSUJpSbSDYk0k2`, male characters Liam `TX3LPaxmHKxFdv7VOQHJ`, female characters Jessica `cgSgspJ2msm6clMCkdW9`. Free plan: built-in voices only. The key is a proxy-injected network secret, so use `ELEVENLABS_API_KEY=proxy-injected`.
 - In this cloud container, run `export PW_CHROMIUM=/opt/pw-browsers/chromium` before `node render.mjs`.
 - Don't commit `node_modules/` or `build/`. Commit the final MP4 from `out/`.
+- **Thumbnails**: use the `viral-thumbnails` skill. Always generate 3 concepts (story moments, extreme faces, ≤2 words) and make a recommendation; polish only the one the user picks.
