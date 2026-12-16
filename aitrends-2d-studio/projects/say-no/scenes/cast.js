@@ -38,5 +38,9 @@ Object.assign(CAST, {
   tvman:     { top: 'suit', color: '#3a7ae0', color2: '#f2c21a', head: 'none' },                  // Channel 9 man — bright blue suit
   president: { top: 'suit', color: '#1f2a44', color2: '#d64a33', head: 'none' },
   cop:       { top: 'suit', color: '#22346a', color2: '#22346a', head: 'cap', headColor: '#22346a' },
+  convict:   { top: 'tracksuit', color: '#f07a1a', color2: '#ffd2a8', head: 'none' },             // escaped prisoner — orange jumpsuit
+  romeo:     { top: 'tshirt', color: '#c94f4f', head: 'none' },                                    // man on his knees — red shirt
+  jenny:     { top: 'dress', color: '#7fb3e6', head: 'ponytail' },                                // Jenny — light blue dress
+  marcus:    { top: 'suit', color: '#5b4636', color2: '#e0c9a6', head: 'none' },                  // Marcus, Riley's ex — brown suit
   teller:    { top: 'dress', color: '#5aa6a0', head: 'bun' },
 });

@@ -1,0 +1,2938 @@
+{
+ "title": "What If Nobody Could Say No for 24 Hours?",
+ "duration": 482.239,
+ "characters": {
+  "you": {
+   "voice_type": "m"
+  },
+  "riley": {
+   "voice_type": "f"
+  },
+  "dave": {
+   "voice_type": "m"
+  },
+  "boss": {
+   "voice_type": "m"
+  },
+  "dana": {
+   "voice_type": "f"
+  },
+  "mike": {
+   "voice_type": "m"
+  },
+  "tvman": {
+   "voice_type": "m"
+  },
+  "president": {
+   "voice_type": "m"
+  },
+  "convict": {
+   "voice_type": "m"
+  },
+  "teen": {
+   "voice_type": "m"
+  },
+  "waitress": {
+   "voice_type": "f"
+  },
+  "bouncer": {
+   "voice_type": "m"
+  },
+  "teller": {
+   "voice_type": "f"
+  },
+  "cop": {
+   "voice_type": "m"
+  },
+  "romeo": {
+   "voice_type": "m"
+  },
+  "jenny": {
+   "voice_type": "f"
+  },
+  "marcus": {
+   "voice_type": "m"
+  },
+  "stranger": {
+   "voice_type": "m"
+  },
+  "your bank": {
+   "voice_type": "f"
+  }
+ },
+ "shots": [
+  {
+   "index": 0,
+   "start": 0.0,
+   "end": 5.587,
+   "line": "Monday, 7:59 AM. Riley asks if you'll come to her sister's wedding on Saturday.",
+   "scene": "kitchen",
+   "clock": "7:59 AM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.36,
+     "face": "smile",
+     "pose": "explain"
+    },
+    {
+     "who": "you",
+     "x": 0.64,
+     "facing": -1,
+     "face": "neutral",
+     "pose": "phone"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.35
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 1,
+   "start": 5.587,
+   "end": 7.127,
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Please? It would mean a lot.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.1894557823129253,
+     "_cps": 27.694326229204865
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "start": 7.127,
+   "end": 8.835,
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "I can't. Work.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.358095238095238,
+     "_cps": 12.127712234964113
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "start": 8.835,
+   "end": 12.844,
+   "line": "It's the last time anyone on Earth says no for twenty-four hours.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "down"
+   },
+   "camera": "push",
+   "sfx": [
+    [
+     0.2,
+     "stinger",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 4,
+   "start": 12.844,
+   "end": 15.39,
+   "line": "One minute later, your neighbour Dave knocks.",
+   "scene": "warm",
+   "set": "hallway",
+   "clock": "8:00 AM",
+   "cast": [
+    {
+     "who": "dave",
+     "x": 0.32,
+     "face": "happy",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.4
+   ],
+   "sfx": [
+    [
+     0.3,
+     "hit",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 5,
+   "start": 15.39,
+   "end": 16.866,
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "dave",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "dave",
+     "text": "Hey. Can I borrow your car?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.1256916099773242,
+     "_cps": 28.217946727872306
+    }
+   ],
+   "set": "hallway"
+  },
+  {
+   "index": 6,
+   "start": 16.866,
+   "end": 19.886,
+   "line": "You open your mouth to say no. It says something else.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "set": "hallway",
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 7,
+   "start": 19.886,
+   "end": 21.086,
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Sure.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.3701814058956916,
+     "_cps": 15.890460318890192
+    }
+   ],
+   "set": "hallway",
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ]
+  },
+  {
+   "index": 8,
+   "start": 21.086,
+   "end": 25.583,
+   "line": "Your hand gives him the keys. You watch it happen, like it's someone else's hand.",
+   "scene": "warm",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "dave",
+     "x": 0.36,
+     "face": "joy",
+     "pose": "reach"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "afraid",
+     "pose": "reach"
+    }
+   ],
+   "props": [
+    {
+     "kind": "keys",
+     "x": 0.49
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 9,
+   "start": 25.583,
+   "end": 28.183,
+   "line": "Starting now, nobody can refuse a request.",
+   "scene": "paper",
+   "title": "Nobody can say *no*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 10,
+   "start": 28.183,
+   "end": 38.471,
+   "line": "Not with a word. Not with a head shake. Not by walking away. Ask anyone for anything, and their body does it. For the next twenty-four hours.",
+   "scene": "card",
+   "heading": "For *24 hours*",
+   "icon": {
+    "kind": "xstamp",
+    "text": "NO"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 11,
+   "start": 38.471,
+   "end": 42.573,
+   "line": "At first, it's funny. A kid asks the ice cream man for a free cone.",
+   "scene": "street",
+   "clock": "8:10 AM",
+   "cast": [
+    {
+     "who": "icecream",
+     "x": 0.32,
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy",
+     "pose": "reach"
+    }
+   ],
+   "props": [
+    {
+     "kind": "icetruck",
+     "x": 0.2
+    }
+   ],
+   "mood": [
+    "playful",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 12,
+   "start": 42.573,
+   "end": 46.783,
+   "line": "By 8:20, every kid on the street has one, and the truck is empty.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "icecream",
+     "x": 0.22,
+     "face": "afraid",
+     "pose": "handsOnHead"
+    },
+    {
+     "who": "kid",
+     "x": 0.45,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer"
+    },
+    {
+     "who": "kid2",
+     "x": 0.62,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer"
+    },
+    {
+     "who": "kid3",
+     "x": 0.8,
+     "facing": -1,
+     "face": "joy",
+     "pose": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "kind": "icetruck",
+     "x": 0.1
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 13,
+   "start": 46.783,
+   "end": 53.171,
+   "line": "By nine, it isn't funny. A man walks into a bank and asks for all the money. The teller can't say no.",
+   "scene": "city",
+   "clock": "9:00 AM",
+   "cast": [
+    {
+     "who": "robber",
+     "x": 0.35,
+     "face": "smirk",
+     "pose": "explain"
+    },
+    {
+     "who": "teller",
+     "x": 0.65,
+     "facing": -1,
+     "face": "afraid",
+     "pose": "holdFront"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 14,
+   "start": 53.171,
+   "end": 58.03,
+   "line": "Your phone buzzes. It's your bank.",
+   "scene": "warm",
+   "set": "hallway",
+   "icon": {
+    "kind": "phone",
+    "from": "Your Bank",
+    "text": "Your account balance: $0.00"
+   },
+   "bubbles": [
+    {
+     "who": "your bank",
+     "text": "Your account balance: $0.00",
+     "speak": true,
+     "_at": 2.467800453514739,
+     "_len": 2.240408163265306,
+     "_cps": 14.17808879791669
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "start": 58.03,
+   "end": 60.953,
+   "line": "Your bank. Your savings. Gone in a duffel bag.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "set": "hallway",
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 16,
+   "start": 60.953,
+   "end": 64.536,
+   "line": "You call the bank. A recording picks up.",
+   "scene": "warm",
+   "set": "hallway",
+   "icon": {
+    "kind": "phone",
+    "from": "Your Bank",
+    "text": "Can you please hold?"
+   },
+   "bubbles": [
+    {
+     "who": "your bank",
+     "text": "Can you please hold?",
+     "speak": true,
+     "_at": 2.6679591836734695,
+     "_len": 0.7651473922902494,
+     "_cps": 30.75147612315234
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "start": 64.536,
+   "end": 70.229,
+   "line": "You hold. You can't hang up. Forty minutes of the same song, and your thumb never moves.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "set": "hallway",
+   "sfx": [
+    [
+     0.3,
+     "tick",
+     -14
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 18,
+   "start": 70.229,
+   "end": 73.192,
+   "line": "Because the whole world runs on one tiny word.",
+   "scene": "card",
+   "heading": "The world runs on *NO*",
+   "icon": {
+    "kind": "gears",
+    "text": "NO"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 19,
+   "start": 73.192,
+   "end": 74.744,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "No, you can't have a raise.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.20156462585034,
+     "_cps": 26.43611937216714
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "start": 74.744,
+   "end": 76.137,
+   "line": "",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "waitress",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "bubbles": [
+    {
+     "who": "waitress",
+     "text": "Sorry, we're closed.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.0429251700680273,
+     "_cps": 22.560977949329885
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "start": 76.137,
+   "end": 77.985,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "bouncer",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "bouncer",
+     "text": "No. You're not on the list.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.4984580498866213,
+     "_cps": 21.198261696252604
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "start": 77.985,
+   "end": 82.464,
+   "line": "Take that word away, and people don't just get generous. They get robbed.",
+   "scene": "paper",
+   "title": "Not generous. *Robbed*.",
+   "hide_title": true,
+   "bubbles": []
+  },
+  {
+   "index": 23,
+   "start": 82.464,
+   "end": 85.854,
+   "line": "So now you need your car more than ever. You call Dave.",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "uneasy"
+   },
+   "set": "hallway",
+   "mood": [
+    "playful",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 24,
+   "start": 85.854,
+   "end": 87.1,
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Can you bring it back?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.8955555555555555,
+     "_cps": 28.90089038096628
+    }
+   ],
+   "set": "hallway"
+  },
+  {
+   "index": 25,
+   "start": 87.1,
+   "end": 91.864,
+   "line": "He's already turning around. But at a red light, a teenager knocks on his window.",
+   "scene": "city",
+   "closeup": {
+    "who": "dave",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 26,
+   "start": 91.864,
+   "end": 93.066,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "teen",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "teen",
+     "text": "Can I have your car?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.8514512471655329,
+     "_cps": 27.63447918249566
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "start": 93.066,
+   "end": 98.724,
+   "line": "Dave hands it over. The kid is sixteen. He doesn't have a licence. He does have your car.",
+   "scene": "city",
+   "closeup": {
+    "who": "dave",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 28,
+   "start": 98.724,
+   "end": 104.213,
+   "line": "By 9:30, your car has had five drivers. The last one is on the highway to Ohio.",
+   "scene": "card",
+   "heading": "*Five* drivers",
+   "icon": {
+    "kind": "carmap",
+    "n": 5
+   },
+   "bubbles": []
+  },
+  {
+   "index": 29,
+   "start": 104.213,
+   "end": 109.165,
+   "line": "You walk to work. Three miles. And somewhere around mile two, you stop being scared.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "from_x": -0.2,
+     "face": "down"
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "footstep",
+     -12
+    ],
+    [
+     0.5,
+     "footstep",
+     -12
+    ],
+    [
+     0.9,
+     "footstep",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 30,
+   "start": 109.165,
+   "end": 111.422,
+   "line": "Because you realise it works both ways.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "camera": "push",
+   "sfx": [
+    [
+     0.2,
+     "shimmer",
+     -14
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 31,
+   "start": 111.422,
+   "end": 114.184,
+   "line": "Eleven AM. Greg is waiting at your desk.",
+   "scene": "office",
+   "clock": "11:00 AM",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.34,
+     "face": "angry",
+     "pose": "crossArms"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "smirk",
+     "from_x": 0.95
+    }
+   ],
+   "mood": [
+    "playful",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 32,
+   "start": 114.184,
+   "end": 115.384,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Where were you?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.6982086167800453,
+     "_cps": 25.274765162471084
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "start": 115.384,
+   "end": 118.189,
+   "line": "Usually, you'd apologise. Today, you ask.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 34,
+   "start": 118.189,
+   "end": 119.674,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Greg, can I have a raise?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.1353514739229025,
+     "_cps": 25.905426981353965
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "start": 119.674,
+   "end": 122.31,
+   "line": "Greg's face fights it. His mouth loses.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 36,
+   "start": 122.31,
+   "end": 123.675,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Yes. Double.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.014671201814059,
+     "_cps": 13.913519013433698
+    }
+   ],
+   "sfx": [
+    [
+     0.6,
+     "counter",
+     -12
+    ]
+   ]
+  },
+  {
+   "index": 37,
+   "start": 123.675,
+   "end": 132.668,
+   "line": "So you ask for more. A corner office. A company car, to replace the one in Ohio. Every Friday off. Greg says yes to all of it.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.4,
+     "face": "joy",
+     "pose": "point"
+    },
+    {
+     "who": "boss",
+     "x": 0.62,
+     "facing": -1,
+     "face": "sweaty",
+     "pose": "holdFront"
+    }
+   ],
+   "sfx": [
+    [
+     0.8,
+     "ding",
+     -16
+    ],
+    [
+     1.8,
+     "ding",
+     -16
+    ],
+    [
+     2.8,
+     "ding",
+     -16
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 38,
+   "start": 132.668,
+   "end": 137.551,
+   "line": "Mike watches you do it. Then the whole office lines up at Greg's desk.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.16,
+     "face": "afraid"
+    },
+    {
+     "who": "mike",
+     "x": 0.36,
+     "facing": -1,
+     "face": "joy",
+     "pose": "reach"
+    },
+    {
+     "who": "ben",
+     "x": 0.54,
+     "facing": -1,
+     "face": "happy"
+    },
+    {
+     "who": "tasha",
+     "x": 0.7,
+     "facing": -1,
+     "face": "happy"
+    },
+    {
+     "who": "you",
+     "x": 0.86,
+     "facing": -1,
+     "face": "joy"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 39,
+   "start": 137.551,
+   "end": 146.211,
+   "line": "Dana from accounting has sat next to Greg's office for eleven years. Every year, she asked for a promotion. Every year, Greg said no.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 40,
+   "start": 146.211,
+   "end": 150.878,
+   "line": "So Dana walks past the line and asks the only question that matters.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "camera": "push",
+   "mood": [
+    "tension",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 41,
+   "start": 150.878,
+   "end": 152.448,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "Greg, can I have the company?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.2203854875283446,
+     "_cps": 27.956450980027828
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "start": 152.448,
+   "end": 154.426,
+   "line": "He signs it over on a napkin.",
+   "scene": "card",
+   "heading": "On a *napkin*",
+   "icon": {
+    "kind": "napkin",
+    "text": "THE COMPANY \u2192 DANA"
+   },
+   "sfx": [
+    [
+     0.6,
+     "stinger",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 43,
+   "start": 154.426,
+   "end": 155.634,
+   "line": "Greg runs after her.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 44,
+   "start": 155.634,
+   "end": 156.873,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "Can I have it back?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.8897732426303855,
+     "_cps": 25.12206493239769
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "start": 156.873,
+   "end": 163.633,
+   "line": "She can't say no either. She hands it back. So she asks again. He hands it over. Four times.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.4,
+     "face": "angry",
+     "pose": "reach"
+    },
+    {
+     "who": "boss",
+     "x": 0.6,
+     "facing": -1,
+     "face": "sweaty",
+     "pose": "reach"
+    }
+   ],
+   "props": [
+    {
+     "kind": "napkin",
+     "x": 0.5,
+     "flip": true
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 46,
+   "start": 163.633,
+   "end": 165.087,
+   "line": "Then Dana gets smart.",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "thinking"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 47,
+   "start": 165.087,
+   "end": 167.516,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "Greg, can you never ask me for anything again?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.079138321995465,
+     "_cps": 26.02888248766624
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "start": 167.516,
+   "end": 168.716,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "down"
+   },
+   "bubbles": [
+    {
+     "who": "boss",
+     "text": "\u2026Yes.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.7280272108843537,
+     "_cps": 8.079853133553925
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "start": 168.716,
+   "end": 170.262,
+   "line": "And that's the end of Greg.",
+   "scene": "paper",
+   "title": "The end of *Greg*.",
+   "hide_title": true,
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 50,
+   "start": 170.262,
+   "end": 174.067,
+   "line": "Dana climbs onto a desk. She learned the trick by watching you.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.5,
+     "face": "smirk",
+     "pose": "explain",
+     "y": 0.71
+    },
+    {
+     "who": "mike",
+     "x": 0.22,
+     "face": "uneasy"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "uneasy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "desk",
+     "x": 0.5
+    }
+   ],
+   "mood": [
+    "dark",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 51,
+   "start": 174.067,
+   "end": 176.087,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "Can everyone give back what they asked for?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.6708616780045351,
+     "_cps": 30.276734429946234
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "start": 176.087,
+   "end": 178.905,
+   "line": "Your raise. Your office. Your Fridays. Gone.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "down"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 53,
+   "start": 178.905,
+   "end": 183.732,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "And can you all work every night this week? Starting tonight. Nine o'clock.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 4.476326530612245,
+     "_cps": 19.711541040232998
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "start": 183.732,
+   "end": 186.579,
+   "line": "Forty people say yes. Including you.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.2,
+     "face": "down"
+    },
+    {
+     "who": "ben",
+     "x": 0.4,
+     "face": "down"
+    },
+    {
+     "who": "tasha",
+     "x": 0.6,
+     "face": "down"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "down"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 55,
+   "start": 186.579,
+   "end": 190.057,
+   "line": "Nine o'clock. Tonight. Your body is already on the schedule.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "9:00|TONIGHT"
+   },
+   "alarm": true,
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 56,
+   "start": 190.057,
+   "end": 195.421,
+   "line": "One PM. The office TV is on. That's how the world finds out it works through a screen.",
+   "scene": "office",
+   "clock": "1:00 PM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.25,
+     "face": "surprised"
+    },
+    {
+     "who": "you",
+     "x": 0.45,
+     "face": "surprised"
+    },
+    {
+     "who": "dana",
+     "x": 0.65,
+     "face": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tv",
+     "x": 0.85
+    }
+   ],
+   "mood": [
+    "mystery",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 57,
+   "start": 195.421,
+   "end": 197.851,
+   "line": "A man on Channel 9 leans into the camera.",
+   "scene": "city",
+   "closeup": {
+    "who": "tvman",
+    "x": 0.5,
+    "face": "smirk",
+    "label": "Channel 9 news",
+    "news": "LIVE: ASK ANYTHING"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 58,
+   "start": 197.851,
+   "end": 200.291,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "tvman",
+    "x": 0.5,
+    "face": "smirk",
+    "label": "Channel 9 news",
+    "news": "LIVE: ASK ANYTHING"
+   },
+   "bubbles": [
+    {
+     "who": "tvman",
+     "text": "If you can hear me, send me one dollar.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.089909297052154,
+     "_cps": 21.95423170081791
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "start": 200.291,
+   "end": 206.245,
+   "line": "Forty million people do. Including you. With your last dollar. By 1:05, he's a billionaire.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "sfx": [
+    [
+     0.4,
+     "counter",
+     -10
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 60,
+   "start": 206.245,
+   "end": 210.95,
+   "line": "By two, people figure out phones work too. Your phone rings. A stranger.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.5,
+     "face": "uneasy",
+     "pose": "phone"
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "phonering",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 61,
+   "start": 210.95,
+   "end": 212.889,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "stranger",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "stranger",
+     "text": "Can you read me your bank password?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.5893197278911564,
+     "_cps": 25.908235999103663
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "start": 212.889,
+   "end": 218.898,
+   "line": "You read it to him. There's nothing left in there. For the first time today, being broke saves you.",
+   "scene": "office",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 63,
+   "start": 218.898,
+   "end": 223.611,
+   "line": "At 1:20, he asks for a house. Eleven people mail him their keys.",
+   "scene": "city",
+   "closeup": {
+    "who": "tvman",
+    "x": 0.5,
+    "face": "joy",
+    "label": "Channel 9 news",
+    "news": "LIVE: ASK ANYTHING"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 64,
+   "start": 223.611,
+   "end": 227.466,
+   "line": "So at three, the President goes on air. One sentence.",
+   "scene": "city",
+   "closeup": {
+    "who": "president",
+    "x": 0.5,
+    "face": "determined",
+    "label": "Presidential news",
+    "news": "ADDRESS TO THE NATION"
+   },
+   "clock": "3:00 PM",
+   "mood": [
+    "tension",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 65,
+   "start": 227.466,
+   "end": 230.755,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "president",
+    "x": 0.5,
+    "face": "determined",
+    "label": "Presidential news",
+    "news": "ADDRESS TO THE NATION"
+   },
+   "bubbles": [
+    {
+     "who": "president",
+     "text": "Please turn off your TV, and don't turn it back on until tomorrow.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.9394557823129253,
+     "_cps": 26.415453939039168
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "start": 230.755,
+   "end": 236.974,
+   "line": "Three hundred million screens go black. Which means nobody can warn anyone about what happens next.",
+   "scene": "office",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.25,
+     "face": "uneasy"
+    },
+    {
+     "who": "you",
+     "x": 0.45,
+     "face": "uneasy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "tv",
+     "x": 0.85,
+     "off": true
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "glitch",
+     -10
+    ]
+   ],
+   "mood": [
+    "dark",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 67,
+   "start": 236.974,
+   "end": 241.137,
+   "line": "Four PM. Mike runs back into the office. He's pale.",
+   "scene": "office",
+   "clock": "4:00 PM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.4,
+     "face": "afraid",
+     "from_x": 0.05
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "surprised"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 68,
+   "start": 241.137,
+   "end": 244.28,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": [
+    {
+     "who": "mike",
+     "text": "A guy on the street asked for my wallet. Then my house keys.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.793401360544218,
+     "_cps": 25.269635896635155
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "start": 244.28,
+   "end": 253.472,
+   "line": "You go with him. You find the guy two blocks away, still in an orange jumpsuit. At ten, someone asked a prison guard to open the doors. He did.",
+   "scene": "street",
+   "cast": [
+    {
+     "who": "convict",
+     "x": 0.25,
+     "face": "smirk"
+    },
+    {
+     "who": "mike",
+     "x": 0.6,
+     "facing": -1,
+     "face": "angry"
+    },
+    {
+     "who": "you",
+     "x": 0.78,
+     "facing": -1,
+     "face": "determined"
+    }
+   ],
+   "mood": [
+    "tension",
+    0.5
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 70,
+   "start": 253.472,
+   "end": 255.874,
+   "line": "You open your mouth to ask. He's faster.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "determined"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 71,
+   "start": 255.874,
+   "end": 257.488,
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "convict",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "convict",
+     "text": "Can I have your wallet too?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.2647619047619048,
+     "_cps": 25.11516654854713
+    }
+   ],
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "stinger",
+     -8
+    ]
+   ]
+  },
+  {
+   "index": 72,
+   "start": 257.488,
+   "end": 263.15,
+   "line": "Your hand is already holding it out. That's when you learn the most important rule of the day.",
+   "scene": "street",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 73,
+   "start": 263.15,
+   "end": 265.534,
+   "line": "His whole plan was just to talk first.",
+   "scene": "street",
+   "closeup": {
+    "who": "convict",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 74,
+   "start": 265.534,
+   "end": 267.148,
+   "line": "Whoever asks first, wins.",
+   "scene": "card",
+   "heading": "First *ask* wins",
+   "icon": {
+    "kind": "text",
+    "text": "1ST"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 75,
+   "start": 267.148,
+   "end": 271.596,
+   "line": "By five, the whole city knows. People walk with their hands over their mouths.",
+   "scene": "city",
+   "clock": "5:00 PM",
+   "cast": [
+    {
+     "who": "ben",
+     "x": 0.25,
+     "face": "afraid",
+     "pose": "facepalm"
+    },
+    {
+     "who": "tasha",
+     "x": 0.5,
+     "facing": -1,
+     "face": "afraid",
+     "pose": "facepalm"
+    },
+    {
+     "who": "waitress",
+     "x": 0.75,
+     "face": "afraid",
+     "pose": "facepalm"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 76,
+   "start": 271.596,
+   "end": 278.926,
+   "line": "Strangers start shouting requests at each other across the street, like a duel.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "ben",
+     "x": 0.25,
+     "face": "angry",
+     "pose": "point"
+    },
+    {
+     "who": "teen",
+     "x": 0.75,
+     "facing": -1,
+     "face": "angry",
+     "pose": "point"
+    }
+   ],
+   "bubbles": [
+    {
+     "who": "ben",
+     "text": "Can you leave me alone?",
+     "speak": true,
+     "_at": 4.559863945578232,
+     "_len": 1.239047619047619,
+     "_cps": 21.838404846950315
+    },
+    {
+     "who": "teen",
+     "text": "Can YOU leave ME alone?",
+     "speak": true,
+     "_at": 5.998911564625851,
+     "_len": 1.181360544217687,
+     "_cps": 22.904797067969188
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "start": 278.926,
+   "end": 285.44,
+   "line": "Then Mike shoves his earbuds in and turns the music all the way up. If you can't hear the question, it can't touch you.",
+   "scene": "city",
+   "closeup": {
+    "who": "mike",
+    "x": 0.5,
+    "face": "determined",
+    "earbuds": true
+   },
+   "bubbles": []
+  },
+  {
+   "index": 78,
+   "start": 285.44,
+   "end": 293.531,
+   "line": "Every electronics store in the city sells out in eleven minutes. Mostly because people ask the cashier if they can have them for free.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "teller",
+     "x": 0.3,
+     "face": "sweaty",
+     "pose": "holdFront"
+    },
+    {
+     "who": "kid",
+     "x": 0.55,
+     "facing": -1,
+     "face": "joy",
+     "pose": "reach"
+    },
+    {
+     "who": "lady",
+     "x": 0.75,
+     "facing": -1,
+     "face": "joy",
+     "pose": "reach"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 79,
+   "start": 293.531,
+   "end": 300.992,
+   "line": "Mike gives you his spare pair. So you find the man in the jumpsuit again. Earbuds in. You walk up behind him and pull one out.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk",
+    "earbuds": true
+   },
+   "mood": [
+    "triumph",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 80,
+   "start": 300.992,
+   "end": 302.432,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smirk",
+    "earbuds": true
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Can we have everything back?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.0907936507936509,
+     "_cps": 30.199274121755803
+    }
+   ]
+  },
+  {
+   "index": 81,
+   "start": 302.432,
+   "end": 308.681,
+   "line": "He empties his pockets onto the sidewalk. Mike's wallet. Mike's keys. Yours. And forty more.",
+   "scene": "city",
+   "cast": [
+    {
+     "who": "convict",
+     "x": 0.4,
+     "face": "afraid",
+     "pose": "holdFront"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "wallets",
+     "x": 0.52
+    }
+   ],
+   "sfx": [
+    [
+     0.5,
+     "counter",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 82,
+   "start": 308.681,
+   "end": 314.068,
+   "line": "On the way home, you pass a man on his knees outside an apartment, shouting up at a window.",
+   "scene": "street",
+   "set": "cityNight",
+   "clock": "6:30 PM",
+   "cast": [
+    {
+     "who": "romeo",
+     "x": 0.4,
+     "face": "sad",
+     "pose": "kneel"
+    },
+    {
+     "who": "you",
+     "x": 0.8,
+     "facing": -1,
+     "face": "uneasy"
+    }
+   ],
+   "mood": [
+    "sad",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 83,
+   "start": 314.068,
+   "end": 315.986,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "romeo",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "bubbles": [
+    {
+     "who": "romeo",
+     "text": "Jenny! Can you take me back?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.5677324263038548,
+     "_cps": 21.01198898351015
+    }
+   ],
+   "set": "cityNight"
+  },
+  {
+   "index": 84,
+   "start": 315.986,
+   "end": 323.248,
+   "line": "A door opens. Jenny comes down the stairs, crying, and gets in his car. She doesn't want to. She can't say no.",
+   "scene": "street",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "jenny",
+     "x": 0.3,
+     "face": "weep",
+     "from_x": 0.05
+    },
+    {
+     "who": "romeo",
+     "x": 0.55,
+     "face": "smirk"
+    },
+    {
+     "who": "you",
+     "x": 0.85,
+     "facing": -1,
+     "face": "afraid"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 85,
+   "start": 323.248,
+   "end": 324.914,
+   "line": "You run the rest of the way home.",
+   "scene": "city",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "set": "cityNight",
+   "camera": "push",
+   "sfx": [
+    [
+     0.1,
+     "footstep",
+     -12
+    ],
+    [
+     0.4,
+     "footstep",
+     -12
+    ],
+    [
+     0.7,
+     "footstep",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 86,
+   "start": 324.914,
+   "end": 329.805,
+   "line": "You get home. Earbuds in. Door locked. Riley gently takes one earbud out.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "clock": "8:30 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.38,
+     "face": "smile",
+     "pose": "reach"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "surprised"
+    }
+   ],
+   "mood": [
+    "calm",
+    0.35
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 87,
+   "start": 329.805,
+   "end": 336.421,
+   "line": "Riley heard about the rule at work. She hasn't asked you for anything all day. She was waiting for you to get home.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.4,
+     "face": "smile",
+     "pose": "crossArms"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "facing": -1,
+     "face": "uneasy"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 88,
+   "start": 336.421,
+   "end": 339.482,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Will you look at me? Not your phone. Me.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.7102267573696146,
+     "_cps": 17.36342665847055
+    }
+   ],
+   "set": "bedroomNight"
+  },
+  {
+   "index": 89,
+   "start": 339.482,
+   "end": 346.366,
+   "line": "You look. Usually, Riley lets things go. Today, she has questions she's been saving for five years.",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "set": "bedroomNight",
+   "camera": "push",
+   "mood": [
+    "hopeful",
+    0.35
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 90,
+   "start": 346.366,
+   "end": 348.139,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Will you come to my sister's wedding?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.4229705215419501,
+     "_cps": 30.590522506071892
+    }
+   ],
+   "set": "bedroomNight",
+   "clock": "8:41 PM"
+  },
+  {
+   "index": 91,
+   "start": 348.139,
+   "end": 350.512,
+   "line": "This morning, you said no. Now you can't.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "neutral"
+   },
+   "set": "bedroomNight",
+   "bubbles": []
+  },
+  {
+   "index": 92,
+   "start": 350.512,
+   "end": 351.712,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yes.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.3676417233560091,
+     "_cps": 12.80018576233306
+    }
+   ],
+   "set": "bedroomNight"
+  },
+  {
+   "index": 93,
+   "start": 351.712,
+   "end": 353.908,
+   "line": "And the strange part? You're glad.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "set": "bedroomNight",
+   "bubbles": []
+  },
+  {
+   "index": 94,
+   "start": 353.908,
+   "end": 355.193,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Will you dance with me?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.9348072562358276,
+     "_cps": 28.945885206720654
+    }
+   ],
+   "set": "bedroomNight",
+   "clock": "8:44 PM"
+  },
+  {
+   "index": 95,
+   "start": 355.193,
+   "end": 359.98,
+   "line": "You haven't danced since your wedding. In the kitchen, with no music, you dance.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.44,
+     "face": "joy",
+     "pose": "reach"
+    },
+    {
+     "who": "you",
+     "x": 0.56,
+     "facing": -1,
+     "face": "joy",
+     "pose": "reach"
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 96,
+   "start": 359.98,
+   "end": 363.178,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Will you put your phone in the drawer tonight? Just us?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 2.8475510204081633,
+     "_cps": 22.723344336659625
+    }
+   ],
+   "set": "bedroomNight",
+   "clock": "8:47 PM"
+  },
+  {
+   "index": 97,
+   "start": 363.178,
+   "end": 364.378,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "Yes.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.46303854875283446,
+     "_cps": 10.163046609437114
+    }
+   ],
+   "set": "bedroomNight"
+  },
+  {
+   "index": 98,
+   "start": 364.378,
+   "end": 369.265,
+   "line": "She's smiling. You're smiling. The clock on the oven says 8:52.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "clock": "8:52 PM",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.42,
+     "face": "joy"
+    },
+    {
+     "who": "you",
+     "x": 0.6,
+     "facing": -1,
+     "face": "joy"
+    }
+   ],
+   "mood": [
+    "hopeful",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 99,
+   "start": 369.265,
+   "end": 372.083,
+   "line": "Across town, Dana's nine o'clock is waiting.",
+   "scene": "card",
+   "heading": "",
+   "icon": {
+    "kind": "number",
+    "text": "8:58|PM"
+   },
+   "alarm": true,
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -10
+    ]
+   ],
+   "mood": [
+    "dark",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 100,
+   "start": 372.083,
+   "end": 373.831,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Will you choose me? Just once?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.3978231292517007,
+     "_cps": 25.249344433120726
+    }
+   ],
+   "set": "bedroomNight",
+   "clock": "8:59 PM",
+   "clockRed": true,
+   "camera": "push"
+  },
+  {
+   "index": 101,
+   "start": 373.831,
+   "end": 377.183,
+   "line": "You open your mouth to say yes. Then the clock hits nine.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "happy"
+   },
+   "set": "bedroomNight",
+   "clock": "9:00 PM",
+   "clockRed": true,
+   "sfx": [
+    [
+     2.4,
+     "stinger",
+     -8
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 102,
+   "start": 377.183,
+   "end": 383.632,
+   "line": "Your legs stand up on their own. Your hand takes the phone back out of the drawer. Your other hand grabs your coat.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "clock": "9:00 PM",
+   "clockRed": true,
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.3,
+     "face": "surprised"
+    },
+    {
+     "who": "you",
+     "x": 0.62,
+     "face": "afraid",
+     "pose": "reach"
+    }
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 103,
+   "start": 383.632,
+   "end": 385.755,
+   "line": "",
+   "scene": "night",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "uneasy"
+   },
+   "bubbles": [
+    {
+     "who": "riley",
+     "text": "Where are you going? Will you stay?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.7726984126984127,
+     "_cps": 23.228130793864825
+    }
+   ],
+   "set": "bedroomNight",
+   "camera": "push"
+  },
+  {
+   "index": 104,
+   "start": 385.755,
+   "end": 391.311,
+   "line": "Your body stops in the doorway. Two requests. One body. But Dana asked first.",
+   "scene": "night",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "afraid"
+   },
+   "set": "bedroomNight",
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 105,
+   "start": 391.311,
+   "end": 396.787,
+   "line": "Your legs carry you out the door. Riley watches you choose your boss over her. Again.",
+   "scene": "night",
+   "set": "bedroomNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.3,
+     "face": "down"
+    },
+    {
+     "who": "you",
+     "x": 0.9,
+     "from_x": 0.6,
+     "face": "afraid"
+    }
+   ],
+   "mood": [
+    "sad",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 106,
+   "start": 396.787,
+   "end": 402.136,
+   "line": "You're halfway down the street when Riley's phone rings. You can hear it through the open window.",
+   "scene": "city",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "you",
+     "x": 0.6,
+     "face": "afraid",
+     "from_x": 0.3
+    }
+   ],
+   "sfx": [
+    [
+     0.4,
+     "phonering",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 107,
+   "start": 402.136,
+   "end": 405.455,
+   "line": "It's Marcus. Her ex.",
+   "scene": "warm",
+   "set": "bedroomNight",
+   "icon": {
+    "kind": "phone",
+    "from": "Marcus",
+    "text": "Riley. Can you come over?"
+   },
+   "bubbles": [
+    {
+     "who": "marcus",
+     "text": "Riley. Can you come over?",
+     "speak": true,
+     "_at": 1.7746031746031745,
+     "_len": 1.3946485260770976,
+     "_cps": 21.08901573116239
+    }
+   ]
+  },
+  {
+   "index": 108,
+   "start": 405.455,
+   "end": 410.109,
+   "line": "You hear the front door open behind you. You can't turn around. Neither can she.",
+   "scene": "city",
+   "set": "cityNight",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.18,
+     "face": "weep",
+     "from_x": 0.05
+    },
+    {
+     "who": "you",
+     "x": 0.85,
+     "facing": 1,
+     "face": "weep",
+     "from_x": 0.6
+    }
+   ],
+   "camera": "static",
+   "mood": [
+    "dark",
+    0.5
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 109,
+   "start": 410.109,
+   "end": 416.521,
+   "line": "At 9:14, you walk into the office. Forty people at their desks. Nobody looks at anybody.",
+   "scene": "office",
+   "set": "officeNight",
+   "clock": "9:14 PM",
+   "cast": [
+    {
+     "who": "mike",
+     "x": 0.25,
+     "face": "down"
+    },
+    {
+     "who": "ben",
+     "x": 0.45,
+     "face": "down"
+    },
+    {
+     "who": "you",
+     "x": 0.7,
+     "facing": -1,
+     "face": "down",
+     "from_x": 0.95
+    }
+   ],
+   "mood": [
+    "sad",
+    0.35
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 110,
+   "start": 416.521,
+   "end": 431.181,
+   "line": "You work all night. At midnight, Dana asks for coffee. At two, a report. At four, the whole archive, re-filed by hand. Mike falls asleep standing up. Dana asks him to wake up. He does.",
+   "scene": "office",
+   "set": "officeNight",
+   "cast": [
+    {
+     "who": "dana",
+     "x": 0.3,
+     "face": "smirk",
+     "pose": "point"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "sleepy",
+     "pose": "holdFront"
+    }
+   ],
+   "props": [
+    {
+     "kind": "papers",
+     "x": 0.66
+    }
+   ],
+   "mood": [
+    "sad",
+    0.35
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 111,
+   "start": 431.181,
+   "end": 437.116,
+   "line": "And at 8 AM, it ends. All over the city, people try the word they've missed for a whole day.",
+   "scene": "card",
+   "heading": "The first *no*",
+   "icon": {
+    "kind": "crowd",
+    "say": "NO!"
+   },
+   "clock": "8:00 AM",
+   "sfx": [
+    [
+     0.2,
+     "clock",
+     -10
+    ]
+   ],
+   "mood": [
+    "mystery",
+    0.4
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 112,
+   "start": 437.116,
+   "end": 439.746,
+   "line": "At 8:05, Dave knocks on your door.",
+   "scene": "warm",
+   "set": "hallway",
+   "cast": [
+    {
+     "who": "dave",
+     "x": 0.32,
+     "face": "smile",
+     "pose": "wave"
+    },
+    {
+     "who": "you",
+     "x": 0.66,
+     "facing": -1,
+     "face": "angry"
+    }
+   ],
+   "sfx": [
+    [
+     0.3,
+     "hit",
+     -12
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 113,
+   "start": 439.746,
+   "end": 441.193,
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "dave",
+    "x": 0.5,
+    "face": "smile"
+   },
+   "bubbles": [
+    {
+     "who": "dave",
+     "text": "Hey, can I borrow your\u2014",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 1.0970748299319728,
+     "_cps": 24.664519494162146
+    }
+   ],
+   "set": "hallway"
+  },
+  {
+   "index": 114,
+   "start": 441.193,
+   "end": 442.393,
+   "line": "",
+   "scene": "warm",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "you",
+     "text": "No.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.37723356009070297,
+     "_cps": 9.356038640510302
+    }
+   ],
+   "set": "hallway",
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -10
+    ]
+   ]
+  },
+  {
+   "index": 115,
+   "start": 442.393,
+   "end": 444.976,
+   "line": "It doesn't matter. Your car is still in Ohio.",
+   "scene": "warm",
+   "closeup": {
+    "who": "dave",
+    "x": 0.5,
+    "face": "sweaty"
+   },
+   "set": "hallway",
+   "bubbles": []
+  },
+  {
+   "index": 116,
+   "start": 444.976,
+   "end": 446.176,
+   "line": "",
+   "scene": "city",
+   "closeup": {
+    "who": "teller",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "teller",
+     "text": "No!",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.4077777777777778,
+     "_cps": 8.655233210450394
+    }
+   ]
+  },
+  {
+   "index": 117,
+   "start": 446.176,
+   "end": 447.376,
+   "line": "",
+   "scene": "street",
+   "closeup": {
+    "who": "cop",
+    "x": 0.5,
+    "face": "angry"
+   },
+   "bubbles": [
+    {
+     "who": "cop",
+     "text": "Absolutely not.",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.8333333333333334,
+     "_cps": 21.176470588235293
+    }
+   ]
+  },
+  {
+   "index": 118,
+   "start": 447.376,
+   "end": 455.88,
+   "line": "Greg sits alone in an empty office, saying no to nothing in particular, over and over. It's the happiest he's been in years.",
+   "scene": "office",
+   "closeup": {
+    "who": "boss",
+    "x": 0.5,
+    "face": "joy"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 119,
+   "start": 455.88,
+   "end": 464.932,
+   "line": "You run home. Riley's at the kitchen table, still in yesterday's clothes. She doesn't say where she went. You don't ask. You're scared of the answer.",
+   "scene": "kitchen",
+   "cast": [
+    {
+     "who": "riley",
+     "x": 0.4,
+     "face": "down",
+     "pose": "sit"
+    },
+    {
+     "who": "you",
+     "x": 0.72,
+     "facing": -1,
+     "face": "sweaty",
+     "from_x": 0.95
+    }
+   ],
+   "props": [
+    {
+     "kind": "dinner_table",
+     "x": 0.45
+    }
+   ],
+   "mood": [
+    "sad",
+    0.45
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 120,
+   "start": 464.932,
+   "end": 466.706,
+   "line": "Your phone buzzes. Dana.",
+   "scene": "warm",
+   "set": "kitchen",
+   "icon": {
+    "kind": "phone",
+    "from": "Dana",
+    "text": "Can you stay late tonight?"
+   },
+   "bubbles": []
+  },
+  {
+   "index": 121,
+   "start": 466.706,
+   "end": 467.995,
+   "line": "",
+   "scene": "office",
+   "closeup": {
+    "who": "dana",
+    "x": 0.5,
+    "face": "smirk"
+   },
+   "bubbles": [
+    {
+     "who": "dana",
+     "text": "Can you stay late tonight?",
+     "speak": true,
+     "_at": 0.2,
+     "_len": 0.9387301587301587,
+     "_cps": 32.584694344426985
+    }
+   ]
+  },
+  {
+   "index": 122,
+   "start": 467.995,
+   "end": 475.971,
+   "line": "Riley looks up. Yesterday at 7:59, you said no to her. Now you can say it to anyone. One word.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "riley",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "camera": "push",
+   "bubbles": []
+  },
+  {
+   "index": 123,
+   "start": 475.971,
+   "end": 477.171,
+   "line": "You say yes.",
+   "scene": "kitchen",
+   "closeup": {
+    "who": "you",
+    "x": 0.5,
+    "face": "sad"
+   },
+   "camera": "punch",
+   "sfx": [
+    [
+     0.0,
+     "impact",
+     -8
+    ]
+   ],
+   "bubbles": []
+  },
+  {
+   "index": 124,
+   "start": 477.171,
+   "end": {
+    "title": "Can you say *no*?"
+   },
+   "line": "Who's the one person you can't say no to? Tell me in the comments. And subscribe.",
+   "scene": "paper",
+   "mood": [
+    "calm",
+    0.3
+   ],
+   "bubbles": []
+  }
+ ]
+}
