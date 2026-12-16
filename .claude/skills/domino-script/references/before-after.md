@@ -40,3 +40,20 @@ What changed:
 - There is no rewind and no seed.
 - Every line is caused by the previous one.
 - The report lie immediately knocks over a bigger domino (the CEO presentation), instead of just being a gag.
+
+# Lesson 2: "What If Nobody Could Say No for 24 Hours?" (v1 → v2)
+v1 used the mechanics but missed the heart:
+- The hook had no stakes.
+- "You" was mostly a victim.
+- Montage gags filled 2+ minutes (bank, traffic, prisons, planes, restaurants, pizza, mayor).
+- The 9 PM bomb was never ticked.
+- 27% of shots were cards.
+- 42 s of silence was added to hit length.
+
+v2 fixes:
+- It opens with the spine: "7:59. You tell Riley no. The last no on Earth."
+- "You" gets greedy with the raise.
+- Every world event lands on you (your bank, your money, the escaped prisoner).
+- The clock ticks 8:41 → 8:52 → 8:59 during Riley's questions.
+- The mirror: a stranger's ex makes her come back, and later Riley's ex calls *her*.
+- The ending pays off the 7:59 no.

@@ -33,6 +33,23 @@ was 1:48 of 8:16. `references/before-after.md` shows its opening rewritten as do
 5. **Deadpan facts, brutal answers.** Short present-tense sentences, second person, no emotional adjectives.
    State what happens and let the viewer feel it. The biggest moments get the *fewest* words ("You say yes.").
 
+## The heart: five more laws (learned from comparing our first domino video with the reference)
+Copying the mechanics isn't enough. The reference is about what the rule costs **you**, not a tour of what it does to the world.
+
+6. **Emotional spine in the first 10 s.** Before the premise hits, show one small personal choice the ending will pay off.
+   Example: "7:59 AM. Riley asks you to come to her sister's wedding. You say no. Work. It's the last time anyone on Earth says that word."
+   This is not a rewind. It happens in order, and it is the hook.
+7. **You start the dominoes.** "You" must *use* the rule, get greedy, and cause the worst damage. Guilt beats victimhood.
+   You may be a victim for at most one arena, then you act.
+8. **Every public beat hits you in the next line.** Use at most two pure world beats (joke → damage), like the reference.
+   After that, any world event must land on the protagonist ("A man empties the bank. *Your* bank.").
+   A montage of separate gags (and → and → and) breaks the chain. Cut it.
+9. **Show the bomb before the characters see it.** When a consequence is set for later (a 9 PM promise), make the viewer
+   watch the clock tick toward it during the happiest scene (8:41… 8:52… 8:59). Dramatic irony is the strongest suspense there is.
+10. **The rule turns on the people you love.** Plant a stranger hit by the rule early (as a consequence, never a "remember this").
+    Then hit your partner or family with the same thing late. The mirror is the reference's "He can't lie either", made personal.
+    The emotional climax hits *both* of you.
+
 ## Sentence craft
 - 4–12 words. One fact per sentence. Subject, verb, object. Present tense. "You".
 - Lead with time or cause: "By 9 AM…", "Within the hour…", "Because…", "Today…", "Then…", "But…".
@@ -81,6 +98,13 @@ speak only their punch lines.
 
 ## Chain audit (every line)
 - [ ] Line 1 is a concrete event with a time, not a question, not "imagine", not "what if".
+- [ ] The first 10 s plant a personal choice (the emotional spine) that the last line pays off.
+- [ ] "You" causes the biggest dominoes at least once (agency, greed, guilt).
+- [ ] At most two pure world beats. Every other public event lands on "you" in the next line.
+- [ ] Before the climax, the viewer watches a clock tick toward a consequence the characters have forgotten.
+- [ ] A rule hit seen on a stranger earlier comes back to hit someone you love.
+- [ ] Cards make up at most 10% of shots after 0:20. Emotion lives in faces and scenes.
+- [ ] No silence padding. If the voice runs short, add dominoes inside the personal chains.
 - [ ] Premise + rules + scope are done by 0:20.
 - [ ] Every sentence connects to the previous one with so / but / because / which means. Mark any that don't and fix them.
 - [ ] No rewinds, flashbacks, "remember this", "you'll see", "neither do we", "be honest", or talking to the viewer about the video.
