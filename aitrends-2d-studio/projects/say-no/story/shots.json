@@ -21,7 +21,7 @@
     },
     {
      "at": 0.3,
-     "name": "knock",
+     "name": "hit",
      "gain": -10
     }
    ],
@@ -1409,7 +1409,7 @@
     },
     {
      "at": 0.6,
-     "name": "cash",
+     "name": "counter",
      "gain": -12
     }
    ],
@@ -2301,7 +2301,7 @@
     },
     {
      "at": 0.4,
-     "name": "cash",
+     "name": "counter",
      "gain": -10
     }
    ],
@@ -2490,7 +2490,7 @@
     },
     {
      "at": 0.6,
-     "name": "powerdown",
+     "name": "glitch",
      "gain": -10
     }
    ],
@@ -3047,7 +3047,7 @@
    "sfx": [
     {
      "at": 0.5,
-     "name": "cash",
+     "name": "counter",
      "gain": -12
     }
    ],
