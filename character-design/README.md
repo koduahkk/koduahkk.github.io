@@ -73,4 +73,4 @@ Build the GLBs for a project (only MPFB's data files are read, its add-on code i
 cd aitrends-2d-studio && python3 tools/build_humans3d.py --project projects/say-no-v2
 ```
 
-Then set `"characters": "3d"` in the project's config.json, or pass `--characters 3d` to `render.mjs`. Characters without a GLB fall back to the 2D cutouts, then to stick figures. QC: `out/engine_3d_test.png`.
+Then set `"characters": "3d"` in the project's config.json, or pass `--characters 3d` to `render.mjs`. Characters without a GLB fall back to the 2D cutouts, then to stick figures. QC: `out/engine_3d_test.png`, and the expression sheet `out/faces_3d.png` (make one for any character with `node tools/humans3d/faces.mjs <glb> <png>`).

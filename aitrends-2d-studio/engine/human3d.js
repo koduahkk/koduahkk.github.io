@@ -53,10 +53,10 @@ function renderer() {
 // ---------- expressions: face-muscle morph mixes (names from the stick rig + the shot code's extras)
 const X = {
   neutral: {},
-  joy: { 'mouth-corner-puller': .9, 'mouth-elevation': .35, 'mouth-open': .22, 'mouth-parling': .5, 'eye-left-slit': .35, 'eye-right-slit': .35, 'eyebrows-left-up': .2, 'eyebrows-right-up': .2 },
-  smile: { 'mouth-corner-puller': .7, 'mouth-elevation': .2, 'eye-left-slit': .2, 'eye-right-slit': .2 },
+  joy: { 'mouth-corner-puller': .9, 'mouth-elevation': .35, 'mouth-open': .22, 'mouth-parling': .5, 'eye-left-slit': .18, 'eye-right-slit': .18, 'eyebrows-left-up': .2, 'eyebrows-right-up': .2 },
+  smile: { 'mouth-corner-puller': .7, 'mouth-elevation': .2, 'eye-left-slit': .1, 'eye-right-slit': .1 },
   sad: { 'mouth-depression': .7, 'eyebrows-left-inner-up': .9, 'eyebrows-right-inner-up': .9, 'eye-left-slit': .25, 'eye-right-slit': .25, 'mouth-compression': .2 },
-  angry: { 'eyebrows-left-down': 1, 'eyebrows-right-down': 1, 'mouth-compression': .6, 'nose-compression': .4, 'eye-left-slit': .35, 'eye-right-slit': .35, 'mouth-depression': .25 },
+  angry: { 'eyebrows-left-down': 1, 'eyebrows-right-down': 1, 'mouth-compression': .6, 'nose-compression': .4, 'eye-left-slit': .2, 'eye-right-slit': .2, 'mouth-depression': .25 },
   afraid: { 'eyebrows-left-inner-up': 1, 'eyebrows-right-inner-up': 1, 'eyebrows-left-up': .4, 'eyebrows-right-up': .4, 'eye-left-opened-up': .7, 'eye-right-opened-up': .7, 'mouth-retraction': .6, 'mouth-open': .25, 'mouth-parling': .5 },
   surprised: { 'eyebrows-left-up': 1, 'eyebrows-right-up': 1, 'eye-left-opened-up': .8, 'eye-right-opened-up': .8, 'mouth-open': .6, 'mouth-parling': .6 },
   worried: { 'eyebrows-left-inner-up': .75, 'eyebrows-right-inner-up': .75, 'mouth-depression': .3, 'mouth-compression': .3 },
@@ -64,12 +64,18 @@ const X = {
 };
 const XMAP = { happy: 'joy', awe: 'surprised', shocked: 'surprised', scared: 'afraid', nervous: 'worried', uneasy: 'worried', sweaty: 'worried', confused: 'worried',
   determined: 'angry', down: 'sad', cry: 'sad', weep: 'sad', thinking: 'neutral', sleepy: 'neutral' };
-function face(c, o) {
-  const ex = X[XMAP[o.expr] || o.expr] || X.neutral, w = {}; for (const [k_, v_] of Object.entries(ex)) w[k_] = Math.min(1, v_ * 1.3);
+const GAIN = 2.2, GAIN_CAP = 2, CAPS = { 'mouth-open': .85, 'mouth-parling': .7 };
+function faceWeights(o) {
+  const ex = X[XMAP[o.expr] || o.expr] || X.neutral, w = {}; for (const [k_, v_] of Object.entries(ex)) w[k_] = Math.min(CAPS[k_] ?? GAIN_CAP, v_ * GAIN);
   const closed = o.blink || ['cry', 'weep', 'sleepy'].includes(o.expr);
   if (closed) { w['eye-left-closure'] = 1; w['eye-right-closure'] = 1; w['eye-left-opened-up'] = 0; w['eye-right-opened-up'] = 0; }
   const talk = o.talk || 0;
   if (talk) { w['mouth-open'] = Math.max(w['mouth-open'] || 0, talk * .5); w['mouth-parling'] = Math.max(w['mouth-parling'] || 0, .5); }
+  return w;
+}
+// end faceWeights
+function face(c, o) {
+  const w = faceWeights(o);
   for (const m of c.morphs) { const inf = m.morphTargetInfluences, d = m.morphTargetDictionary; inf.fill(0); for (const [k, v] of Object.entries(w)) if (d[k] != null) inf[d[k]] = v; }
 }
 

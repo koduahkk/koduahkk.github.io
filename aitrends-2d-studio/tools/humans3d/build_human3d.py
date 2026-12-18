@@ -148,11 +148,17 @@ def cloth(p, aw, lw, fw, hw):
 KEEP = {'body', 'helper-upper-teeth', 'helper-lower-teeth', 'helper-tongue',
         'helper-l-eyelashes-1', 'helper-r-eyelashes-1', 'helper-l-eyelashes-2', 'helper-r-eyelashes-2'}
 keep_f = [i for i, gg in enumerate(FGRP) if gg in KEEP]
+# eyelashes are untextured cards: keep only the upper set (the lower one renders as a black band under the eye)
+_ly = {gg: np.mean([V[FACES[i], 1].mean() for i, g2 in enumerate(FGRP) if g2 == gg]) for gg in KEEP if 'eyelashes' in gg}
+_low = {gg for gg in _ly if _ly[gg] < np.mean(list(_ly.values()))}
+keep_f = [i for i in keep_f if FGRP[i] not in _low]
 if OUT in ('dress', 'coat'): keep_f += [i for i, gg in enumerate(FGRP) if gg == 'helper-skirt' and V[FACES[i], 1].min() > (KNEEY + .35 if OUT == 'dress' else KNEEY - .2)]
 used = sorted({v for i in keep_f for v in FACES[i]}); remap = {v: i for i, v in enumerate(used)}
-MATS = ['body', 'eye', 'lash', 'teeth', 'mouth', 'skirt']
+MATS = ['body', 'eye', 'lash', 'teeth', 'mouth', 'skirt', 'molar']
+_tv = np.array(sorted({v for i, gg in enumerate(FGRP) if 'teeth' in gg for v in FACES[i]})); TZ0, TZ1 = V[_tv, 2].min(), V[_tv, 2].max()
 def fmat(fi):
     gg = FGRP[fi]
+    if 'teeth' in gg and V[FACES[fi], 2].mean() < TZ1 - (TZ1 - TZ0) * .3: return 'molar'   # back teeth sit in the mouth's shadow
     if gg in ('helper-l-eye', 'helper-r-eye'): return 'eye'
     if 'eyelashes' in gg: return 'lash'
     if 'teeth' in gg: return 'teeth'
@@ -176,6 +182,8 @@ VN = vnormals(V, bodyF)
 thick = np.select([vcode == 1, vcode == 5, vcode == 6, vcode == 7, vcode == 2, vcode == 3], [.12 if OUT in ('tee', 'dress') else .18, .12, .16, .14, .2, .1], 0)
 thick[np.isin(np.arange(N), body_v, invert=True)] = 0
 Vc += VN * thick[:, None]
+_teeth = np.array(sorted({v for i, gg in enumerate(FGRP) if 'teeth' in gg for v in FACES[i]}))
+Vc[_teeth, 0] *= .86; Vc[_teeth, 2] -= .04   # narrower, a touch back: the teeth never poke through the mouth corners
 
 me.from_pydata([tob(Vc[v]) for v in used], [], [[remap[v] for v in FACES[i]] for i in keep_f]); me.update()
 uvl = me.uv_layers.new(name='UVMap')
@@ -215,6 +223,7 @@ UNITS = ['eye-left-closure', 'eye-right-closure', 'eye-left-opened-up', 'eye-rig
          'eyebrows-left-down', 'eyebrows-right-down', 'eyebrows-left-inner-up', 'eyebrows-right-inner-up', 'eyebrows-left-extern-up', 'eyebrows-right-extern-up',
          'eyebrows-left-up', 'eyebrows-right-up', 'mouth-open', 'mouth-elevation', 'mouth-depression', 'mouth-corner-puller', 'mouth-pursing',
          'mouth-compression', 'mouth-parling', 'mouth-retraction', 'mouth-upward-retraction', 'mouth-depression-retraction', 'nose-compression']
+LOWT = np.array(sorted({v for i, gg in enumerate(FGRP) if gg == 'helper-lower-teeth' for v in FACES[i]}))
 co0 = np.array([c for v in me.vertices for c in v.co]).reshape(-1, 3)
 uidx = np.array(used)
 for u in UNITS:
@@ -223,6 +232,7 @@ for u in UNITS:
         t = target(f'expression/units/{r_}/{u}')
         if t is not None: D[t[0]] += t[1] * rw
     if not np.any(D): continue
+    D[LOWT, 2] *= .3; D[LOWT, 0] *= .5   # lower teeth: drop with the jaw, don't jut forward past the lip
     d = D[uidx]; sk = ob.shape_key_add(name=u, from_mix=False)
     sk.data.foreach_set('co', (co0 + np.stack([d[:, 0] * .1, -d[:, 2] * .1, d[:, 1] * .1], 1)).astype(np.float32).ravel())
 
@@ -272,7 +282,7 @@ def mask(name):
     except Exception as e: print('mask', name, e); return np.zeros((S, S))
 lips = mask('mpfb_lips.jpg'); lids = mask('mpfb_eyelids.jpg'); ears = mask('mpfb_ears.jpg'); nails = mask('mpfb_fingernails.jpg') + mask('mpfb_toenails.jpg')
 lipc = srgb(SP.get('lip', '#a8505a'))
-img = img * (1 - lips[..., None] * .6) + (skin * .55 + lipc * .45) * lips[..., None] * .6
+img = img * (1 - lips[..., None] * .6) + (skin * .4 + lipc * .6) * lips[..., None] * .6
 img *= 1 - lids[..., None] * .14
 img = img * (1 - ears[..., None] * .1) + np.array([.75, .35, .3]) * ears[..., None] * .06
 img = img * (1 - nails[..., None] * .4) + (skin * .6 + .4) * nails[..., None] * .4
@@ -310,14 +320,16 @@ weave = (noise2(S, 1, SEED + 11) - .5) * .05
 for k, c in cols.items():
     m = code == k
     img[m] = c * (1 + weave[m])[:, None]
-if OUT == 'tee' or OUT == 'dress': pass
+# inside of the mouth: dark, so open mouths read as mouths and not as skin
+inmouth = mask('mpfb_inside-mouth.jpg')[..., None]
+img = img * (1 - inmouth) + np.array([.30, .09, .10]) * inmouth
 # fill the gutters between UV islands so mip-mapping doesn't bleed black
 for _ in range(6):
     e = ~filled; sh = [np.roll(img, s, a) for a in (0, 1) for s in (1, -1)]; fs = [np.roll(filled, s, a) for a in (0, 1) for s in (1, -1)]
     acc = np.zeros_like(img); n = np.zeros((S, S))
     for im_, f_ in zip(sh, fs): acc += im_ * f_[..., None]; n += f_
     upd = e & (n > 0); img[upd] = acc[upd] / n[upd][:, None]; filled = filled | upd
-rough = np.full((S, S), .64); rough[code > 0] = .92; rough[code == 3] = .6; rough[lips > .5] = .45
+rough = np.full((S, S), .64); rough[code > 0] = .92; rough[code == 3] = .6; rough[lips > .5] = .45; rough[inmouth[..., 0] > .5] = .35
 def mkimg(name, rgb, S_):
     im = bpy.data.images.new(name, S_, S_); px = np.ones((S_, S_, 4), np.float32); px[..., :3] = np.clip(rgb, 0, 1)
     im.pixels.foreach_set(px[::-1].ravel()); return im
@@ -422,22 +434,23 @@ if HS == 'fedora':
     hair_objs.append(scalp_shell('hair', .05, sub=0))
 glasses = None
 if SP.get('glasses') or SP.get('sunglasses'):
-    bm_ = bmesh.new(); fr = []
+    # frame as beveled curves (closed rings + temples + bridge), converted to one mesh
+    cu = bpy.data.curves.new('glasses', 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = .0013; cu.bevel_resolution = 2
+    def poly(pts, closed=False):
+        sp = cu.splines.new('POLY'); sp.points.add(len(pts) - 1)
+        for pt, q in zip(sp.points, pts): pt.co = (q.x, q.y, q.z, 1)
+        sp.use_cyclic_u = closed
+    fr = []
     for e in (EYE_L, EYE_R):
         c = e + np.array([0, -.01, .3]); w_, h_ = .25, .17
-        ring = [mh(c + np.array([math.cos(a) * w_ * (1 + .12 * math.cos(a) ** 2), math.sin(a) * h_, 0])) for a in np.linspace(0, 2 * math.pi, 28, endpoint=False)]
-        vs = [bm_.verts.new(p) for p in ring]
-        for i in range(len(vs)): bm_.edges.new((vs[i], vs[(i + 1) % len(vs)]))
-        if SP.get('sunglasses'): bm_.faces.new(vs)
-        # temple arm back to the ear
-        t0 = bm_.verts.new(mh(c + np.array([np.sign(e[0]) * w_ * 1.05, .03, 0]))); t1 = bm_.verts.new(mh(np.array([np.sign(e[0]) * (abs(e[0]) + .42), e[1] + .05, e[2] - .9])))
-        bm_.edges.new((t0, t1)); fr.append(c)
-    b0 = bm_.verts.new(mh(fr[0] + np.array([-np.sign(fr[0][0]) * .25, .04, 0]))); b1 = bm_.verts.new(mh(fr[1] + np.array([-np.sign(fr[1][0]) * .25, .04, 0]))); bm_.edges.new((b0, b1))
-    m_ = bpy.data.meshes.new('glasses'); bm_.to_mesh(m_); bm_.free(); glasses = bpy.data.objects.new('glasses', m_); bpy.context.scene.collection.objects.link(glasses)
-    sk_ = glasses.modifiers.new('skin', 'SKIN'); bpy.context.view_layer.objects.active = glasses
-    for v in glasses.data.skin_vertices[0].data: v.radius = (.0012, .0012)
-    glasses.modifiers.new('sub', 'SUBSURF').levels = 1
-    dg = bpy.context.evaluated_depsgraph_get(); m2 = bpy.data.meshes.new_from_object(glasses.evaluated_get(dg)); glasses.modifiers.clear(); glasses.data = m2
+        poly([mh(c + np.array([math.cos(a) * w_ * (1 + .12 * math.cos(a) ** 2), math.sin(a) * h_, 0])) for a in np.linspace(0, 2 * math.pi, 28, endpoint=False)], True)
+        poly([mh(c + np.array([np.sign(e[0]) * w_ * 1.1, .03, 0])), mh(np.array([np.sign(e[0]) * (abs(e[0]) + .42), e[1] + .05, e[2] - .9]))])
+        fr.append(c)
+    poly([mh(fr[0] + np.array([-np.sign(fr[0][0]) * .25, .04, 0])), mh((fr[0] + fr[1]) / 2 + np.array([0, .07, .02])), mh(fr[1] + np.array([-np.sign(fr[1][0]) * .25, .04, 0]))])
+    co_ = bpy.data.objects.new('gcurve', cu); bpy.context.scene.collection.objects.link(co_)
+    dg = bpy.context.evaluated_depsgraph_get(); m2 = bpy.data.meshes.new_from_object(co_.evaluated_get(dg))
+    bpy.data.objects.remove(co_); m2.name = 'glasses'; glasses = bpy.data.objects.new('glasses', m2); bpy.context.scene.collection.objects.link(glasses)
+    for p_ in m2.polygons: p_.use_smooth = True
     if SP.get('sunglasses'):
         bm_ = bmesh.new()
         for e in (EYE_L, EYE_R):
@@ -456,6 +469,14 @@ for nm, gname in (('eyeL', 'helper-l-eye'), ('eyeR', 'helper-r-eye')):
             co = l.vert.co; l[uvl_].uv = (.5 + co.x / (2 * r * .1), .5 + co.z / (2 * r * .1))
     for v in bm_.verts: v.co += tob(c)
     o = new_obj(nm, bm_); eyes.append(o)
+# mouth cavity: a dark inward-facing ellipsoid behind the teeth, so an open mouth never shows through the head
+tv = np.array(sorted({v for i, gg in enumerate(FGRP) if 'teeth' in gg or gg == 'helper-tongue' for v in FACES[i]}))
+lo_, hi_ = V[tv].min(0), V[tv].max(0); cen = (lo_ + hi_) / 2; rad = (hi_ - lo_) / 2
+cen[0] = 0; cen[1] -= rad[1] * .2; cen[2] -= rad[2] * .3
+bm_ = bmesh.new(); bmesh.ops.create_uvsphere(bm_, u_segments=20, v_segments=12, radius=1)
+for v in bm_.verts: v.co = tob(cen + np.array([v.co.x * rad[0] * 1.0, v.co.y * rad[1] * 1.6, v.co.z * rad[2] * 1.1]))
+bmesh.ops.reverse_faces(bm_, faces=bm_.faces[:])
+cavity = new_obj('cavity', bm_)
 # shoes: a smooth hull around each foot, sole flattened
 shoes = []
 if True:
@@ -515,8 +536,9 @@ def pmat(name, col=None, rough=.6, img=None, orm=None, alpha=None, metal=0.0, do
     m.use_backface_culling = not double
     return m
 M = {'body': pmat('body', img=body_img, orm=orm_img), 'eye': pmat('eye', '#ffffff'), 'lash': pmat('lash', SP.get('lashColor', '#100b09'), .9, double=True),
-     'teeth': pmat('teeth', '#e9e2d4', .3), 'mouth': pmat('mouth', '#8a3a44', .5),
+     'teeth': pmat('teeth', '#ece6da', .3), 'mouth': pmat('mouth', '#5e242a', .7), 'molar': pmat('molar', '#5a4a40', .6),
      'skirt': pmat('skirt', SP['top'] if OUT == 'dress' else SP['top'], .85, double=True)}
+_tb = M['teeth'].node_tree.nodes['Principled BSDF']; _tb.inputs['Emission Color'].default_value = (.55, .5, .44, 1); _tb.inputs['Emission Strength'].default_value = .35  # teeth stay clean in lip shadow
 for k in MATS: me.materials.append(M[k])
 hm = pmat('hair', None, .8 if HS == 'curly' else .5, img=hair_tex(), double=True)
 for o in hair_objs: hair_uv(o); o.data.materials.append(hm)
@@ -528,7 +550,8 @@ if hat is not None:
     hmat = pmat('hat', hatc or '#2f6b4f', .8); hat.data.materials.append(hmat)
     for o in head_obj_list:
         if o.name in ('brim',): o.data.materials.append(hmat)
-if glasses is not None: glasses.data.materials.append(pmat('frame', '#1e1d22', .35))
+cavity.data.materials.append(pmat('cavity', '#2a0d10', 1.0))
+if glasses is not None: glasses.data.materials.append(pmat('frame', '#1e1d22', .35, double=True))
 for o in head_obj_list:
     if o.name.startswith('lens'): o.data.materials.append(pmat('lens', '#0b0c10', .05, alpha=.85))
 # rigid head pieces follow the head bone
