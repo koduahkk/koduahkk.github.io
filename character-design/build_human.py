@@ -361,8 +361,7 @@ def body(c):
             if POSE[c['id']][0 if s < 0 else 1] == 'watch':
                 o.append(f'<g transform="rotate({ang:.2f} {f(wr[0])} {f(wr[1])})"><rect x="{f(wr[0] - .09)}" y="{f(wr[1] - .04)}" width=".18" height=".05" fill="#3a3a40"/><rect x="{f(wr[0] - .05)}" y="{f(wr[1] - .055)}" width=".1" height=".08" rx=".02" fill="#d9d3c2" stroke="#3a3a40" stroke-width=".01"/></g>')
         if mode == 'fist':
-            o.append(f'<ellipse cx="{f(wr[0] + s * .02)}" cy="{f(wr[1] + .04)}" rx=".085" ry=".1" fill="{lin(sk, .8, 1.05)}" stroke="{shade(sk, .7)}" stroke-width=".008"/>'
-                     f'<path d="M{f(wr[0] - .04)},{f(wr[1] + .01)} q.04,.02 .08,0 M{f(wr[0] - .045)},{f(wr[1] + .05)} q.045,.02 .09,0" fill="none" stroke="{shade(sk, .65)}" stroke-width=".007"/>')
+            o.append(hand(c, s, wr[0], wr[1] - .02, ang - 20, 'fist'))
         (front_arms if front else out).append(''.join(o))
     for s_ in (-1, 1): arm(s_)
     # torso garment
@@ -413,6 +412,185 @@ def portrait(c, cx, cy, H, ex):
     """Head-and-shoulders close-up: the same figure, scaled, with the eye line at (cx, cy)."""
     return f'<g transform="translate({f(cx)},{f(cy)}) scale({f(H)}) translate(0,7.0)">{body(c)}{head(c, ex)}</g>'
 
+# ------------------------------------------------------------------ hair & hands, pass 2 (these override the first versions)
+def R(seed):
+    x = [seed]
+    def r():
+        x[0] = (x[0] * 1103515245 + 12345) % 2147483648
+        return x[0] / 2147483648
+    return r
+
+_hair_v1 = hair
+def hair(c, layer):
+    h = c['hair']; hs = c['hairstyle']; out = []
+    sheen = mix(h, '#ffffff', .38); hi = mix(h, '#ffffff', .2)
+    if hs == 'curly' and layer == 'front':
+        r = R(11)
+        base = ('M-.37,-6.98 C-.43,-7.46 -.25,-7.66 0,-7.66 C.25,-7.66 .43,-7.46 .37,-6.98 L.345,-6.98 Q.34,-7.2 .29,-7.28 '
+                'Q.2,-7.33 .1,-7.32 Q0,-7.36 -.1,-7.32 Q-.2,-7.33 -.29,-7.28 Q-.34,-7.2 -.345,-6.98 Z')
+        bumps = []
+        for i in range(30):
+            a = math.radians(194 - i * 7.0); rr = .03 + r() * .024
+            bumps.append((.385 * math.cos(a) + (r() - .5) * .02, -7.31 - .335 * math.sin(a) + (r() - .5) * .02, rr))
+        cid = uid('c')
+        DEFS[cid] = (cid, f'<clipPath id="{cid}"><path d="{base}"/>' + ''.join(f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(rr)}"/>' for x, y, rr in bumps) + '</clipPath>')
+        out.append(f'<path d="{base}" fill="{h}"/>' + ''.join(f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(rr)}" fill="{h}"/>' for x, y, rr in bumps))
+        out.append(''.join(f'<path d="M{f(x)},{f(-7.3 + (r() - .5) * .02)} a.014,.012 0 1 1 .02,.006" fill="none" stroke="{shade(h, 1.4)}" stroke-width=".006" opacity=".55"/>' for x in [(-.3 + i * .03) for i in range(21)]))
+        coils = []
+        for i in range(520):
+            x = -.43 + r() * .86; y = -7.71 + r() * .48
+            lit = max(0., (x + .05) * 1.1 + (-7.42 - y) * 1.6)
+            col = mix(h, '#8a6a58', min(.75, .08 + lit * .55 + r() * .18)); rr = .011 + r() * .011
+            coils.append(f'<path d="M{f(x - rr)},{f(y)} a{f(rr)},{f(rr * .9)} 0 1 1 {f(rr * 1.6)},{f(rr * .4)}" fill="none" stroke="{col}" stroke-width=".0075" opacity=".85"/>')
+        out.append(f'<g clip-path="url(#{cid})">{"".join(coils)}'
+                   f'<ellipse cx="-.3" cy="-7.35" rx=".18" ry=".3" fill="#000" opacity=".25" filter="url(#soft3)"/></g>')
+        out.append(f'<path d="M-.28,-7.28 Q0,-7.37 .28,-7.28" fill="none" stroke="{shade(c["skin"], .5)}" stroke-width=".03" opacity=".3" filter="url(#soft)"/>')
+        return ''.join(out)
+    if hs == 'long':
+        r = R(5)
+        dark = shade(h, .8)
+        if layer == 'back':
+            locks = ' '.join(f'L{f(x)},{f(y)}' for x, y in ((-.46, -5.96), (-.4, -6.04), (-.33, -5.92), (-.25, -6.05), (.25, -6.05), (.33, -5.92), (.4, -6.04), (.46, -5.96)))
+            d = f'M-.42,-7.25 C-.53,-6.95 -.56,-6.45 -.52,-6.02 {locks} L.52,-6.02 C.56,-6.45 .53,-6.95 .42,-7.25 Z'
+            out.append(f'<path d="{d}" fill="{lin(dark, .75, 1.2)}"/>')
+            return ''.join(out)
+        dome = 'M-.43,-7.08 C-.46,-7.5 -.22,-7.67 0,-7.67 C.22,-7.67 .46,-7.5 .43,-7.08 Q.3,-7.36 .05,-7.44 L0,-7.5 L-.05,-7.44 Q-.3,-7.36 -.43,-7.08 Z'
+        out.append(f'<path d="{dome}" fill="{lin(h, .8, 1.3)}"/>')
+        for s in (-1, 1):
+            inner = [(s * .02, -7.45), (s * .3, -7.36), (s * .355, -6.8), (s * .4, -6.1)]
+            outer = [(s * .03, -7.52), (s * .45, -7.32), (s * .46, -6.7), (s * .5, -6.06)]
+            tips = ' '.join(f'L{f(s * x)},{f(y)}' for x, y in ((.5, -6.06), (.47, -6.0), (.45, -6.08), (.42, -6.01), (.4, -6.1)))
+            panel = (f'M{f(outer[0][0])},{f(outer[0][1])} C{f(outer[1][0])},{f(outer[1][1])} {f(outer[2][0])},{f(outer[2][1])} {f(outer[3][0])},{f(outer[3][1])} {tips} '
+                     f'C{f(inner[2][0])},{f(inner[2][1])} {f(inner[1][0])},{f(inner[1][1])} {f(inner[0][0])},{f(inner[0][1])} Z')
+            cid, cdef = clip(panel); DEFS[cid] = (cid, cdef)
+            out.append(f'<path d="{panel}" fill="{lin(h, .8, 1.3)}"/>')
+            st = []
+            for k in range(26):
+                t = k / 25; p = [(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t) for a, b in zip(inner, outer)]
+                col = sheen if r() < .3 else hi
+                st.append(f'<path d="M{f(p[0][0])},{f(p[0][1])} C{f(p[1][0])},{f(p[1][1])} {f(p[2][0])},{f(p[2][1])} {f(p[3][0])},{f(p[3][1] + .02)}" fill="none" stroke="{col}" stroke-width="{.003 + r() * .004:.4f}" opacity="{.08 + r() * .2:.2f}"/>')
+            st.append(f'<path d="M{f(s * .06)},-7.44 Q{f(s * .3)},-7.36 {f(s * .41)},-7.12" fill="none" stroke="{sheen}" stroke-width=".07" opacity=".45" filter="url(#soft2)"/>')
+            st.append(f'<path d="M{f(s * .37)},-6.9 L{f(s * .44)},-6.5" stroke="{sheen}" stroke-width=".05" opacity=".08" filter="url(#soft2)"/>')
+            out.append(f'<g clip-path="url(#{cid})">{"".join(st)}</g>')
+        out.append(f'<path d="M0,-7.5 L0,-7.66" stroke="{shade(c["skin"], .75)}" stroke-width=".012" opacity=".8"/>')
+        return ''.join(out)
+    if hs == 'bun' and layer == 'front':
+        cap = 'M-.37,-7.08 C-.41,-7.52 -.2,-7.64 0,-7.64 C.2,-7.64 .41,-7.52 .37,-7.08 Q.32,-7.3 .12,-7.36 Q0,-7.39 -.12,-7.36 Q-.32,-7.3 -.37,-7.08 Z'
+        cid, cdef = clip(cap); DEFS[cid] = (cid, cdef)
+        out.append(f'<path d="{cap}" fill="{lin(h, .78, 1.3)}"/>')
+        r = R(3)
+        st = ''.join(f'<path d="M{f(x)},{f(-7.36 + abs(x) * .7)} Q{f(x * .55)},-7.58 {f(x * .1)},-7.66" fill="none" stroke="{sheen if r() < .3 else hi}" stroke-width=".005" opacity="{.2 + r() * .3:.2f}"/>'
+                     for x in [(-.36 + i * .024) for i in range(31)])
+        out.append(f'<g clip-path="url(#{cid})">{st}<path d="M-.22,-7.56 Q.05,-7.64 .3,-7.5" fill="none" stroke="{sheen}" stroke-width=".05" opacity=".35" filter="url(#soft2)"/></g>')
+        out.append(f'<rect x="-.065" y="-7.665" width=".13" height=".035" rx=".015" fill="{shade(c["top"], .85)}"/>')
+        return ''.join(out)
+    if hs == 'bun' and layer == 'back':
+        out.append(f'<circle cx="0" cy="-7.72" r=".165" fill="{lin(h, .75, 1.25)}"/>')
+        out.append(''.join(f'<path d="M{f(-.12 + i * .02)},{f(-7.72 + i * .012)} A{f(.12 - i * .015)},{f(.08 - i * .008)} 0 0 1 {f(.12 - i * .02)},{f(-7.74 + i * .01)}" fill="none" stroke="{sheen if i % 2 else hi}" stroke-width=".008" opacity=".45"/>' for i in range(6)))
+        return ''.join(out)
+    if hs == 'part' and layer == 'front':
+        cap = 'M-.37,-7.05 C-.41,-7.45 -.26,-7.6 -.02,-7.61 C.24,-7.6 .41,-7.48 .37,-7.05 Q.36,-7.22 .27,-7.34 Q.1,-7.44 -.1,-7.4 L-.16,-7.46 Q-.28,-7.36 -.32,-7.22 Q-.35,-7.15 -.37,-7.05 Z'
+        cid, cdef = clip(cap); DEFS[cid] = (cid, cdef)
+        out.append(f'<path d="{cap}" fill="{lin(h, .75, 1.15)}"/>')
+        r = R(9)
+        st = ''.join(f'<path d="M-.16,{f(-7.47 + k * .012)} Q{f(.05 + k * .01)},{f(-7.62 + k * .02)} {f(.3 + k * .006)},{f(-7.42 + k * .03)}" fill="none" stroke="{shade(h, .7) if r() < .5 else mix(h, "#ffffff", .3)}" stroke-width=".005" opacity=".55"/>' for k in range(14))
+        st += ''.join(f'<path d="M-.17,{f(-7.45 + k * .02)} Q{f(-.3)},{f(-7.4 + k * .02)} -.36,{f(-7.12 + k * .01)}" fill="none" stroke="{shade(h, .7)}" stroke-width=".005" opacity=".5"/>' for k in range(6))
+        out.append(f'<g clip-path="url(#{cid})">{st}</g>')
+        return ''.join(out)
+    return _hair_v1(c, layer)
+
+# ---- hands: one silhouette. Every part's outline goes down first, then every fill on top, so the
+# fingers grow out of the palm with no seams; creases and nails go on last.
+class _H:
+    def __init__(self, sk): self.sk = sk; self.lines = []; self.fills = []; self.top = []
+    def finger(self, d, w, col):
+        self.lines.append(f'<path d="{d}" fill="none" stroke="{shade(self.sk, .58)}" stroke-width="{w + .009:.4f}" stroke-linecap="round"/>')
+        self.fills.append(f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{w:.4f}" stroke-linecap="round"/>')
+    def shape(self, d, col):
+        self.lines.append(f'<path d="{d}" fill="none" stroke="{shade(self.sk, .58)}" stroke-width=".009" stroke-linejoin="round"/>')
+        self.fills.append(f'<path d="{d}" fill="{col}"/>')
+    def sep(self):  # parts drawn after this point overlap (and are outlined over) the earlier ones
+        self.top.append(''.join(self.lines) + ''.join(self.fills)); self.lines, self.fills = [], []
+    def nail(self, x, y, rx, ry, rot):
+        self.fills.append(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" transform="rotate({rot} {x} {y})" fill="{mix(self.sk, "#ffe8de", .5)}" stroke="{shade(self.sk, .7)}" stroke-width=".003"/>')
+    def crease(self, d, op=.7):
+        self.fills.append(f'<path d="{d}" fill="none" stroke="{shade(self.sk, .55)}" stroke-width=".004" stroke-linecap="round" opacity="{op}"/>')
+    def done(self): self.sep(); return ''.join(self.top)
+
+def hand_side(c, pose='relaxed'):
+    """Thumb-side view. Local frame: wrist at the origin, the hand hangs along +y, the palm faces +x."""
+    sk = c['skin']; lit = lin(sk, .88, 1.08); H = _H(sk)
+    palm = 'M-.05,0 Q-.062,.16 -.048,.3 Q-.02,.345 .035,.335 Q.075,.27 .078,.15 Q.075,.05 .05,0 Z'
+    if pose == 'relaxed':
+        # the far fingers fan out a little behind the index and curl more
+        H.finger('M.025,.285 Q.06,.37 .09,.425', .035, shade(sk, .72))
+        H.finger('M.015,.305 Q.05,.43 .083,.5', .04, shade(sk, .78))
+        H.finger('M.005,.315 Q.03,.47 .062,.548', .044, shade(sk, .86))
+        H.sep()
+        H.shape(palm, lit)
+        H.finger('M-.024,.3 C-.032,.4 -.02,.49 .014,.552', .047, lit)
+        H.nail('.002', '.535', '.011', '.02', '-38')
+        H.crease('M-.052,.405 q.01,.006 .016,-.002'); H.crease('M-.038,.488 q.008,.006 .014,-.002')
+        H.crease('M-.036,.07 Q-.042,.17 -.032,.27', .3); H.crease('M-.02,.08 Q-.022,.17 -.012,.27', .22)
+        H.fills.append('<ellipse cx="-.038" cy=".3" rx=".018" ry=".012" fill="#fff" opacity=".18"/>')
+        H.sep()
+        # thumb: short, angled in toward the index, its base is the thenar bulge of the palm
+        H.finger('M.055,.12 Q.085,.2 .05,.29', .052, lin(sk, .92, 1.1))
+        H.nail('.055', '.272', '.013', '.02', '-28'); H.crease('M.05,.21 q.016,0 .026,-.008')
+    else:
+        # compact fist from the thumb side: back of hand, curled fingers underneath, the thumb wrapped across the front
+        fist = 'M-.05,0 Q-.064,.12 -.056,.21 Q-.05,.278 .0,.283 Q.056,.288 .077,.24 Q.09,.19 .074,.13 Q.062,.05 .05,0 Z'
+        if pose == 'point':
+            H.finger('M-.038,.19 L-.03,.45', .046, lit)
+        H.shape(fist, lit)
+        if pose == 'point':
+            H.nail('-.04', '.43', '.009', '.021', '-2'); H.crease('M-.056,.3 q.01,.005 .016,-.002'); H.crease('M-.052,.37 q.01,.005 .016,-.002')
+        H.crease('M-.05,.215 Q0,.258 .052,.242', .8); H.crease('M.052,.242 Q.074,.205 .07,.16', .7)
+        H.crease('M-.03,.255 Q.01,.27 .04,.262', .45)
+        H.fills.append('<ellipse cx="-.046" cy=".2" rx=".018" ry=".014" fill="#fff" opacity=".22"/>')
+        H.sep()
+        H.finger('M.052,.075 Q.102,.13 .068,.198', .05, lin(sk, .92, 1.1))
+        H.nail('.075', '.188', '.012', '.019', '35'); H.crease('M.075,.12 q.012,.004 .02,-.004', .6)
+    return H.done()
+
+def hand_open(c):
+    """Open palm facing the camera, fingers up (a wave). Wrist at the origin, the hand points along -y."""
+    sk = c['skin']; pal = mix(sk, '#f3c9b5', .35); H = _H(sk); col = lin(pal, .9, 1.05)
+    H.shape('M-.095,0 Q-.128,-.15 -.105,-.27 Q0,-.3 .105,-.27 Q.135,-.14 .088,0 Z', lin(pal, .88, 1.05))
+    H.finger('M.07,-.08 Q.15,-.12 .17,-.2', .054, col)
+    tips = []
+    for x, a, L, w in ((-.076, -9, .16, .042), (-.027, -3, .205, .046), (.024, 2, .22, .048), (.074, 8, .2, .046)):
+        tx = x + math.sin(math.radians(a)) * L; ty = -.25 - math.cos(math.radians(a)) * L
+        H.finger(f'M{f(x)},-.22 Q{f(x + (tx - x) * .5)},{f(-.25 - L * .55)} {f(tx)},{f(ty)}', w, col); tips.append((x, tx, ty, L, w))
+    for x, tx, ty, L, w in tips:
+        for k in (.42, .72): H.crease(f'M{f(x + (tx - x) * k - w * .3)},{f(-.25 - L * k)} l{f(w * .6)},0', .5)
+    for x in (-.05, .0, .05): H.crease(f'M{f(x)},-.27 l0,.03', .45)
+    H.crease('M-.09,-.19 Q0,-.16 .08,-.21', .5); H.crease('M-.08,-.13 Q0,-.1 .06,-.06', .45); H.crease('M.05,-.03 Q-.01,-.12 .035,-.25', .4)
+    return H.done()
+
+def hand(c, s, wx, wy, ang=0.0, pose='relaxed'):
+    return f'<g transform="translate({f(wx)},{f(wy)}) rotate({ang:.2f}) scale({-s},1)">{hand_side(c, pose)}</g>'
+
+# ------------------------------------------------------------------ hair & hands sheet
+def detail_sheet():
+    W, Hh = 1600, 900; s = [f'<rect width="{W}" height="{Hh}" fill="#f6f1e7"/>']
+    s.append(T(40, 62, 'HAIR & HANDS — DETAIL PASS', 38, 900, ls=1))
+    s.append(T(40, 94, 'Coils, strands and sheen that follow the light. Hands drawn as one silhouette with fingers, nails, knuckle creases and palm lines.', 18, 500, '#4a4640'))
+    for i, c in enumerate(CAST):
+        x = 40 + i * 308
+        s.append(box(x, 116, 292, 380, portrait(c, x + 146, 290, 205, 'neutral'), '#e9eef3', c['name']))
+    s.append(T(40, 532, 'HANDS', 15, 900, '#8a8170', ls=2))
+    studies = [(CAST[0], 'relaxed', 'RELAXED'), (CAST[2], 'relaxed', 'RELAXED · LIGHT SKIN'), (CAST[3], 'fist', 'FIST'), (CAST[4], 'point', 'POINT'), (CAST[1], 'open', 'OPEN · WAVE')]
+    for i, (c, pose, label) in enumerate(studies):
+        x = 40 + i * 308
+        if pose == 'open': g = f'<g transform="translate({x + 140},{850}) scale(560)">{hand_open(c)}</g>'
+        elif pose == 'point': g = f'<g transform="translate({x + 40},{690}) scale(470) rotate(-90)">{hand_side(c, pose)}</g>'
+        else: g = f'<g transform="translate({x + 140},{610 if pose == "fist" else 560}) scale({600 if pose == "fist" else 470})">{hand_side(c, pose)}</g>'
+        s.append(box(x, 546, 292, 320, g, '#ffffff', label))
+    defs = STATIC_DEFS + ''.join(v[1] for v in DEFS.values())
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}"><defs>{defs}</defs>{"".join(s)}</svg>'
+
+
 # ------------------------------------------------------------------ sheet
 FONT = "font-family:'Inter Display','Inter',sans-serif"
 def T(x, y, s, size, w=800, col='#1b1b22', anchor='start', ls=0):
@@ -451,4 +629,5 @@ def sheet():
 
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
-    (OUT / 'human_sheet.svg').write_text(sheet()); print('wrote out/human_sheet.svg')
+    (OUT / 'human_sheet.svg').write_text(sheet())
+    DEFS.clear(); (OUT / 'detail_sheet.svg').write_text(detail_sheet()); print('wrote out/human_sheet.svg, out/detail_sheet.svg')

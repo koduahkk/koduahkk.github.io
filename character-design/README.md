@@ -25,7 +25,7 @@ Directions: A Ink Bean (recommended), B Warm Paper, C Marker Pop. To render:
 Output goes to `out/sheet_A.png`, `out/sheet_B.png`, `out/sheet_C.png` and `out/compare_ABC.png`.
 
 ## Realistic direction (current)
-`build_human.py` → `out/human_sheet.png`. This direction uses semi-realistic people with:
+`build_human.py` → `out/human_sheet.png` (cast) and `out/detail_sheet.png` (hair and hands up close). This direction uses semi-realistic people with:
 - 7.5-head proportions;
 - skin shaded from a light at the upper right;
 - eyes with irises, catchlights, lids and creases;
