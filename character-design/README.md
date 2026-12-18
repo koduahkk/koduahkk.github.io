@@ -56,7 +56,17 @@ Limits: front view only (the near arm is on the `facing` side). The rim light co
 
 `out/engine_test.png` shows real shots from *What If Nobody Could Say No* rendered this way.
 
-## True 3D characters
+## "Humanlike": the character design (named)
+
+**Humanlike** is the name of this character design: realistic, rigged 3D humans (MakeHuman CC0 bodies) with painted clothes, strand-card and coil hair, morph-target faces (joy, smile, sad, angry, afraid, surprised, worried, smirk, talk, blink), glasses and hats, and props that follow the hands. Ask for "humanlike characters" and you get this look.
+
+- Turn it on per project: `"characters": "humanlike"` in `config.json`, or `node render.mjs ... --characters humanlike`. (`"3d"` is an alias.)
+- Build the cast once per project: `python3 tools/build_humans3d.py --project projects/<slug>` (setup below). Each cast member's look comes from `scenes/cast.js` (skin, hair colour, outfit colours); fine-tune with a `human3d` key on a cast entry (e.g. `{ "hairstyle": "bun", "glasses": true, "age": 0.85 }`).
+- Hairstyles: `short`, `part`, `long`, `bun`, `curly`, `cap`, `beanie`, `fedora`, `bald`. Outfits: `tee`, `dress`, `suit`, `coat`, `hoodie`, `track`.
+- Hand props: give a prop `from`/`to` (cast ids) and optional `pass: [start, end]` seconds to hand it over; `flip: true` passes it back and forth.
+- QC sheets: `out/faces_3d.png` (expressions), `out/hair_3d.png` (hair), `out/props_3d.png` (props), `out/preview_3d_30s.mp4` (clip).
+
+## True 3D characters (how humanlike is built)
 
 The same cast can be rendered as rigged 3D humans (Three.js, skinned GLB per character, built from MakeHuman's CC0 base mesh and targets).
 

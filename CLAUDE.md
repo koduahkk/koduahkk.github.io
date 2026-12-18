@@ -10,3 +10,4 @@
 - In this cloud container, run `export PW_CHROMIUM=/opt/pw-browsers/chromium` before `node render.mjs`.
 - Don't commit `node_modules/` or `build/`. Commit the final MP4 from `out/`.
 - **Thumbnails**: use the `viral-thumbnails` skill. Always generate 3 concepts (story moments, extreme faces, ≤2 words) and make a recommendation; polish only the one the user picks.
+- **Character design "humanlike"**: the realistic rigged 3D human cast. When the user says "humanlike" (or asks for realistic/3D characters), build the cast with `python3 tools/build_humans3d.py --project projects/<slug>` and render with `"characters": "humanlike"` in config.json (or `--characters humanlike`). Setup, hairstyles, outfits and props: `character-design/README.md` → "Humanlike".
