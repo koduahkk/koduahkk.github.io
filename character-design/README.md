@@ -23,3 +23,17 @@ Directions: A Ink Bean (recommended), B Warm Paper, C Marker Pop. To render:
     python3 build_sheets.py && node render.mjs 2
 
 Output goes to `out/sheet_A.png`, `out/sheet_B.png`, `out/sheet_C.png` and `out/compare_ABC.png`.
+
+## Realistic direction (current)
+`build_human.py` → `out/human_sheet.png`. This direction uses semi-realistic people with:
+- 7.5-head proportions;
+- skin shaded from a light at the upper right;
+- eyes with irises, catchlights, lids and creases;
+- a nose with nostrils, and lips with a cupid's bow;
+- ears and styled hair, and clothes with folds.
+
+Expressions come from brow, lid, mouth and wrinkle parameters (`EXPR`).
+
+To render it:
+
+    python3 build_human.py && node render.mjs 2
