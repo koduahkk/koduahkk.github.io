@@ -98,8 +98,8 @@ def eye(c, s, e):
     out.append(f'<ellipse cx="{f(xm)}" cy="{f(y - .025)}" rx=".1" ry=".055" fill="{shade(skin, .78)}" opacity=".45" filter="url(#soft2)"/>')
     out.append(f'<path d="{alm}" fill="#f3eee8"/>')
     out.append(f'<g clip-path="url(#{cid})">'
-               f'<circle cx="{f(ix)}" cy="{f(iy)}" r=".037" fill="{c["iris"]}"/>'
-               f'<circle cx="{f(ix)}" cy="{f(iy)}" r=".037" fill="none" stroke="{shade(c["iris"], .6)}" stroke-width=".007"/>'
+               f'<circle cx="{f(ix)}" cy="{f(iy)}" r=".041" fill="{c["iris"]}"/>'
+               f'<circle cx="{f(ix)}" cy="{f(iy)}" r=".041" fill="none" stroke="{shade(c["iris"], .6)}" stroke-width=".007"/>'
                f'<circle cx="{f(ix + .004)}" cy="{f(iy + .006)}" r=".022" fill="{shade(c["iris"], 1.35)}" opacity=".35"/>'
                f'<circle cx="{f(ix)}" cy="{f(iy)}" r=".016" fill="#0b0908"/>'
                f'<circle cx="{f(ix + .013)}" cy="{f(iy - .012)}" r=".008" fill="#ffffff"/>'
@@ -236,12 +236,20 @@ def head(c, ex='neutral'):
         out.append(f'<ellipse cx="{f(s * .37)}" cy="-6.95" rx=".052" ry=".1" fill="{shade(sk, .9 if s < 0 else 1.0)}"/>'
                    f'<path d="M{f(s * .37)},-7.02 Q{f(s * .4)},-6.95 {f(s * .37)},-6.88" fill="none" stroke="{shade(sk, .65)}" stroke-width=".01"/>')
         if c.get('earrings'): out.append(f'<circle cx="{f(s * .37)}" cy="-6.86" r=".016" fill="#e3b448"/>')
-    out.append(f'<path d="{fp}" fill="{lin(sk, .84, 1.06)}"/>')
+    out.append(rim(fp, .8)); out.append(f'<path d="{fp}" fill="{lin(sk, .84, 1.06)}"/>')
     cid, cdef = clip(fp); DEFS[cid] = (cid, cdef)
     sh = [f'<ellipse cx="-.42" cy="-7.0" rx=".2" ry=".6" fill="{shade(sk, .6)}" opacity=".3" filter="url(#soft3)"/>',
           f'<ellipse cx=".16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .4)}" opacity=".18" filter="url(#soft2)"/>',
           f'<ellipse cx="-.16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .4)}" opacity=".14" filter="url(#soft2)"/>',
-          f'<ellipse cx=".1" cy="-7.3" rx=".14" ry=".08" fill="#fff" opacity=".1" filter="url(#soft2)"/>']
+          f'<ellipse cx=".1" cy="-7.3" rx=".14" ry=".08" fill="#fff" opacity=".1" filter="url(#soft2)"/>',
+          # cheekbone hollows, temples, jaw underside, chin and nose-bridge light
+          f'<ellipse cx="-.29" cy="-6.8" rx=".07" ry=".13" fill="{shade(sk, .6)}" opacity=".14" filter="url(#soft2)" transform="rotate(-18 -.29 -6.8)"/>',
+          f'<ellipse cx=".29" cy="-6.8" rx=".06" ry=".12" fill="{shade(sk, .65)}" opacity=".08" filter="url(#soft2)" transform="rotate(18 .29 -6.8)"/>',
+          f'<ellipse cx="-.34" cy="-7.15" rx=".06" ry=".1" fill="{shade(sk, .6)}" opacity=".22" filter="url(#soft2)"/>',
+          f'<ellipse cx="0" cy="-6.47" rx=".26" ry=".05" fill="{shade(sk, .5)}" opacity=".35" filter="url(#soft2)"/>',
+          f'<ellipse cx=".02" cy="-6.56" rx=".05" ry=".025" fill="#fff" opacity=".12" filter="url(#soft)"/>',
+          f'<ellipse cx=".22" cy="-6.92" rx=".06" ry=".035" fill="#fff" opacity=".12" filter="url(#soft)"/>',
+          f'<path d="M-.012,-6.78 L-.014,-6.72 M.012,-6.78 L.014,-6.72" stroke="{shade(sk, .7)}" stroke-width=".008" opacity=".35"/>']
     if c.get('stubble'):
         st = mirror_path([('M', (0, -6.735)), ('Q', (.07, -6.745), (.13, -6.71)), ('L', (.2, -6.75)), ('C', (.3, -6.8), (c['jaw'] + .04, -6.77), (c['jaw'], -6.68)),
                           ('C', (c['jaw'] - .05, -6.6), (.17, -6.53), (.1, -6.515)), ('Q', (.05, -6.497), (0, -6.497))])
@@ -262,6 +270,19 @@ def head(c, ex='neutral'):
     return ''.join(out)
 
 # ------------------------------------------------------------------ body
+RIM = '#ffd6a0'
+def rim(d, k=1.0):
+    """Warm rim light: a copy of the silhouette nudged right, drawn behind the shape (matches the channel's amber rim)."""
+    return f'<path d="{d}" transform="translate({.024 * k},-.004)" fill="{RIM}" opacity=".9"/>'
+
+# arm poses per character: (elbow, wrist) as functions of the shoulder width S and waist Wa; mode decides the hand
+ARM_POSES = {
+  'hang':   lambda s, S, Wa: ((s * (S + .05), -4.62), (s * (S - .01), -3.86), 'hand', False),
+  'pocket': lambda s, S, Wa: ((s * (S + .1), -4.72), (s * .4, -4.12), 'none', True),
+  'hip':    lambda s, S, Wa: ((s * (S + .36), -4.9), (s * (Wa + .08), -4.28), 'fist', True),
+  'watch':  lambda s, S, Wa: ((s * (S + .05), -4.62), (s * (S - .01), -3.86), 'hand', False),
+}
+POSE = {'you': ('hang', 'hang'), 'riley': ('hang', 'hang'), 'dave': ('pocket', 'pocket'), 'dana': ('hang', 'hip'), 'greg': ('watch', 'hang')}
 def poly_limb(a, b, ra, rb):
     """A tapered limb from point a to point b with half-widths ra, rb, round ends."""
     dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy); nx, ny = -dy / L, dx / L
@@ -270,57 +291,80 @@ def poly_limb(a, b, ra, rb):
             f'M{f(a[0] + ra)},{f(a[1])} a{f(ra)},{f(ra)} 0 1 0 {f(-2 * ra)},0 a{f(ra)},{f(ra)} 0 1 0 {f(2 * ra)},0 Z '
             f'M{f(b[0] + rb)},{f(b[1])} a{f(rb)},{f(rb)} 0 1 0 {f(-2 * rb)},0 a{f(rb)},{f(rb)} 0 1 0 {f(2 * rb)},0 Z')
 
-def hand(c, s, wx, wy):
+def hand(c, s, wx, wy, ang=0.0):
     sk = c['skin']
-    palm = (f'M{f(wx - .085)},{f(wy)} Q{f(wx - .11)},{f(wy + .2)} {f(wx - .085)},{f(wy + .42)} Q{f(wx - .03)},{f(wy + .52)} {f(wx + .02)},{f(wy + .5)} '
-            f'Q{f(wx + .1)},{f(wy + .4)} {f(wx + .105)},{f(wy + .2)} Q{f(wx + .1)},{f(wy + .05)} {f(wx + .08)},{f(wy)} Z')
+    return f'<g transform="rotate({ang:.2f} {f(wx)} {f(wy)})">' + _hand(c, s, wx, wy) + '</g>'
+
+def _hand(c, s, wx, wy):
+    sk = c['skin']
+    palm = (f'M{f(wx - .085)},{f(wy)} Q{f(wx - .105)},{f(wy + .18)} {f(wx - .08)},{f(wy + .36)} Q{f(wx - .03)},{f(wy + .45)} {f(wx + .02)},{f(wy + .43)} '
+            f'Q{f(wx + .095)},{f(wy + .34)} {f(wx + .1)},{f(wy + .18)} Q{f(wx + .1)},{f(wy + .05)} {f(wx + .08)},{f(wy)} Z')
     tx = wx - s * .07
     thumb = f'M{f(tx)},{f(wy + .06)} Q{f(tx - s * .06)},{f(wy + .17)} {f(tx - s * .03)},{f(wy + .3)} Q{f(tx)},{f(wy + .32)} {f(tx + s * .015)},{f(wy + .24)} Z'
-    lines = ''.join(f'<path d="M{f(wx + d)},{f(wy + .3)} L{f(wx + d * 1.05)},{f(wy + .45)}" stroke="{shade(sk, .65)}" stroke-width=".007" opacity=".6"/>' for d in (-.03, .005, .04))
+    lines = ''.join(f'<path d="M{f(wx + d)},{f(wy + .3)} L{f(wx + d * 1.05)},{f(wy + .45)}" stroke="{shade(sk, .65)}" stroke-width=".007" opacity=".6"/>' for d in (-.03, .005, .04)).replace('.3)', '.26)').replace('.45)', '.39)')
     return (f'<path d="{palm}" fill="{lin(sk, .8, 1.05)}" stroke="{shade(sk, .7)}" stroke-width=".008"/>{lines}'
             f'<path d="{thumb}" fill="{shade(sk, .95)}" stroke="{shade(sk, .65)}" stroke-width=".008"/>')
 
 def body(c):
     m = c['sex'] == 'm'; S = .92 if m else .78; Wa = .7 if m else .56; Hp = .74 if m else .8
+    free = c['id'] != 'greg'
     sk = c['skin']; top = c['top']; out = [f'<ellipse cx="0" cy="0" rx="1.0" ry=".1" fill="#000" opacity=".14" filter="url(#soft2)"/>']
     # legs
     if c['outfit'] == 'dress':
         for s in (-1, 1):
             leg = (f'M{f(s * .1)},-2.4 L{f(s * .38)},-2.4 Q{f(s * .44)},-1.5 {f(s * .3)},-.28 L{f(s * .16)},-.28 Q{f(s * .1)},-1.5 {f(s * .1)},-2.4 Z')
+            if s > 0: out.append(rim(leg, .8))
             out.append(f'<path d="{leg}" fill="{lin(sk, .8, 1.05)}"/>')
             out.append(f'<path d="M{f(s * .22)},-1.95 q{f(s * .04)},.04 {f(s * .08)},0" fill="none" stroke="{shade(sk, .7)}" stroke-width=".01" opacity=".6"/>')
     else:
         for s in (-1, 1):
-            leg = (f'M{f(s * .02)},-3.95 L{f(s * Hp)},-3.95 Q{f(s * (Hp + .04))},-3.0 {f(s * .52)},-2.0 L{f(s * .42)},-.22 L{f(s * .17)},-.22 L{f(s * .16)},-2.0 '
+            kx = -.05 if (s > 0 and free) else 0; fx = .07 if (s > 0 and free) else 0
+            leg = (f'M{f(s * .02)},-3.95 L{f(s * Hp)},-3.95 Q{f(s * (Hp + .04))},-3.0 {f(s * .52 + kx)},-2.0 L{f(s * .42 + fx)},-.22 L{f(s * .17 + fx)},-.22 L{f(s * .16 + kx)},-2.0 '
                    f'Q{f(s * .1)},-3.1 {f(s * .02)},-3.55 Z')
+            if s > 0: out.append(rim(leg, .8))
             out.append(f'<path d="{leg}" fill="{lin(c["legs"], .78, 1.06)}"/>')
             out.append(f'<path d="M{f(s * .3)},-2.1 q{f(s * .06)},.06 {f(s * .14)},.02 M{f(s * .26)},-.5 q{f(s * .06)},.05 {f(s * .12)},.02" fill="none" stroke="{shade(c["legs"], .7)}" stroke-width=".014" opacity=".7"/>')
         out.append(f'<path d="M0,-3.6 L0,-3.95" stroke="{shade(c["legs"], .7)}" stroke-width=".012"/>')
     for s in (-1, 1):
         x1, x2 = (s * .15, s * .44) if c['outfit'] != 'dress' else (s * .12, s * .34)
+        if s > 0 and free and c['outfit'] != 'dress': x1, x2 = x1 + .07, x2 + .1
         a, b = min(x1, x2), max(x1, x2)
         out.append(f'<path d="M{f(a)},-.3 L{f(b)},-.3 Q{f(b + .07)},-.06 {f(b + .03)},0 L{f(a - .03)},0 Q{f(a - .07)},-.06 {f(a)},-.3 Z" fill="{vlin(c["shoe"], 1.05, .8)}"/>'
                    f'<rect x="{f(a - .04)}" y="-.05" width="{f(b - a + .08)}" height=".05" rx=".02" fill="{c["sole"]}"/>')
     # neck
     nw = .19 if m else .15
     neck = f'M{-nw},-6.66 L{-nw - .03},-6.12 L{nw + .03},-6.12 L{nw},-6.66 Z'
-    out.append(f'<path d="{neck}" fill="{lin(sk, .78, 1.02)}"/>')
+    out.append(rim(neck, .7)); out.append(f'<path d="{neck}" fill="{lin(sk, .78, 1.02)}"/>')
     ncid, ncdef = clip(neck); DEFS[ncid] = (ncid, ncdef)
     out.append(f'<g clip-path="url(#{ncid})"><ellipse cx="0" cy="-6.55" rx=".22" ry=".1" fill="{shade(sk, .5)}" opacity=".5" filter="url(#soft2)"/></g>')
-    # arms (drawn before the torso, the torso overlaps the inner edge)
+    # arms: hanging arms go behind the torso; arms that cross in front are drawn after it
     sleeve_full = c['outfit'] in ('hoodie', 'suit', 'blouse')
     arm_col = top if sleeve_full else sk
-    for s in (-1, 1):
-        sh_, el, wr = (s * (S - .1), -5.95), (s * (S + .05), -4.6), (s * (S + .07), -3.82)
-        out.append(f'<path d="{poly_limb(sh_, el, .16, .12)}" fill="{lin(arm_col, .8, 1.05)}"/>')
-        out.append(f'<path d="{poly_limb(el, wr, .12, .085)}" fill="{lin(arm_col, .8, 1.05)}"/>')
+    front_arms = []
+    def arm(s):
+        el, wr, mode, front = ARM_POSES[POSE[c['id']][0 if s < 0 else 1]](s, S, Wa)
+        sh_ = (s * (S - .1), -5.95); o = []
+        up_d = poly_limb(sh_, el, .16, .12); lo_d = poly_limb(el, wr, .12, .085)
+        if s > 0: o.append(rim(up_d)); o.append(rim(lo_d))
+        o.append(f'<path d="{up_d}" fill="{lin(arm_col, .8, 1.05)}"/>')
+        o.append(f'<path d="{lo_d}" fill="{lin(arm_col, .8, 1.05)}"/>')
         if sleeve_full:
-            out.append(f'<path d="M{f(el[0] - .1)},{f(el[1] - .05)} q.1,.05 .2,0" fill="none" stroke="{shade(top, .7)}" stroke-width=".014" opacity=".7"/>')
-            out.append(f'<rect x="{f(wr[0] - .1)}" y="{f(wr[1] - .06)}" width=".2" height=".08" rx=".03" fill="{shade(top, .88) if c["outfit"] != "suit" else "#f4f1ea"}"/>')
+            o.append(f'<path d="M{f(el[0] - .1)},{f(el[1] - .05)} q.1,.05 .2,0" fill="none" stroke="{shade(top, .7)}" stroke-width=".014" opacity=".7"/>')
         else:
-            out.append(f'<path d="{poly_limb(sh_, (s * (S + .0), -5.3), .19, .16)}" fill="{lin(top, .8, 1.05)}"/>')
-            out.append(f'<path d="M{f(s * (S - .16))},-5.28 L{f(s * (S + .16))},-5.3" stroke="{shade(top, .75)}" stroke-width=".02"/>')
-        out.append(hand(c, s, wr[0], wr[1] + .02))
+            sl = poly_limb(sh_, (sh_[0] + (el[0] - sh_[0]) * .5, sh_[1] + (el[1] - sh_[1]) * .5), .19, .165)
+            if s > 0: o.append(rim(sl))
+            o.append(f'<path d="{sl}" fill="{lin(top, .8, 1.05)}"/>')
+        ang = math.degrees(math.atan2(wr[1] - el[1], wr[0] - el[0])) - 90
+        if mode == 'hand':
+            if sleeve_full: o.append(f'<g transform="rotate({ang:.2f} {f(wr[0])} {f(wr[1])})"><rect x="{f(wr[0] - .1)}" y="{f(wr[1] - .07)}" width=".2" height=".08" rx=".03" fill="{shade(top, .88) if c["outfit"] != "suit" else "#f4f1ea"}"/></g>')
+            o.append(hand(c, s, wr[0], wr[1] + .01, ang))
+            if POSE[c['id']][0 if s < 0 else 1] == 'watch':
+                o.append(f'<g transform="rotate({ang:.2f} {f(wr[0])} {f(wr[1])})"><rect x="{f(wr[0] - .09)}" y="{f(wr[1] - .04)}" width=".18" height=".05" fill="#3a3a40"/><rect x="{f(wr[0] - .05)}" y="{f(wr[1] - .055)}" width=".1" height=".08" rx=".02" fill="#d9d3c2" stroke="#3a3a40" stroke-width=".01"/></g>')
+        if mode == 'fist':
+            o.append(f'<ellipse cx="{f(wr[0] + s * .02)}" cy="{f(wr[1] + .04)}" rx=".085" ry=".1" fill="{lin(sk, .8, 1.05)}" stroke="{shade(sk, .7)}" stroke-width=".008"/>'
+                     f'<path d="M{f(wr[0] - .04)},{f(wr[1] + .01)} q.04,.02 .08,0 M{f(wr[0] - .045)},{f(wr[1] + .05)} q.045,.02 .09,0" fill="none" stroke="{shade(sk, .65)}" stroke-width=".007"/>')
+        (front_arms if front else out).append(''.join(o))
+    for s_ in (-1, 1): arm(s_)
     # torso garment
     hem = {'tee': -3.72, 'hoodie': -3.62, 'suit': -3.52, 'blouse': -3.92, 'dress': -2.35}[c['outfit']]
     if c['outfit'] == 'dress':
@@ -329,7 +373,7 @@ def body(c):
     else:
         torso = mirror_path([('M', (0, -6.18)), ('Q', (.12, -6.18), (.2, -6.28)), ('Q', (.55, -6.22), (S, -6.06)), ('Q', (S + .07, -5.95), (S - .02, -5.7)),
                              ('L', (S - .08, -5.3)), ('Q', (Wa - .02, -4.8), (Wa, -4.3)), ('L', (Hp + .02, hem)), ('Q', (.4, hem + .03), (0, hem + .03))])
-    out.append(f'<path d="{torso}" fill="{lin(top, .8, 1.06)}"/>')
+    out.append(rim(torso)); out.append(f'<path d="{torso}" fill="{lin(top, .8, 1.06)}"/>')
     cid, cdef = clip(torso); DEFS[cid] = (cid, cdef)
     det = [f'<ellipse cx="-.9" cy="-4.8" rx=".35" ry="1.6" fill="{shade(top, .6)}" opacity=".25" filter="url(#soft3)"/>',
            f'<path d="M-.55,-5.25 Q-.4,-5.0 -.48,-4.7 M.55,-5.3 Q.42,-5.05 .5,-4.8" fill="none" stroke="{shade(top, .72)}" stroke-width=".015" opacity=".6"/>']
@@ -356,6 +400,10 @@ def body(c):
         det.append(f'<rect x="-.7" y="-4.52" width="1.4" height=".08" fill="{shade(top, .78)}"/>')
         det.append(''.join(f'<path d="M{f(x)},-4.4 Q{f(x * 1.15)},-3.4 {f(x * 1.3)},-2.4" fill="none" stroke="{shade(top, .82)}" stroke-width=".014" opacity=".7"/>' for x in (-.4, -.15, .15, .4)))
     out.append(f'<g clip-path="url(#{cid})">{"".join(det)}</g>')
+    out.extend(front_arms)
+    if front_arms and o == 'hoodie':   # hands disappear into the pocket
+        out.append(f'<path d="M-.42,-4.5 L.42,-4.5 L.5,-3.85 L-.5,-3.85 Z" fill="{lin(shade(top, .92), .85, 1.04)}" stroke="{shade(top, .72)}" stroke-width=".012"/>'
+                   f'<path d="M-.42,-4.5 L-.5,-3.85 M.42,-4.5 L.5,-3.85" stroke="{shade(top, .6)}" stroke-width=".025"/>')
     return ''.join(out)
 
 def person(c, x, gy, H, ex='neutral'):
