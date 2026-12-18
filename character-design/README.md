@@ -24,7 +24,19 @@ Directions: A Ink Bean (recommended), B Warm Paper, C Marker Pop. To render:
 
 Output goes to `out/sheet_A.png`, `out/sheet_B.png`, `out/sheet_C.png` and `out/compare_ABC.png`.
 
-## Realistic direction (current)
+## Marker Pop, polished
+`build_marker.py` → `out/marker_sheet.png` (before/after: `out/marker_before_after.png`). Direction C, refined:
+- White skin everywhere: heads, ears, hands, bare arms and legs. No more black stick limbs vanishing into dark clothes.
+- One marker line weight for every silhouette (0.06 head units) and a thinner one (0.035) for inner details.
+- One cel-shade per shape, lit from the upper right: a darker band on the left of each head and garment.
+- Mitten hands with thumbs (open hand for a wave, a real thumbs-up), ears, a small nose, and black oval eyes with two catchlights.
+- Designed hair with a sheen stroke; clothes with trims (hoodie strings and pocket, suit lapels and pocket square); coloured shoes with white soles; a palette chip row per character.
+
+To render it:
+
+    python3 build_marker.py && node render.mjs 2 marker
+
+## Realistic direction
 `build_human.py` → `out/human_sheet.png` (cast) and `out/detail_sheet.png` (hair and hands up close). This direction uses semi-realistic people with:
 - 7.5-head proportions;
 - skin shaded from a light at the upper right;
