@@ -7,6 +7,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { E, S, clamp, rgb } from './core.js';
 import { POSES } from './rig2d.js';
+import { view } from './view3d.js';
 
 const BASE = '/project/build/humans3d';
 let MAN = null; const CH = {};
@@ -93,7 +94,7 @@ function pose(c, o, yaw) {
   const B = c.bones, b = (n) => B[nm(n)] || B[n];
   for (const [k, q] of Object.entries(c.rest)) B[k].quaternion.copy(q);
   const p = o.pose || POSES.stand, f = o.facing ?? 1;
-  c.root.rotation.set(0, yaw, 0); c.root.position.set(0, 0, 0); c.root.updateWorldMatrix(true, true);
+  c.root.rotation.set(view.pitch, yaw - view.orbit, 0); c.root.position.set(0, 0, 0); c.root.updateWorldMatrix(true, true);
   // stick profile (x forward, y down) -> character space (x = character's left, y up, z forward) -> world (yawed)
   const near = f > 0 ? 'R' : 'L', far = near === 'R' ? 'L' : 'R';
   const toW = (dx, dy, lat) => new THREE.Vector3(lat, -dy, dx).applyAxisAngle(new THREE.Vector3(0, 1, 0), yaw);

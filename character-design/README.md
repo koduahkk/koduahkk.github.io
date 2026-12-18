@@ -190,3 +190,24 @@ This writes `timeline/visemes.json`, which is small and committed. Re-run it whe
 - **Marker Pop:** the mouth is redrawn from the 2D mouth chart (`out/marker_lipsync.png`). Each shape has a plain, smile and down version, so a happy or sad face keeps its mood while talking.
 - **Other modes:** stick figures and humanlike open their mouths with the same openness value.
 - **Preview:** `out/marker3d_lipsync_30s.mp4`.
+
+### Camera language (3D casts)
+
+Since the characters are real 3D, the camera can move around them, not just slide over a flat picture. `engine/view3d.js` holds the 3D part of a shot's camera:
+- `orbit`: the camera swings around the characters, so they turn on screen and the set slides the other way.
+- `pitch`: the camera looks up at them (low angle) or down at them (high angle).
+
+Marker Pop and humanlike both read it, and Marker Pop also follows the frame's roll for dutch angles.
+
+`projects/say-no-v2/scenes/shots/zz_generic.js` plans one move per shot (`planCameras`):
+- **New place:** establish it with a crane down, pull-back, truck or high angle.
+- **Walking:** truck alongside.
+- **Fear or shock:** dutch angle on faces, handheld on wides.
+- **Sadness:** high angle, or crane up and away.
+- **Anger, determination, or the boss and other power figures:** low angle.
+- **Otherwise:** the next move in a pool.
+  - Faces: push, orbit, arc-push, pull, low, high, handheld.
+  - Wides: medium two-shot, orbit, over-the-shoulder, truck, high, push, low, handheld, pull.
+
+No move repeats within three shots, and punch-ins stay where the story put them.
+- **Preview:** `out/marker3d_camera_45s.mp4`.

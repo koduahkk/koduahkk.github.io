@@ -2,6 +2,7 @@
 // from its params (kind: wide | face | phone | card | number | title | photo | mirror | end). A hand-written module that
 // registers the same id first wins (files load alphabetically; this one starts with zz).
 import { E, V, S, rng, radGrad, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
+import { view } from '/engine/view3d.js';
 import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos, handPos, EXPR, useCast } from '/engine/figures.js';
 // softer looks: the engine's worried brows read as angry on these faces
 Object.assign(EXPR, {
@@ -30,14 +31,66 @@ const MOOD = { office: 'golden', officeNight: 'night', street: 'golden', kitchen
 const drawSet = (g, set, t, cam, o) => (SETFN[set] || SETS.bedroom)(g, t, cam, o);
 
 // ---------- helpers
-const camOf = (info, t) => {
-  const p = ease.inOut(clamp(t / info.dur)), sg = info.idx % 2 ? 1 : -1;
-  switch (info.camera) {
-    case 'push': return { z: 1 + 0.08 * p, x: sg * 18 * p };
-    case 'punch': { const k = ease.out(clamp(t / 0.3)), sh = shake(t, 6 * clamp(1 - t / 0.5)); return { z: 1 + 0.13 * k + 0.03 * p, x: sh[0] || 0, y: sh[1] || 0 }; }
-    case 'static': return { z: 1.01 + 0.02 * p, x: sg * 8 * p };
-    default: return { z: 1.02 + 0.05 * p, x: sg * (-36 + 72 * p) };
+// ---------- camera language: every shot gets its own move, picked for the moment and never the same twice in a row.
+// 2D moves push, pull, pan, crane and roll the parallax layers; with 3D casts (Marker Pop, humanlike) the camera can also
+// orbit around the characters and look up or down at them (engine/view3d.js), so the angle really changes.
+const hh = (t) => Math.sin(t * 1.7) * 0.6 + Math.sin(t * 3.1 + 1.3) * 0.3 + Math.sin(t * 5.3 + 2.1) * 0.1;   // handheld drift
+const MOVES = {
+  push:      (p) => ({ z: 1 + 0.1 * p }),
+  pull:      (p) => ({ z: 1.14 - 0.11 * p }),                                                     // reveal
+  truck:     (p, sg) => ({ z: 1.04, x: sg * (-50 + 100 * p) }),                                    // slide along the set
+  orbit:     (p, sg) => ({ z: 1.08, x: sg * (60 - 120 * p), orbit: sg * (-0.5 + 1.0 * p) }),      // arc around them
+  arcPush:   (p, sg) => ({ z: 1 + 0.12 * p, x: sg * (30 - 30 * p), orbit: sg * 0.34 * (1 - p) }),  // swing round to face them while moving in
+  low:       (p) => ({ z: 1.12 + 0.06 * p, y: 85 - 15 * p, pitch: -0.3 }),                       // looking up: power
+  high:      (p) => ({ z: 1.1 + 0.05 * p, y: -120, pitch: 0.45 }),                                 // looking down: small, alone
+  craneDown: (p) => ({ z: 1.1 - 0.06 * p, y: -90 + 90 * ease.out(p), pitch: 0.36 * (1 - ease.out(p)) }),   // establish from above, settle
+  craneUp:   (p) => ({ z: 1.04, y: 60 - 140 * p, pitch: -0.1 + 0.42 * p }),                        // rise up and away
+  dutch:     (p, sg) => ({ z: 1.06 + 0.06 * p, r: sg * (0.06 + 0.03 * p) }),                       // tilted frame: unease
+  handheld:  (p, sg, t) => ({ z: 1.05 + 0.03 * p, x: hh(t) * 9, y: hh(t + 7) * 7, r: hh(t + 3) * 0.008 }),
+  punch:     (p, sg, t) => { const k = ease.out(clamp(t / 0.3)), sh = shake(t, 6 * clamp(1 - t / 0.5)); return { z: 1 + 0.13 * k + 0.03 * p, x: sh[0] || 0, y: sh[1] || 0 }; },
+  static:    (p, sg) => ({ z: 1.01 + 0.02 * p, x: sg * 8 * p }),
+  // shot sizes inside a wide set: frame the characters, not the room (f = where to look, from frame())
+  medium:    (p, sg, t, f) => ({ z: 1.46 + 0.06 * p, x: f.cx - E.W / 2 + sg * 20 * (1 - p), y: f.cy - E.H / 2, orbit: sg * 0.12 * (1 - p) }),
+  ots:       (p, sg, t, f) => ({ z: 1.55 + 0.04 * p, x: f.sx - E.W / 2 + f.side * E.W * 0.12, y: f.cy - E.H / 2 - 30, orbit: -f.side * 0.42 }),   // over the listener's shoulder onto the speaker
+};
+const POOL = { wide: ['medium', 'orbit', 'ots', 'truck', 'high', 'push', 'low', 'medium', 'handheld', 'pull'], face: ['push', 'orbit', 'arcPush', 'pull', 'low', 'orbit', 'high', 'handheld'] };
+const POWER = ['boss', 'president', 'cop', 'stranger', 'robber', 'bouncer', 'convict'];
+let PLAN = null;
+function planCameras() {
+  PLAN = {}; let prevSet = null, n = 0, est = 0; const recent = [];
+  const ESTABLISH = ['craneDown', 'pull', 'truck', 'high'];
+  for (const sh of E.shots) {
+    const P = sh.params || {}, kind = P.kind; if (kind !== 'wide' && kind !== 'face') continue;
+    const who = kind === 'face' ? [P.closeup || {}] : (P.cast || []), ex = who.map(a => a.expr || '').join(' ');
+    let m = null;
+    if (P.camera === 'punch' || P.camera === 'static') m = P.camera;
+    else if (kind === 'wide' && sh.set !== prevSet) m = ESTABLISH[est++ % ESTABLISH.length];          // a new place: establish it
+    else if (kind === 'wide' && who.some(a => a.from_x != null)) m = 'truck';                         // follow the walk
+    else if (/afraid|shock|scared|surprised|nervous/.test(ex)) m = kind === 'face' ? 'dutch' : 'handheld';
+    else if (/sad|down|weep|cry/.test(ex)) m = kind === 'face' ? 'high' : 'craneUp';
+    else if (/angry|determined/.test(ex) || who.some(a => POWER.includes(a.who))) m = 'low';
+    else if (P.camera === 'push') m = 'push';
+    // variety: a move used in the last three shots gives way to the next one in the pool (punch stays where the story put it)
+    const pool = POOL[kind].filter(c => c !== 'ots' || ((P.cast || []).length === 2 && (P.bubbles || []).length));
+    if (!m || (m !== 'punch' && recent.includes(m))) {
+      for (let i = 0; i < pool.length; i++) { const c = pool[(n + i) % pool.length]; if (!recent.includes(c)) { m = c; n += i + 1; break; } }
+    }
+    PLAN[sh.id] = m; prevSet = sh.set; recent.push(m); if (recent.length > 3) recent.shift();
   }
+}
+// where a framing move looks: the cast's middle (cx, cy) and the speaker (sx), with the side the listener stands on
+function frame(info) {
+  const cast = info.cast || [], GY = groundY(); if (!cast.length) return { cx: E.W / 2, cy: E.H / 2, sx: E.W / 2, side: 1 };
+  const xs = cast.map(a => E.W * a.x), cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+  const spk = (info.bubbles || []).find(b => !b.think)?.who, sp = cast.find(a => a.who === spk) || cast[0], sx = E.W * sp.x;
+  return { cx, cy: GY - 1.75 * 150, sx, side: sx > cx ? 1 : -1 };
+}
+const camOf = (info, t) => {
+  if (!PLAN) planCameras();
+  const p = ease.inOut(clamp(t / info.dur)), sg = info.idx % 2 ? 1 : -1;
+  const m = PLAN[info.shot.id] || info.camera || 'truck', c = (MOVES[m] || MOVES.truck)(p, sg, t, frame(info));
+  view.orbit = c.orbit || 0; view.pitch = c.pitch || 0;
+  return { z: c.z ?? 1, x: c.x || 0, y: c.y || 0, r: c.r || 0, move: m };
 };
 const blinkAt = (t, seed) => ((t + seed * 0.77) % (2.7 + (seed % 5) * 0.3)) > (2.58 + (seed % 5) * 0.3);
 const talkOf = (info, who, t) => {
@@ -214,7 +267,7 @@ function wide(g, t, info) {
 function faceShot(g, t, info) {
   const cam = camOf(info, t), set = info.shot.set, a = info.closeup, sg = info.idx % 2 ? 1 : -1;
   const M = mood(MOOD[set] || 'dusk');
-  blurLayer(g, 14, (g) => drawSet(g, set, t, { z: 1.6, x: sg * 220 + t * 6 * sg, y: -150 }, {})); veil(g, '#ffffff', 0.08);
+  blurLayer(g, 14, (g) => drawSet(g, set, t, { z: 1.6, x: sg * 220 + t * 6 * sg - view.orbit * 700, y: -150 - view.pitch * 500, r: cam.r * 0.5 }, {})); veil(g, '#ffffff', 0.08);
   const of = outfit(a.who), sd = seedOf(a.who), hasB = (info.bubbles || []).length > 0, facing = a.facing ?? 1;
   const r = V(250, 280), cx = E.W * (hasB ? (facing > 0 ? 0.36 : 0.36) : 0.5), cy = E.H * V(0.66, 0.6);
   layer(g, cam, 1, (g) => {

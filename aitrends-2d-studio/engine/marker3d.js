@@ -7,6 +7,7 @@
 import * as THREE from 'three';
 import { E, clamp } from './core.js';
 import { POSES } from './rig2d.js';
+import { view } from './view3d.js';
 
 const BASE = '/project/build/marker3d';
 let A = null;
@@ -159,8 +160,9 @@ function hair(head, c, b) {
 
 function build(id) {
   const c = A.chars[id], b = c.body, skin = cel('#ffffff', { sh: A.skinShade }), top = cel(c.top);
-  const root = new THREE.Group(), body = new THREE.Group(); root.add(body);
-  const R = { c, b, root, body, arms: {}, legs: {} };
+  const wrap = new THREE.Group(), root = new THREE.Group(), body = new THREE.Group(); wrap.add(root); root.add(body);
+  wrap.rotation.order = 'ZXY';   // orbit (y) first, then pitch (x), then the frame's roll (z)
+  const R = { c, b, wrap, root, body, arms: {}, legs: {} };   // wrap: the camera's orbit, pitch and roll
   // torso (pivot at the hip, so the spine can lean)
   const torso = new THREE.Group(); body.add(torso); R.torso = torso;
   const decal = svgTexture(c.decal, 512, 512), sw = b.sw, ww = b.ww, bl = b.belly, H0 = 1.08;
@@ -240,6 +242,7 @@ function aimSeg(g, from, dir) { g.position.copy(from); g.quaternion.setFromUnitV
 function pose(R, o, yaw) {
   const p = o.pose || POSES.stand, f = o.facing ?? 1, b = R.b, H0 = 1.08;
   R.root.rotation.set(0, yaw, 0); R.root.position.set(0, 0, 0); R.root.scale.setScalar(R.scale);
+  R.wrap.rotation.set(view.pitch, -view.orbit, 0); R.wrap.position.set(0, 0, 0);
   // profile stick (x forward, y down, px) -> character space (x = character's left, y up, z forward)
   const dirC = (dx, dy, lat, extra = 0) => new THREE.Vector3(lat, -dy, dx).applyAxisAngle(Y, extra).normalize();
   const near = f > 0 ? -1 : 1;   // facing screen-right turns the character's right side (-x) toward the camera
@@ -267,7 +270,7 @@ function pose(R, o, yaw) {
   const lift = 0.1 - Math.min(R.legs[-1].footY, R.legs[1].footY);
   if (!o.rot) R.body.position.y = lift; else R.body.position.y = 0;
   if (o.rot) { R.root.rotation.z = -o.rot; R.root.position.y += 0.35 * R.scale; }
-  R.root.updateMatrixWorld(true);
+  R.wrap.updateMatrixWorld(true);
 }
 
 // ---------------------------------------------------------------- renderer: one WebGL canvas, copied into the 2D frame
@@ -283,7 +286,7 @@ function setCam(fx, fy, k) { const W = glc.width, H = glc.height; cam.left = -fx
 function blit(g, R, bbox, alpha) {
   const r = renderer(), [x0, y0, x1, y1] = bbox.map(Math.round), w = Math.max(1, x1 - x0), h = Math.max(1, y1 - y0), H = glc.height;
   r.setScissorTest(true); r.setScissor(x0, H - y1, w, h); r.setViewport(0, 0, glc.width, glc.height); r.clear(true, true, true);
-  scene.add(R.root); r.render(scene, cam); scene.remove(R.root);
+  scene.add(R.wrap); r.render(scene, cam); scene.remove(R.wrap);
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); if (alpha != null) g.globalAlpha *= alpha; g.drawImage(glc, x0, y0, w, h, x0, y0, w, h); g.restore();
 }
 const UNIT = 234 / 3.32;   // px per head unit at s = 1: as tall as a stick figure at the same s
@@ -298,6 +301,7 @@ export function drawMarker3D(g, o) {
   const s = o.s ?? 1, k = UNIT * s * sc, f = o.facing ?? 1, yaw = o.turn ?? f * 0.7;
   if (o.shadow !== false && !o.rot) { g.save(); g.fillStyle = 'rgba(0,0,0,.14)'; g.beginPath(); g.ellipse(o.x, o.y + 2, 32 * s * R.scale, 6 * s * R.scale, 0, 0, Math.PI * 2); g.fill(); g.restore(); }
   pose(R, o, yaw); face(R, o); inkFor(k); DIM.value = o.dim ? 0.82 : 1;
+  const roll = Math.atan2(M_.b, M_.a); if (roll) { R.wrap.rotation.z = -roll; R.wrap.updateMatrixWorld(true); }
   setCam(fx, fy, k);
   const inv = M_.inverse(), hands = {};
   for (const [key, sd] of [['F', f > 0 ? -1 : 1], ['B', f > 0 ? 1 : -1]]) {
@@ -306,7 +310,7 @@ export function drawMarker3D(g, o) {
   }
   HANDS[o.outfit._id] = hands;
   const hpx = R.height * k * R.scale;
-  blit(g, R, o.rot ? [fx - hpx * 1.3, fy - hpx * 1.3, fx + hpx * 1.3, fy + hpx * 0.5] : [fx - hpx * 0.75, fy - hpx * 1.15, fx + hpx * 0.75, fy + hpx * 0.12], o.alpha);
+  blit(g, R, o.rot || roll ? [fx - hpx * 1.3, fy - hpx * 1.3, fx + hpx * 1.3, fy + hpx * 0.5] : [fx - hpx * 0.75, fy - hpx * 1.15, fx + hpx * 0.75, fy + hpx * 0.12], o.alpha);
 }
 export function headPosMarker(o) {
   const R = CH[o.outfit._id], s = (o.s ?? 1) * R.scale, p = o.pose || POSES.stand;
@@ -318,7 +322,7 @@ export function drawPortraitMarker(g, cx, cy, r, o = {}) {
   const M_ = g.getTransform(), sc = Math.hypot(M_.a, M_.b), k = (r * 1.05 * sc) / R.b.hy / R.scale;
   const yaw = (o.facing ?? 1) * 0.3 + (o.look ? o.look[0] * 0.3 : 0);
   pose(R, { ...o, pose: POSES.stand, rot: 0 }, yaw); face(R, o);
-  R.head.rotation.z = o.tilt || 0; R.root.updateMatrixWorld(true);
+  R.head.rotation.z = o.tilt || 0; R.wrap.rotation.z = -Math.atan2(M_.b, M_.a); R.wrap.updateMatrixWorld(true);
   const hp = new THREE.Vector3(); R.head.getWorldPosition(hp);
   const dx = M_.a * cx + M_.c * cy + M_.e, dy = M_.b * cx + M_.d * cy + M_.f;
   inkFor(k); DIM.value = 1; setCam(dx - hp.x * k, dy + hp.y * k, k);

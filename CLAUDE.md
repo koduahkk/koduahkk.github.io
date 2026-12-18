@@ -9,6 +9,10 @@
 - **Voices (ElevenLabs)**: narrator Alice `Xb7hH8MSUJpSbSDYk0k2`, male characters Liam `TX3LPaxmHKxFdv7VOQHJ`, female characters Jessica `cgSgspJ2msm6clMCkdW9`. Free plan: built-in voices only. The key is a proxy-injected network secret, so use `ELEVENLABS_API_KEY=proxy-injected`.
 - In this cloud container, run `export PW_CHROMIUM=/opt/pw-browsers/chromium` before `node render.mjs`.
 - **Lip sync**: run `python3 tools/lipsync.py --project projects/<slug>` before rendering. It writes `timeline/visemes.json` from the voiceover, `input/script.json` and `timeline/words.json`, and characters with voiced lines then move their mouths with the audio, in every character mode.
+- **Camera: vary it, shot to shot.** With the 3D casts, never use one camera move for a whole video. Each shot gets its own move, picked for the moment and never repeated within three shots:
+  - push, pull, truck, orbit, arc-push, low angle, high angle, crane up or down, dutch, handheld, punch;
+  - medium and over-the-shoulder framings inside wide sets.
+  Orbit and the angles turn the 3D characters (`engine/view3d.js`). The reference implementation is the camera language in `projects/say-no-v2/scenes/shots/zz_generic.js` (`MOVES` and `planCameras`); copy it into new projects' generic shots.
 - Don't commit `node_modules/` or `build/`. Commit the final MP4 from `out/`.
 - **Thumbnails**: use the `viral-thumbnails` skill. Always generate 3 concepts (story moments, extreme faces, ≤2 words) and make a recommendation; polish only the one the user picks.
 - **Character design "humanlike"**: the realistic rigged 3D human cast. When the user says "humanlike" (or asks for realistic/3D characters), build the cast with `python3 tools/build_humans3d.py --project projects/<slug>` and render with `"characters": "humanlike"` in config.json (or `--characters humanlike`). Setup, hairstyles, outfits and props: `character-design/README.md` → "Humanlike".
