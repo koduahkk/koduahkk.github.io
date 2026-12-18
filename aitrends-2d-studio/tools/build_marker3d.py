@@ -52,18 +52,21 @@ def glasses(c):
     if c['sunglasses']: s += ''.join(f'<path d="M{x - .1:.3f},{y - .07:.3f} l.06,-.03" stroke="#fff" stroke-width=".03" stroke-linecap="round" opacity=".7"/>' for x in (-.19, .19))
     return s + f'<path d="M-.03,{y - .03:.3f} Q0,{y - .07:.3f} .03,{y - .03:.3f}" fill="none" stroke="{M.INK}" stroke-width=".04"/>'
 
-def face_svg(c, ex, talk=False, blink=False):
+VISEMES = ['MBP', 'A', 'E', 'O', 'U', 'FV', 'L', 'C', 'talk']
+def view_box(c):
     b = c['body']; rx, ry = b['hx'], b['hy']; cy = M.HC[1]
-    vb = f'{-1.25 * rx:.4f} {cy - 1.25 * ry:.4f} {2.5 * rx:.4f} {2.5 * ry:.4f}'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">{M.face(c, ex, talk, blink)}{glasses(c)}</svg>'
+    return f'{-1.25 * rx:.4f} {cy - 1.25 * ry:.4f} {2.5 * rx:.4f} {2.5 * ry:.4f}'
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--project', required=True); a = ap.parse_args()
     project = ROOT / a.project; cast = B2.cast_of(project)
-    M.BODY.update({}); out = {'ink': M.INK, 'skinShade': M.SKIN_SH, 'chars': {}}
+    out = {'ink': M.INK, 'skinShade': M.SKIN_SH, 'chars': {}, 'mood': {ex: M.MOOD.get(ex, 'plain') for ex in EXPR},
+           'visemes': {mood: {v: M.viseme_mouth(v, mood) for v in VISEMES} for mood in ('plain', 'smile', 'down')}}
     for cid, e in cast.items():
         c = spec(cid, e); M.BODY[cid] = c['body']   # outfit_details reads the build by id
-        c['faces'] = {ex: [face_svg(c, ex), face_svg(c, ex, talk=True), face_svg(c, ex, blink=True)] for ex in EXPR}
+        # face layers per expression: [eyes + brows + extras, the same with eyes shut, resting mouth]; mouths for lip sync are shared
+        c['vb'] = view_box(c)
+        c['faces'] = {ex: [M.face(c, ex, with_mouth=False) + glasses(c), M.face(c, ex, blink=True, with_mouth=False) + glasses(c), M.mouth(ex)] for ex in EXPR}
         c['decal'] = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.95 -2.5 1.9 1.9">{M.outfit_details(c)}</svg>'
         out['chars'][cid] = c
     d = project / 'build' / 'marker3d'; d.mkdir(parents=True, exist_ok=True)

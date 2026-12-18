@@ -121,14 +121,14 @@ def mouth(ex, talk=False):
     extra = f'<path d="M.13,{f(y - .08)} q.04,.02 .04,.05" fill="none" stroke="{INK}" stroke-width=".025" stroke-linecap="round"/>' if ex == 'smirk' else ''
     return f'<path d="{d}" fill="none" stroke="{INK}" stroke-width=".055" stroke-linecap="round"/>' + extra
 
-def face(c, ex, talk=False, blink=False):
+def face(c, ex, talk=False, blink=False, with_mouth=True):
     cy = HC[1]; s = []
     if ex in ('joy', 'neutral', 'smirk', 'afraid', 'smile'):
         for x in (-.3, .3): s.append(f'<ellipse cx="{x}" cy="{f(cy + .13)}" rx=".08" ry=".045" fill="{BLUSH}" opacity=".6"/>')
     for side, x in ((-1, -.19), (1, .19)): s.append(eye(x, cy - .02, ex, side, blink))
     s.append(brows(ex))
     s.append(f'<path d="M.0,{f(cy + .08)} q.06,.035 .0,.08" fill="none" stroke="{INK}" stroke-width=".03" stroke-linecap="round"/>')   # nose
-    s.append(mouth(ex, talk))
+    if with_mouth: s.append(mouth(ex, talk))
     if ex == 'afraid': s.append(f'<path d="M.47,{f(cy - .3)} q.07,.11 0,.15 q-.07,-.04 0,-.15Z" fill="#6cc3f0" stroke="{INK}" stroke-width=".02"/>')
     if ex == 'sad': s.append(f'<path d="M-.21,{f(cy + .14)} q.05,.09 0,.12 q-.05,-.03 0,-.12Z" fill="#6cc3f0" stroke="{INK}" stroke-width=".02"/>')
     return ''.join(s)
@@ -361,5 +361,48 @@ def sheet():
         s.append(T(x, y + 70, ex.upper(), 16, 900, '#6b655b', 'middle', 2))
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{Hh}" viewBox="0 0 {W} {Hh}">{"".join(s)}</svg>'
 
+# ---------------------------------------------------------------- lip sync mouth shapes
+MOOD = {'joy': 'smile', 'smile': 'smile', 'smirk': 'smile', 'sad': 'down', 'angry': 'down', 'worried': 'down', 'afraid': 'down'}
+def viseme_mouth(v, mood='plain'):
+    """One mouth shape for lip sync (Preston Blair visemes), with the corners lifted or dropped to keep the mood."""
+    y = HC[1] + .25; lift = {'smile': -.03, 'down': .02}.get(mood, 0)
+    if v == 'MBP':   # lips pressed together, a little wider than rest
+        return f'<path d="M-.11,{f(y + lift)} Q0,{f(y + .015)} .11,{f(y + lift)}" fill="none" stroke="{INK}" stroke-width=".06" stroke-linecap="round"/><path d="M-.04,{f(y + .05)} q.04,.015 .08,0" fill="none" stroke="{INK}" stroke-width=".022" stroke-linecap="round" opacity=".6"/>'
+    # w: half width, h: depth below the corner line, t: top lip dip, then what shows inside
+    w, h, t, top, bot, tongue = {'A': (.13, .17, .02, .035, 0, .06), 'E': (.15, .09, .01, .03, .025, 0), 'O': (.085, .15, .05, 0, 0, .045),
+                                 'U': (.05, .08, .035, 0, 0, 0), 'FV': (.11, .06, .0, .045, 0, 0), 'L': (.11, .12, .02, .03, 0, -.08),
+                                 'C': (.12, .05, .0, .025, .02, 0), 'talk': (.1, .12, .01, .03, 0, .05)}[v]
+    if v in ('O', 'U'): lift *= .3
+    cid = uid('v'); yc = y + lift
+    d = f'M{f(-w)},{f(yc)} Q0,{f(y - t)} {f(w)},{f(yc)} Q{f(w * .85)},{f(y + h)} 0,{f(y + h)} Q{f(-w * .85)},{f(y + h)} {f(-w)},{f(yc)} Z'
+    if v in ('O', 'U'): d = f'M0,{f(y - t)} C{f(w * 1.35)},{f(y - t)} {f(w * 1.35)},{f(y + h)} 0,{f(y + h)} C{f(-w * 1.35)},{f(y + h)} {f(-w * 1.35)},{f(y - t)} 0,{f(y - t)} Z'
+    inner = ''
+    if top: inner += f'<rect x="-.2" y="{f(y - .1)}" width=".4" height="{f(.1 + top)}" fill="#ffffff"/>'
+    if bot: inner += f'<rect x="-.2" y="{f(y + h - bot)}" width=".4" height=".1" fill="#ffffff"/>'
+    if tongue > 0: inner += f'<ellipse cx="0" cy="{f(y + h)}" rx="{f(w * .6)}" ry="{f(tongue)}" fill="#e8636a"/>'
+    if tongue < 0: inner += f'<ellipse cx="0" cy="{f(y + .02)}" rx="{f(w * .45)}" ry="{f(-tongue * .6)}" fill="#e8636a"/>'
+    if v == 'FV': inner += f'<path d="M-.1,{f(y + .06)} Q0,{f(y + .035)} .1,{f(y + .06)}" fill="none" stroke="#e8636a" stroke-width=".03"/>'
+    return (f'<clipPath id="{cid}"><path d="{d}"/></clipPath><path d="{d}" fill="#3a1418"/>'
+            f'<g clip-path="url(#{cid})">{inner}</g><path d="{d}" fill="none" stroke="{INK}" stroke-width="{DETAIL}" stroke-linejoin="round"/>')
+
+def lipsync_sheet():
+    """Mouth chart: every viseme in every mood, for checking the shapes."""
+    vs = ['rest', 'MBP', 'A', 'E', 'O', 'U', 'FV', 'L', 'C']; moods = [('plain', 'neutral'), ('smile', 'joy'), ('down', 'sad')]
+    c = CAST[0]; W, H = 1600, 640; s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="#f5efe4"/>']
+    s.append(T(40, 58, 'LIP SYNC: MOUTH SHAPES', 34, 900))
+    for j, (mood, ex) in enumerate(moods):
+        s.append(T(40, 165 + j * 190, mood.upper(), 18, 800, '#8a7f6e', ls=2))
+        for i, v in enumerate(vs):
+            x, y = 200 + i * 152, 70 + j * 190
+            m = mouth(ex) if v == 'rest' else viseme_mouth(v, mood)
+            s.append(f'<g transform="translate({x + 70},{y + 95}) scale(150) translate(0,{-HC[1] - .1})">{head_plain(c, ex, m)}</g>')
+            if j == 2: s.append(T(x + 70, 625, v, 20, 900, anchor='middle'))
+    return ''.join(s) + '</svg>'
+
+def head_plain(c, ex, mouth_svg):
+    b = BODY[c['id']]; rx, ry = b['hx'], b['hy']; cy = HC[1]
+    return cel(ellipse_d(0, cy, rx, ry), WHITE, dx=.08, dy=-.05, sh=SKIN_SH, line=LINE * 1.1) + face(c, ex, with_mouth=False) + mouth_svg
+
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True); (OUT / 'marker_sheet.svg').write_text(sheet()); print('wrote marker_sheet.svg')
+    (OUT / 'marker_lipsync.svg').write_text(lipsync_sheet()); print('wrote marker_lipsync.svg')

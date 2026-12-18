@@ -164,3 +164,29 @@ Instead of the `--characters` flag, you can set `"characters": "marker"` in `con
   - `handPos()` reports the hands, so props follow them.
   - `bigFace()` gives head-and-shoulders close-ups.
 - **Preview:** `out/marker3d_preview_30s.mp4` shows the first 30 s of say-no-v2 with the Marker Pop cast.
+
+### Lip sync
+
+Characters' mouths follow the actual voiceover.
+
+```bash
+cd aitrends-2d-studio
+python3 tools/lipsync.py --project projects/<slug>
+```
+This writes `timeline/visemes.json`, which is small and committed. Re-run it whenever the voiceover changes.
+
+- **Mouth shapes:** for each character line in `input/script.json`, the words from `timeline/words.json` are spelled out as mouth shapes (visemes). The shapes are:
+  - **A:** ah and i.
+  - **E:** ee and eh.
+  - **O:** oh.
+  - **U:** oo, w and q.
+  - **MBP:** closed lips.
+  - **FV:** teeth on the lower lip.
+  - **L:** l and th, tongue up.
+  - **C:** other consonants, teeth almost shut.
+  - **rest:** between words.
+- **Timing:** the shapes are spread over each word's time. The mouth leads the sound by 30 ms, and the voice's loudness sets how wide it opens.
+- **Engine:** `engine/lipsync.js` is clocked by the player. `figures.js` gives every character with voiced lines the current shape (`viseme`) and openness (`talk`) in any shot, wide or close-up. Between their lines the mouth stays at rest. Set `lips: false` on a figure to opt out.
+- **Marker Pop:** the mouth is redrawn from the 2D mouth chart (`out/marker_lipsync.png`). Each shape has a plain, smile and down version, so a happy or sad face keeps its mood while talking.
+- **Other modes:** stick figures and humanlike open their mouths with the same openness value.
+- **Preview:** `out/marker3d_lipsync_30s.mp4`.

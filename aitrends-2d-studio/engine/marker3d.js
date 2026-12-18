@@ -42,6 +42,7 @@ function drawSVG(ctx, svg, W, H) {
       if (tf) for (const [, fn, args] of tf.matchAll(/(\w+)\(([^)]*)\)/g)) {
         const a = args.split(/[\s,]+/).map(Number);
         if (fn === 'translate') ctx.translate(a[0], a[1] || 0);
+        if (fn === 'scale') ctx.scale(a[0], a[1] ?? a[0]);
         if (fn === 'rotate') { ctx.translate(a[1] || 0, a[2] || 0); ctx.rotate(a[0] * Math.PI / 180); ctx.translate(-(a[1] || 0), -(a[2] || 0)); }
       }
       if (ch.tagName === 'g') walk(ch);
@@ -178,7 +179,7 @@ function build(id) {
   const hg = sph(48), hp = hg.attributes.position, v = new THREE.Vector3();
   for (let i = 0; i < hp.count; i++) { v.fromBufferAttribute(hp, i); if (v.y < 0 && b.jaw) { const t = -v.y, k = 1 + b.jaw * 0.2 * Math.sin(Math.PI * Math.min(t, 1) * 0.85); v.x *= k; v.z *= 1 + (k - 1) * 0.4; v.y *= 1 - b.jaw * 0.04; } hp.setXYZ(i, v.x, v.y, v.z); }
   hg.scale(b.hx, b.hy, b.hx * 0.95); hg.computeVertexNormals();
-  R.faceTex = svgTexture(c.faces.neutral[0]); R.faceKey = 'neutral|0';
+  R.faceTex = svgTexture(faceSVG(c, 'neutral', 0, null)); R.faceKey = '';
   head.add(M(hg, cel('#ffffff', { sh: A.skinShade, dec: R.faceTex, box: [-1.25 * b.hx, -1.25 * b.hy, 2.5 * b.hx, 2.5 * b.hy], cut: -0.2 }), 1.1));
   for (const s of [-1, 1]) head.add(at(blob(0.06, 0.1, 0.075, skin), s * (b.hx * (1 + b.jaw * 0.03) - 0.01), -0.02, -0.02));
   hair(head, c, b);
@@ -213,11 +214,24 @@ if (A) for (const id of Object.keys(A.chars)) { try { build(id); } catch (e) { c
 // ---------------------------------------------------------------- expressions
 const XMAP = { happy: 'joy', awe: 'surprised', shocked: 'surprised', scared: 'afraid', nervous: 'worried', uneasy: 'worried', sweaty: 'worried', confused: 'worried',
   determined: 'angry', down: 'sad', cry: 'sad', weep: 'sad', thinking: 'neutral', sleepy: 'neutral' };
+// a face = eyes layer (open or shut) + a mouth: the expression's resting mouth, or a lip-sync shape scaled by how open it is
+function faceSVG(c, ex, blink, vis, open = 1) {
+  const L = c.faces[ex]; let mouth = L[2];
+  if (vis && vis !== 'rest') {
+    const y = -2.5, s = vis === 'MBP' ? 1 : 0.7 + 0.45 * open;
+    mouth = `<g transform="translate(0 ${y}) scale(1 ${s.toFixed(2)}) translate(0 ${-y})">${A.visemes[A.mood[ex] || 'plain'][vis]}</g>`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${c.vb}">${L[blink ? 1 : 0]}${mouth}</svg>`;
+}
 function face(R, o) {
   const ex0 = XMAP[o.expr] || o.expr, ex = R.c.faces[ex0] ? ex0 : 'neutral';
-  const v = (o.blink || ['cry', 'weep', 'sleepy'].includes(o.expr)) ? 2 : (o.talk || 0) > 0.3 ? 1 : 0, key = ex + '|' + v;
+  const blink = !!(o.blink || ['cry', 'weep', 'sleepy'].includes(o.expr));
+  // lip sync gives o.viseme; without it, a shot's talk value alternates two open shapes
+  let vis = o.viseme || null, open = o.talk || 0;
+  if (!vis && open > 0.3) vis = open > 0.7 ? 'talk' : 'E';
+  const q = Math.round(open * 3), key = ex + '|' + blink + '|' + vis + '|' + q;
   if (key === R.faceKey) return;
-  drawSVG(R.faceTex.userData.cv.getContext('2d'), R.c.faces[ex][v], 512, 512); R.faceTex.needsUpdate = true; R.faceKey = key;
+  drawSVG(R.faceTex.userData.cv.getContext('2d'), faceSVG(R.c, ex, blink, vis, q / 3), 512, 512); R.faceTex.needsUpdate = true; R.faceKey = key;
 }
 
 // ---------------------------------------------------------------- posing from a stick pose
