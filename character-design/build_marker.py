@@ -61,15 +61,17 @@ def stroke_limb(pts, col, w, cap=True):
             f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{f(w)}" stroke-linecap="{lc}"/>')
 
 # ---------------------------------------------------------------- face
-def eye(x, y, ex, side):
+def eye(x, y, ex, side, blink=False):
     s = []
+    if blink and ex != 'joy':   # closed: a soft downward lid line
+        return f'<path d="M{f(x - .09)},{f(y + .01)} Q{f(x)},{f(y + .07)} {f(x + .09)},{f(y + .01)}" fill="none" stroke="{INK}" stroke-width=".05" stroke-linecap="round"/>'
     if ex == 'joy':
         return f'<path d="M{f(x - .1)},{f(y + .03)} Q{f(x)},{f(y - .13)} {f(x + .1)},{f(y + .03)}" fill="none" stroke="{INK}" stroke-width=".06" stroke-linecap="round"/>'
     if ex in ('afraid', 'surprised'):     # wide whites, tiny pupils
         s.append(f'<ellipse cx="{f(x)}" cy="{f(y)}" rx=".12" ry=".15" fill="{WHITE}" stroke="{INK}" stroke-width="{DETAIL}"/>')
         s.append(f'<circle cx="{f(x + .01)}" cy="{f(y + .01)}" r=".045" fill="{INK}"/><circle cx="{f(x + .025)}" cy="{f(y - .01)}" r=".014" fill="#fff"/>')
         return ''.join(s)
-    dy = .03 if ex == 'sad' else 0
+    dy = .03 if ex in ('sad', 'worried') else 0
     s.append(f'<ellipse cx="{f(x)}" cy="{f(y + dy)}" rx=".075" ry=".1" fill="{INK}"/>')
     s.append(f'<circle cx="{f(x + .025)}" cy="{f(y - .035 + dy)}" r=".026" fill="#fff"/><circle cx="{f(x - .022)}" cy="{f(y + .04 + dy)}" r=".011" fill="#fff"/>')
     inner = x - side * .11; outer = x + side * .11
@@ -85,7 +87,7 @@ def eye(x, y, ex, side):
 
 def brows(ex):
     y = HC[1] - .22
-    table = {'neutral': (0, 0), 'joy': (-.06, -.04), 'afraid': (-.1, .01), 'sad': (-.07, .02), 'angry': (.08, -.05), 'surprised': (-.11, -.09)}
+    table = {'smile': (-.03, -.02), 'worried': (-.09, .02), 'neutral': (0, 0), 'joy': (-.06, -.04), 'afraid': (-.1, .01), 'sad': (-.07, .02), 'angry': (.08, -.05), 'surprised': (-.11, -.09)}
     out = []
     for side in (-1, 1):
         di, do = ((-.1, -.07) if side > 0 else (.03, .03)) if ex == 'smirk' else table[ex]
@@ -94,8 +96,15 @@ def brows(ex):
         out.append(f'<path d="M{f(xi)},{f(y + di - .025)} Q{f((xi + xo) / 2)},{f(y + (di + do) / 2 - .06)} {f(xo)},{f(y + do)} Q{f((xi + xo) / 2)},{f(y + (di + do) / 2 - .01)} {f(xi)},{f(y + di + .025)} Z" fill="{INK}" stroke="{INK}" stroke-width=".018" stroke-linejoin="round"/>')
     return ''.join(out)
 
-def mouth(ex):
+def mouth(ex, talk=False):
     y = HC[1] + .25
+    if talk and ex not in ('joy', 'afraid', 'surprised'):   # mid-word: an open mouth that keeps the expression's width
+        wd = {'angry': .12, 'sad': .08, 'worried': .08, 'smirk': .1, 'smile': .12}.get(ex, .1)
+        cid = uid('m'); top = -.02 if ex in ('smile', 'smirk') else .01
+        d = f'M{f(-wd)},{f(y)} Q0,{f(y + top)} {f(wd)},{f(y)} Q{f(wd * .8)},{f(y + .13)} 0,{f(y + .13)} Q{f(-wd * .8)},{f(y + .13)} {f(-wd)},{f(y)} Z'
+        return (f'<clipPath id="{cid}"><path d="{d}"/></clipPath><path d="{d}" fill="#3a1418"/>'
+                f'<g clip-path="url(#{cid})"><ellipse cx="0" cy="{f(y + .13)}" rx="{f(wd * .6)}" ry=".05" fill="#e8636a"/></g>'
+                f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="{DETAIL}" stroke-linejoin="round"/>')
     if ex == 'joy':
         cid = uid('m')
         d = f'M-.17,{f(y - .04)} Q0,{f(y - .01)} .17,{f(y - .04)} Q.13,{f(y + .16)} 0,{f(y + .16)} Q-.13,{f(y + .16)} -.17,{f(y - .04)} Z'
@@ -107,18 +116,19 @@ def mouth(ex):
     if ex == 'surprised':
         return f'<ellipse cx="0" cy="{f(y + .02)}" rx=".065" ry=".08" fill="#3a1418" stroke="{INK}" stroke-width="{DETAIL}"/>'
     d = {'neutral': f'M-.09,{f(y)} Q0,{f(y + .025)} .09,{f(y)}', 'sad': f'M-.11,{f(y + .05)} Q0,{f(y - .04)} .11,{f(y + .05)}',
-         'angry': f'M-.13,{f(y + .05)} Q0,{f(y - .06)} .13,{f(y + .05)}', 'smirk': f'M-.1,{f(y + .02)} Q.06,{f(y + .05)} .16,{f(y - .06)}'}[ex]
+         'angry': f'M-.13,{f(y + .05)} Q0,{f(y - .06)} .13,{f(y + .05)}', 'smile': f'M-.12,{f(y - .02)} Q0,{f(y + .08)} .12,{f(y - .02)}',
+         'worried': f'M-.1,{f(y + .03)} Q-.05,{f(y - .01)} 0,{f(y + .02)} Q.05,{f(y + .05)} .1,{f(y + .01)}', 'smirk': f'M-.1,{f(y + .02)} Q.06,{f(y + .05)} .16,{f(y - .06)}'}[ex]
     extra = f'<path d="M.13,{f(y - .08)} q.04,.02 .04,.05" fill="none" stroke="{INK}" stroke-width=".025" stroke-linecap="round"/>' if ex == 'smirk' else ''
     return f'<path d="{d}" fill="none" stroke="{INK}" stroke-width=".055" stroke-linecap="round"/>' + extra
 
-def face(c, ex):
+def face(c, ex, talk=False, blink=False):
     cy = HC[1]; s = []
-    if ex in ('joy', 'neutral', 'smirk', 'afraid'):
+    if ex in ('joy', 'neutral', 'smirk', 'afraid', 'smile'):
         for x in (-.3, .3): s.append(f'<ellipse cx="{x}" cy="{f(cy + .13)}" rx=".08" ry=".045" fill="{BLUSH}" opacity=".6"/>')
-    for side, x in ((-1, -.19), (1, .19)): s.append(eye(x, cy - .02, ex, side))
+    for side, x in ((-1, -.19), (1, .19)): s.append(eye(x, cy - .02, ex, side, blink))
     s.append(brows(ex))
     s.append(f'<path d="M.0,{f(cy + .08)} q.06,.035 .0,.08" fill="none" stroke="{INK}" stroke-width=".03" stroke-linecap="round"/>')   # nose
-    s.append(mouth(ex))
+    s.append(mouth(ex, talk))
     if ex == 'afraid': s.append(f'<path d="M.47,{f(cy - .3)} q.07,.11 0,.15 q-.07,-.04 0,-.15Z" fill="#6cc3f0" stroke="{INK}" stroke-width=".02"/>')
     if ex == 'sad': s.append(f'<path d="M-.21,{f(cy + .14)} q.05,.09 0,.12 q-.05,-.03 0,-.12Z" fill="#6cc3f0" stroke="{INK}" stroke-width=".02"/>')
     return ''.join(s)
@@ -268,6 +278,15 @@ def outfit_details(c):
     if c['outfit'] == 'dress':
         s.append(f'<path d="M{f(-ww - .02)},-1.56 h{f(2 * ww + .04)} v.08 h{f(-2 * ww - .04)} Z" fill="{a}" stroke="{INK}" stroke-width="{DETAIL}"/>')
         s.append(f'<path d="M-.2,-1.4 L-.3,-.7 M.12,-1.4 L.18,-.7" stroke="{shade(t, .8)}" stroke-width=".03"/>')   # skirt folds
+    if c['outfit'] == 'labcoat':   # white coat: lapels, buttons, breast pocket
+        s.append(f'<path d="M-.15,-2.23 L-.02,-1.62 L-.28,-1.98 Z M.15,-2.23 L.02,-1.62 L.28,-1.98 Z" fill="#e2dde8" stroke="{INK}" stroke-width="{DETAIL}" stroke-linejoin="round"/>')
+        s.append(f'<path d="M0,-1.62 L0,-1.0" stroke="{INK}" stroke-width="{DETAIL}"/>')
+        for y in (-1.5, -1.3, -1.1): s.append(f'<circle cx=".06" cy="{y}" r=".022" fill="{INK}"/>')
+        s.append(f'<path d="M.17,-1.9 h.15 v.12 h-.15 Z" fill="none" stroke="{INK}" stroke-width=".025"/>')
+    if c['outfit'] == 'trench':   # coat: lapels, belt, double buttons
+        s.append(f'<path d="M-.15,-2.23 L-.03,-1.7 L-.3,-1.98 Z M.15,-2.23 L.03,-1.7 L.3,-1.98 Z" fill="{shade(t, .82)}" stroke="{INK}" stroke-width="{DETAIL}" stroke-linejoin="round"/>')
+        s.append(f'<path d="M{f(-ww - .02)},-1.3 h{f(2 * ww + .04)} v.09 h{f(-2 * ww - .04)} Z" fill="{shade(t, .7)}" stroke="{INK}" stroke-width="{DETAIL}"/>')
+        for y in (-1.6, -1.45): s.append(f'<circle cx="-.09" cy="{y}" r=".025" fill="{INK}"/><circle cx=".09" cy="{y}" r=".025" fill="{INK}"/>')
     return ''.join(s)
 
 def body(c, pose):

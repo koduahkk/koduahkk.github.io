@@ -133,3 +133,34 @@ PW_CHROMIUM=/opt/pw-browsers/chromium node marker3d/turntable.mjs
 Writes `out/marker3d_turntable.mp4`.
 
 Use `buildCharacter(castEntry, { assets, ex, pose })` from `marker3d/marker3d.js` to get a Three.js group, ready to drop into a scene.
+
+### Marker Pop in the video engine
+
+Any project can be rendered with the Marker Pop cast. The shots don't change: the same stick poses drive the 3D rig.
+
+```bash
+cd aitrends-2d-studio
+python3 tools/build_marker3d.py --project projects/<slug>
+```
+This writes `build/marker3d/assets.json`. Re-run it after changing `cast.js` or `build_marker.py`.
+
+```bash
+node render.mjs --project projects/<slug> --characters marker
+```
+Instead of the `--characters` flag, you can set `"characters": "marker"` in `config.json`. The aliases `markerpop` and `marker3d` also work.
+
+- **Cast mapping:**
+  - The designed cast keeps its builds: you, riley, dave, dana, and boss (as Greg).
+  - Everyone else gets their colour, top (tshirt, dress, hoodie, suit, tracksuit, labcoat, trench), head (curly, ponytail, bun, cap, beanie, fedora, spiky, short hair) and glasses or sunglasses from `cast.js`, plus a body preset.
+  - Older characters get grey hair.
+  - `marker: { ... }` in a cast entry overrides any field.
+- **Faces:**
+  - Nine expressions (neutral, joy, smile, sad, angry, afraid, surprised, worried, smirk), plus the engine's aliases.
+  - Each has a talking frame and a blink frame, redrawn from the SVG every frame they change.
+- **Rig:** `engine/marker3d.js`.
+  - Each limb is a fixed-length segment aimed along the stick pose.
+  - Reaching arms swing into the screen plane and stay below the big head.
+  - The feet are planted on the floor.
+  - `handPos()` reports the hands, so props follow them.
+  - `bigFace()` gives head-and-shoulders close-ups.
+- **Preview:** `out/marker3d_preview_30s.mp4` shows the first 30 s of say-no-v2 with the Marker Pop cast.
