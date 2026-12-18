@@ -356,6 +356,7 @@ def new_obj(name, bm_):
     for p in m.polygons: p.use_smooth = True
     head_obj_list.append(o); return o
 def mh(v): return tob(v)
+EDGE_ = 1.0
 def scalp_shell(name, out_, top_only=False, sub=1, rough_noise=0.0, extra=None, taper=.55):
     """Copy the scalp faces of the head and push them out by out_ decimetres, tapering to nothing at the hairline."""
     sv = scalp(V, W_HEAD)
@@ -370,7 +371,7 @@ def scalp_shell(name, out_, top_only=False, sub=1, rough_noise=0.0, extra=None, 
         for v in f:
             if v not in vm:
                 k = np.clip(depth[v] / taper, 0, 1); k = k * k * (3 - 2 * k)
-                vm[v] = bm_.verts.new(mh(V[v] + VN[v] * (out_ * (.12 + .88 * k) + .015)))
+                vm[v] = bm_.verts.new(mh(V[v] + VN[v] * (out_ * (.12 * EDGE_ + (1 - .12 * EDGE_) * k) + .015 * EDGE_ + .004)))
         try: bm_.faces.new([vm[v] for v in f])
         except ValueError: pass
     bm_.normal_update()
@@ -386,10 +387,25 @@ def scalp_shell(name, out_, top_only=False, sub=1, rough_noise=0.0, extra=None, 
 
 hair_objs = []
 curl = SP.get('curl', .0)
-if HS == 'curly': hair_objs.append(scalp_shell('hair', .2, sub=2, rough_noise=.0035, taper=.7))
-elif HS in ('short', 'part'): hair_objs.append(scalp_shell('hair', .07, sub=1))
-elif HS in ('long', 'bun'): hair_objs.append(scalp_shell('hair', .09, sub=1))
-if HS == 'long':
+if HS == 'curly':
+    hair_objs.append(scalp_shell('hair', .12, sub=2, rough_noise=.002, taper=.7))
+    # coil clumps over the shell: a bumpy, matte silhouette instead of a smooth cap
+    rng_ = np.random.default_rng(SEED + 51); sv_ = scalp(V, W_HEAD)
+    cand = np.array([v for v in body_v if sv_[v]])
+    edge_ = V[np.array(sorted(set(body_v.tolist()) - set(np.where(sv_)[0].tolist())))]; edge_ = edge_[np.linalg.norm(edge_ - HEADC, axis=1) < 2.2]
+    bm_ = bmesh.new()
+    front_ = cand[(V[cand, 1] > EYEY + .4 * (TOPY - EYEY)) & (V[cand, 2] > HEADC[2] - .1)]
+    for v in np.concatenate([rng_.choice(cand, 3200, replace=True), rng_.choice(front_, 900, replace=True)]):
+        k = np.clip(np.min(np.linalg.norm(edge_ - V[v], axis=1)) / .7, 0, 1); k = k * k * (3 - 2 * k)
+        r = (.03 + .03 * rng_.random()) * (.4 + .6 * k)
+        jit = (rng_.random(3) - .5) * .12; c = V[v] + jit - VN[v] * np.dot(jit, VN[v]) + VN[v] * (.12 * (.12 + .88 * k) + r * (.25 + rng_.random() * .5))
+        g = bmesh.ops.create_icosphere(bm_, subdivisions=1, radius=r * .1)
+        sc_ = 1 + (rng_.random(3) - .5) * .5
+        for vv in g['verts']: vv.co = Vector((vv.co.x * sc_[0], vv.co.y * sc_[1], vv.co.z * sc_[2])) + mh(c)
+    hair_objs.append(new_obj('coils', bm_))
+elif HS in ('short', 'part'): EDGE_ = 0.0; hair_objs.append(scalp_shell('hair', .07, sub=1, taper=.7)); EDGE_ = 1.0
+elif HS in ('long', 'bun'): EDGE_ = 0.0; hair_objs.append(scalp_shell('hair', .08, sub=1, taper=.8)); EDGE_ = 1.0
+if HS == 'long' and SP.get('curtain'):
     # hang a curtain of hair from behind the ears down past the shoulders
     bm_ = bmesh.new(); L = SP.get('hairLen', 2.6); rows, cols_ = 10, 24; grid = []
     cz = HEADC[2] - .15; cyy = EYEY + .25; rx = abs(EYE_L[0]) + .55; rz = 1.15
@@ -410,6 +426,83 @@ if HS == 'bun':
     c = mh(np.array([0, TOPY - .1, HEADC[2] - .75]));
     for v in bm_.verts: v.co += c
     hair_objs.append(new_obj('bun', bm_))
+# ---------- strand cards: ribbons grown from the scalp along a flow field, textured with alpha-cut strands
+from mathutils.kdtree import KDTree
+def strand_cards(style):
+    rng = np.random.default_rng(SEED + 31)
+    near = body_v[(V[body_v, 1] > SH[1][1] - 1.8)]
+    kd = KDTree(len(near))
+    for k_, v in enumerate(near): kd.insert(Vector(V[v]), k_)
+    kd.balance()
+    def push(p, clear):
+        co, k_, d = kd.find(Vector(p)); q = np.array(co); n = VN[near[k_]]
+        h = np.dot(p - q, n)
+        return p + n * (clear - h) if h < clear else p, n
+    sv = scalp(V, W_HEAD)
+    fs = [FACES[i] for i in body_faces if sv[FACES[i]].sum() >= len(FACES[i])]
+    tris = [(f[0], f[j], f[j + 1]) for f in fs for j in range(1, len(f) - 1)]
+    A_ = np.array([np.linalg.norm(np.cross(V[b] - V[a], V[c] - V[a])) for a, b, c in tris]); A_ /= A_.sum()
+    P = dict(short=(700, .32, .13, .02, .06, 0.), part=(800, .5, .15, .03, .08, .3), long=(1500, SP.get('hairLen', 2.6) + 1.4, .16, .04, .12, 1.4),
+             bun=(700, 2.2, .18, .03, .08, 0.))[style]
+    n_, L, wid, c0, c1, grav = P
+    crown = np.array([0, TOPY - .25, HEADC[2] - .45]); partx = .35 * np.sign(EYE_L[0]); bunp = np.array([0, TOPY - .1, HEADC[2] - .75])
+    bm_ = bmesh.new(); uvl_ = bm_.loops.layers.uv.new('UVMap')
+    for ti in rng.choice(len(tris), n_, p=A_):
+        a, b, c = tris[ti]; r1, r2 = rng.random(2)
+        if r1 + r2 > 1: r1, r2 = 1 - r1, 1 - r2
+        p = V[a] + (V[b] - V[a]) * r1 + (V[c] - V[a]) * r2
+        clear = c0 + (c1 - c0) * rng.random(); Ls = L * (.75 + .35 * rng.random()); steps = 9; st = Ls / steps
+        p, n = push(p, clear * .4)
+        if style == 'short': d = p - crown; d[1] -= .4
+        elif style == 'part': d = np.array([np.sign(p[0] - partx) or 1., -.25, 0]); d[2] -= .35 * (p[2] > HEADC[2] + .3)
+        elif style == 'long': fr_ = max(p[2] - HEADC[2], 0); d = np.array([np.sign(p[0]) * (.6 + 1.2 * fr_), .1 + .3 * fr_, -1.0 - 1.5 * fr_])
+        else: d = bunp - p
+        pts = []; nrm = []
+        for s_ in range(steps + 1):
+            d = d - n * np.dot(d, n)
+            if style in ('long', 'part'): d = d / (np.linalg.norm(d) + 1e-9) + np.array([0, -grav * (s_ / steps) ** 1.6, 0])
+            if style in ('short', 'part') and (p[2] < HEADC[2] - .2 or p[1] < EYEY + .35):
+                d = d / (np.linalg.norm(d) + 1e-9) * .3 + np.array([0, -1, 0]); d = d - n * np.dot(d, n); d /= np.linalg.norm(d) + 1e-9   # back and sides lie down
+            if style == 'long':
+                if p[2] > HEADC[2] - .3 and p[1] > EYEY - .2:   # over the head: combed back toward the nape
+                    d = np.array([np.sign(p[0]) * .35, -.45, -1.0]); d = d - n * np.dot(d, n); d /= np.linalg.norm(d) + 1e-9
+                elif p[1] < EYEY: d = d / (np.linalg.norm(d) + 1e-9) * .4 + np.array([0, -1, -.3])   # below the ears: fall, a little behind the shoulders
+            d = d / (np.linalg.norm(d) + 1e-9)
+            pts.append(p.copy()); nrm.append(n)
+            if style == 'bun' and np.linalg.norm(bunp - p) < .5: break
+            p, n = push(p + d * st, clear * (1 + (.15 if style == 'long' else .4) * s_ / steps))
+        if len(pts) < 3: continue
+        if any(q[1] > EYEY and kd.find(Vector(q))[2] > c1 * 1.8 + .05 for q in pts): continue   # lifted off the scalp: drop it
+        u0 = rng.integers(0, 4) / 4; w = wid * (.7 + .6 * rng.random()); vs_ = []; prev_side = np.array([1., 0, 0])
+        for j, (q, nn) in enumerate(zip(pts, nrm)):
+            t = pts[min(j + 1, len(pts) - 1)] - pts[max(j - 1, 0)]; t = t / (np.linalg.norm(t) + 1e-9); side = np.cross(t, nn)
+            if np.linalg.norm(side) < .5: side = prev_side   # strand running along the normal: keep the card lying flat
+            side = side / (np.linalg.norm(side) + 1e-9); prev_side = side
+            ww = w * (1 - .35 * j / len(pts))
+            vs_.append((bm_.verts.new(mh(q - side * ww / 2)), bm_.verts.new(mh(q + side * ww / 2)), j / (len(pts) - 1)))
+        for j in range(len(vs_) - 1):
+            f = bm_.faces.new((vs_[j][0], vs_[j][1], vs_[j + 1][1], vs_[j + 1][0]))
+            for l, (uu, vv) in zip(f.loops, ((u0, vs_[j][2]), (u0 + .25, vs_[j][2]), (u0 + .25, vs_[j + 1][2]), (u0, vs_[j + 1][2]))): l[uvl_].uv = (uu, vv)
+    o = new_obj('hcards', bm_); return o
+def strand_tex():
+    W_, H_ = 512, 1024; r_ = np.random.default_rng(SEED + 41); rgba = np.zeros((H_, W_, 4))
+    base = srgb(SP['hair']); hi = np.minimum(base * 1.5 + .05, 1)
+    rgba[..., :3] = base * (.6 + .35 * r_.random(W_))[None, :, None]   # streaky even where the card is solid
+    yy = np.arange(H_)[:, None] / H_      # 0 = top of the image = card tip (v flipped)
+    for _ in range(1100):
+        x = r_.random() * W_; xc = (x % (W_ / 4)) / (W_ / 4)
+        if r_.random() < (2 * abs(xc - .5)) ** 1.5: continue      # fewer strands toward each card's edges
+        wd = 1.2 + r_.random() * 2.2; ln = .55 + .45 * r_.random(); sh = .2 + .8 * r_.random()
+        xs = np.arange(W_)[None, :]; wav = x + np.sin(yy * 9 + r_.random() * 6) * 2.5
+        prof = np.clip(1 - np.abs(xs - wav) / wd, 0, 1)
+        tip = np.clip((yy - (1 - ln)) / .12, 0, 1)            # strand ends at random length
+        a = prof * tip
+        col = base * (1 - sh * .6) + hi * sh * .6
+        rgba[..., :3] = rgba[..., :3] * (1 - a[..., None]) + col * a[..., None]
+        rgba[..., 3] = np.maximum(rgba[..., 3], a)
+    im = bpy.data.images.new(f"{SP['id']}_strands", W_, H_, alpha=True); px = rgba[::-1].astype(np.float32)
+    px[..., :3] = np.clip(px[..., :3], 0, 1); im.pixels.foreach_set(px.ravel()); im.pack(); im.alpha_mode = 'STRAIGHT'; return im
+cards = strand_cards(HS) if HS in ('short', 'part', 'long', 'bun') else None
 hat = None; hatc = SP.get('hatColor')
 if HS == 'cap':
     hat = scalp_shell('hat', .12, top_only=True, sub=1)
@@ -542,6 +635,11 @@ _tb = M['teeth'].node_tree.nodes['Principled BSDF']; _tb.inputs['Emission Color'
 for k in MATS: me.materials.append(M[k])
 hm = pmat('hair', None, .8 if HS == 'curly' else .5, img=hair_tex(), double=True)
 for o in hair_objs: hair_uv(o); o.data.materials.append(hm)
+if cards is not None:
+    cm = pmat('strands', None, .62, img=strand_tex(), double=True); nt = cm.node_tree; tn = [n for n in nt.nodes if n.type == 'TEX_IMAGE'][0]
+    gt = nt.nodes.new('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = .5
+    nt.links.new(tn.outputs['Alpha'], gt.inputs[0]); nt.links.new(gt.outputs[0], nt.nodes['Principled BSDF'].inputs['Alpha'])
+    cards.data.materials.append(cm)
 em = pmat('eyeball', img=eye_img, rough=.06)
 for o in eyes: o.data.materials.append(em)
 shm = pmat('shoe', SP.get('shoe', '#f1f1ee'), .55)
