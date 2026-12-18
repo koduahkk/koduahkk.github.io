@@ -386,6 +386,7 @@ def scalp_shell(name, out_, top_only=False, sub=1, rough_noise=0.0, extra=None, 
     return new_obj(name, bm_)
 
 hair_objs = []
+BUNC = np.array([0, TOPY - .3, HEADC[2] - .85])   # bun sits on the back of the crown
 curl = SP.get('curl', .0)
 if HS == 'curly':
     hair_objs.append(scalp_shell('hair', .12, sub=2, rough_noise=.002, taper=.7))
@@ -422,9 +423,9 @@ if HS == 'long' and SP.get('curtain'):
         for i in range(cols_): bm_.faces.new((grid[j][i], grid[j][i + 1], grid[j + 1][i + 1], grid[j + 1][i]))
     hair_objs.append(new_obj('hairlong', bm_))
 if HS == 'bun':
-    bm_ = bmesh.new(); bmesh.ops.create_uvsphere(bm_, u_segments=16, v_segments=10, radius=.075)
-    c = mh(np.array([0, TOPY - .1, HEADC[2] - .75]));
-    for v in bm_.verts: v.co += c
+    bm_ = bmesh.new(); bmesh.ops.create_uvsphere(bm_, u_segments=16, v_segments=10, radius=.059)
+    c = mh(BUNC)
+    for v in bm_.verts: v.co = Vector((v.co.x, v.co.y, v.co.z * .85)) + c
     hair_objs.append(new_obj('bun', bm_))
 # ---------- strand cards: ribbons grown from the scalp along a flow field, textured with alpha-cut strands
 from mathutils.kdtree import KDTree
@@ -445,7 +446,7 @@ def strand_cards(style):
     P = dict(short=(700, .32, .13, .02, .06, 0.), part=(800, .5, .15, .03, .08, .3), long=(1500, SP.get('hairLen', 2.6) + 1.4, .16, .04, .12, 1.4),
              bun=(700, 2.2, .18, .03, .08, 0.))[style]
     n_, L, wid, c0, c1, grav = P
-    crown = np.array([0, TOPY - .25, HEADC[2] - .45]); partx = .35 * np.sign(EYE_L[0]); bunp = np.array([0, TOPY - .1, HEADC[2] - .75])
+    crown = np.array([0, TOPY - .25, HEADC[2] - .45]); partx = .35 * np.sign(EYE_L[0]); bunp = BUNC
     bm_ = bmesh.new(); uvl_ = bm_.loops.layers.uv.new('UVMap')
     for ti in rng.choice(len(tris), n_, p=A_):
         a, b, c = tris[ti]; r1, r2 = rng.random(2)
@@ -503,6 +504,24 @@ def strand_tex():
     im = bpy.data.images.new(f"{SP['id']}_strands", W_, H_, alpha=True); px = rgba[::-1].astype(np.float32)
     px[..., :3] = np.clip(px[..., :3], 0, 1); im.pixels.foreach_set(px.ravel()); im.pack(); im.alpha_mode = 'STRAIGHT'; return im
 cards = strand_cards(HS) if HS in ('short', 'part', 'long', 'bun') else None
+bun_cards = None
+if HS == 'bun':
+    # wrap the bun in strand cards: arcs around its centre at random tilts, so it reads as twisted hair
+    rng_ = np.random.default_rng(SEED + 61); bc = BUNC.copy(); R = .6; SQ = np.array([1, .9, 1]); main = (bc - HEADC) / np.linalg.norm(bc - HEADC)
+    bm_ = bmesh.new(); uvl_ = bm_.loops.layers.uv.new('UVMap')
+    for _ in range(220):
+        ax = main + rng_.normal(size=3) * .25; ax /= np.linalg.norm(ax); e1 = np.cross(ax, [0.3, 1, .2]); e1 /= np.linalg.norm(e1); e2 = np.cross(ax, e1)
+        t0 = rng_.random() * 2 * math.pi; span = math.pi * (.7 + .8 * rng_.random()); rr = R * (1.01 + .08 * rng_.random()); w = .12 + .08 * rng_.random()
+        sh_ = (rng_.random() - .5) * 1.4 * R      # offset along the axis: rings spread over the whole bun
+        u0 = rng_.integers(0, 4) / 4; n_ = 10; rows = []
+        for j in range(n_ + 1):
+            t = t0 + span * j / n_; d = math.cos(t) * e1 + math.sin(t) * e2; rq = math.sqrt(max(rr * rr - sh_ * sh_, .01))
+            ww = w * (1 - .4 * abs(2 * j / n_ - 1))
+            a_ = bm_.verts.new(mh(bc + SQ * (d * rq + ax * (sh_ - ww / 2)))); b_ = bm_.verts.new(mh(bc + SQ * (d * rq + ax * (sh_ + ww / 2)))); rows.append((a_, b_, j / n_))
+        for j in range(n_):
+            f = bm_.faces.new((rows[j][0], rows[j][1], rows[j + 1][1], rows[j + 1][0]))
+            for l, (uu, vv) in zip(f.loops, ((u0, rows[j][2]), (u0 + .25, rows[j][2]), (u0 + .25, rows[j + 1][2]), (u0, rows[j + 1][2]))): l[uvl_].uv = (uu, .15 + .7 * vv)
+    bun_cards = new_obj('buncards', bm_)
 hat = None; hatc = SP.get('hatColor')
 if HS == 'cap':
     hat = scalp_shell('hat', .12, top_only=True, sub=1)
@@ -640,6 +659,7 @@ if cards is not None:
     gt = nt.nodes.new('ShaderNodeMath'); gt.operation = 'GREATER_THAN'; gt.inputs[1].default_value = .5
     nt.links.new(tn.outputs['Alpha'], gt.inputs[0]); nt.links.new(gt.outputs[0], nt.nodes['Principled BSDF'].inputs['Alpha'])
     cards.data.materials.append(cm)
+    if bun_cards is not None: bun_cards.data.materials.append(cm)
 em = pmat('eyeball', img=eye_img, rough=.06)
 for o in eyes: o.data.materials.append(em)
 shm = pmat('shoe', SP.get('shoe', '#f1f1ee'), .55)
