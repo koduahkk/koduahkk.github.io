@@ -14,3 +14,6 @@ const kind = (o) => { const m = mode(), id = o?.outfit?._id; if (m === '3d' && H
 export const drawFigure = (g, o) => { const k = kind(o); return k === '3d' ? H3.drawHuman3D(g, o) : k === '2d' ? H.drawHuman(g, o) : R.drawFigure(g, o); };
 export const headPos = (o) => { const k = kind(o); return k === '3d' ? H3.headPos3D(o) : k === '2d' ? H.headPosHuman(o) : R.headPos(o); };
 export const bigFace = (g, cx, cy, r, o = {}) => { const k = kind(o); return k === '3d' ? H3.drawPortrait3D(g, cx, cy, r, o) : k === '2d' ? H.drawPortrait(g, cx, cy, r, o) : R.bigFace(g, cx, cy, r, o); };
+
+// where a figure's hand was last drawn (3D figures only; undefined otherwise). which: 'F' near hand, 'B' far hand
+export const handPos = (id, which = 'F') => H3.handPos3D?.(id, which);

@@ -2,7 +2,7 @@
 // from its params (kind: wide | face | phone | card | number | title | photo | mirror | end). A hand-written module that
 // registers the same id first wins (files load alphabetically; this one starts with zz).
 import { E, V, S, rng, radGrad, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
-import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos, EXPR, useCast } from '/engine/figures.js';
+import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos, handPos, EXPR, useCast } from '/engine/figures.js';
 // softer looks: the engine's worried brows read as angry on these faces
 Object.assign(EXPR, {
   uneasy: { eyes: 'dot', brows: null, mouth: 'wavy' },
@@ -197,7 +197,11 @@ function wide(g, t, info) {
     for (const a of cast) if (a.pose === 'sit') bench(g, E.W * a.x, GY, 1.75 * (a.scale || 1));
     const heads = cast.map(a => figure(g, a, info, t, GY, M, set));
     for (const p of props) if (p.kind === 'dinner_table' && p.layer === 'front') dinnerTable(g, E.W * p.x, GY + 6, M);
-    for (const p of props) if (['keys', 'napkin', 'papers', 'broom'].includes(p.kind)) prop2(g, { ...p, front: true }, E.W * p.x, GY, t);
+    for (const p of props) if (['keys', 'napkin', 'papers', 'broom'].includes(p.kind)) {
+      const q = { ...p, front: true }, hp = propAnchor(p, cast, t);
+      if (hp) { q.hx = hp[0]; q.hy = hp[1]; }
+      prop2(g, q, q.hx ?? E.W * p.x, GY, t);
+    }
     for (const h of heads) { hateTag(g, h.hx, h.hy - h.hr * 2.6, h.a, t, 66); mark(g, h.a.mark, h.hx + h.hr * 1.8 * (h.a.facing ?? 1), h.hy - h.hr * 1.4, t, 1); }
     const bs = info.bubbles || [];
     for (const b of bs) { if (bs.some(o => o !== b && o.at > b.at && t >= o.at - 0.05)) continue; const h = heads.find(h => h.a.who === b.who); if (h) speech(g, b, t, h.hx, h.hy - h.hr * 4.2, 46, h.hx < E.W / 2 ? 1 : -1); }
@@ -550,16 +554,34 @@ function printer(g, x, GY, t, broken) {
   circle(g, x + 95, GY - 200, 9, broken && Math.floor(t * 4) % 2 ? '#e0302a' : '#4cc36a');
   if (broken) { const k = clamp(t / 0.4); g.save(); g.globalAlpha *= 0.6 * (1 - clamp((t - 0.6) / 1.5)); for (let i = 0; i < 3; i++) circle(g, x - 40 + i * 40, GY - 340 - k * 60 - i * 20, 18 + i * 6, '#b9bcc4'); g.restore(); }
 }
+// hand-held props follow the 3D hands: a held stack sits in the holder's hands, a hand-over sits between the two reaching hands
+function propAnchor(p, cast, t) {
+  if (p.kind === 'broom') return null;
+  if (p.from) {   // hand-over: in the giver's hand, then carried to the taker's (or back and forth with flip)
+    const A = handPos(outfit(p.from)._id, 'F'), B = p.to && handPos(outfit(p.to)._id, 'F'); if (!A) return null; if (!B) return A;
+    const k = p.flip ? (1 - Math.cos(t * 2.5)) / 2 : ease.inOut(clamp((t - (p.pass?.[0] ?? 0.8)) / ((p.pass?.[1] ?? 1.8) - (p.pass?.[0] ?? 0.8))));
+    return [lerp(A[0], B[0], k), lerp(A[1], B[1], k) - Math.sin(k * Math.PI) * 30];
+  }
+  const ids = cast.map(a => ({ a, id: outfit(a.who)._id }));
+  if (p.kind === 'papers') {
+    const h = ids.find(c => c.a.pose === 'holdFront') || ids.sort((u, v) => Math.abs(u.a.x - p.x) - Math.abs(v.a.x - p.x))[0];
+    const F = h && handPos(h.id, 'F'), B = h && handPos(h.id, 'B'); if (!F) return null;
+    return B ? [(F[0] + B[0]) / 2, (F[1] + B[1]) / 2] : F;
+  }
+  const two = ids.sort((u, v) => Math.abs(u.a.x - p.x) - Math.abs(v.a.x - p.x)).slice(0, 2).map(c => handPos(c.id, 'F')).filter(Boolean);
+  if (!two.length) return null;
+  return two.length === 2 ? [(two[0][0] + two[1][0]) / 2, (two[0][1] + two[1][1]) / 2] : two[0];
+}
 function prop2(g, p, x, GY, t) {
   const ink = '#16161c';
-  if (p.kind === 'keys' && p.front) { const y = GY - 360 + Math.sin(t * 3) * 4; ring(g, x, y, 22, 6, '#c9ccd4'); for (const [dx, a] of [[0, 0.3], [8, -0.4]]) { g.save(); g.translate(x + dx, y + 20); g.rotate(a); rr(g, -8, 0, 16, 60, 6); g.fillStyle = '#e8c21a'; g.fill(); rr(g, 6, 34, 12, 8, 2); g.fill(); g.restore(); } if (t > 0.6) glow(g, x, y + 30, 90, '#ffd35a', 0.35); }
+  if (p.kind === 'keys' && p.front) { const y = (p.hy != null ? p.hy - 10 : GY - 360) + Math.sin(t * 3) * 4; ring(g, x, y, 22, 6, '#c9ccd4'); for (const [dx, a] of [[0, 0.3], [8, -0.4]]) { g.save(); g.translate(x + dx, y + 20); g.rotate(a); rr(g, -8, 0, 16, 60, 6); g.fillStyle = '#e8c21a'; g.fill(); rr(g, 6, 34, 12, 8, 2); g.fill(); g.restore(); } if (t > 0.6) glow(g, x, y + 30, 90, '#ffd35a', 0.35); }
   if (p.kind === 'icetruck') { rr(g, x - 200, GY - 250, 400, 200, 24); g.fillStyle = '#ffffff'; g.fill(); g.lineWidth = 6; g.strokeStyle = '#e84393'; g.stroke(); rr(g, x - 160, GY - 220, 200, 80, 10); g.fillStyle = '#9fd0f5'; g.fill(); text(g, 'ICE CREAM', x + 10, GY - 112, { size: 40, color: '#e84393', font: FONTS.ui, weight: 900 }); for (const dx of [-120, 120]) { circle(g, x + dx, GY - 46, 40, ink); circle(g, x + dx, GY - 46, 16, '#9aa3b5'); } poly(g, [[x + 120, GY - 250], [x + 150, GY - 330], [x + 180, GY - 250]], '#f2c48a'); circle(g, x + 150, GY - 330, 30, '#f48fb1'); }
   if (p.kind === 'busstop') { seg(g, [[x, GY], [x, GY - 380]], 12, '#5a5f6a'); rr(g, x - 70, GY - 470, 140, 100, 16); g.fillStyle = '#2f7fca'; g.fill(); text(g, 'BUS', x, GY - 418, { size: 50, color: '#fff', font: FONTS.ui, weight: 900 }); }
   if (p.kind === 'desk') { rr(g, x - 190, GY - 120, 380, 26, 6); g.fillStyle = '#8a5a3a'; g.fill(); seg(g, [[x - 170, GY - 96], [x - 170, GY]], 12, '#5a3a24'); seg(g, [[x + 170, GY - 96], [x + 170, GY]], 12, '#5a3a24'); }
   if (p.kind === 'tv') { const y = GY - 520; rr(g, x - 190, y, 380, 240, 18); g.fillStyle = ink; g.fill(); rr(g, x - 172, y + 18, 344, 204, 10); g.fillStyle = '#3a7ae0'; g.fill(); glow(g, x, y + 120, 260, '#9fd0f5', 0.35); circle(g, x, y + 100, 40, ink); rr(g, x - 60, y + 140, 120, 80, 30); g.fillStyle = ink; g.fill(); rr(g, x - 150, y + 180, 300, 34, 6); g.fillStyle = '#d6302a'; g.fill(); text(g, 'CH 9 LIVE', x, y + 198, { size: 24, color: '#fff', font: FONTS.ui, weight: 900 }); seg(g, [[x, y + 240], [x, GY - 120]], 10, '#5a5f6a'); }
   if (p.kind === 'wallets') { const r = rng(4); for (let i = 0; i < 14; i++) { const k = ease.outBack(clamp((t - 0.3 - i * 0.06) / 0.3)); if (k <= 0) continue; g.save(); g.translate(x - 160 + r() * 320, GY - 16 - r() * 40); g.rotate(r() - 0.5); g.scale(k, k); rr(g, -34, -20, 68, 40, 8); g.fillStyle = i % 3 ? '#6b4a2e' : '#24222c'; g.fill(); g.restore(); } }
-  if (p.kind === 'napkin' && p.front) { const dx = p.flip ? Math.sin(t * 5) * 90 : 0, y = GY - 330; g.save(); g.translate(x + dx, y); g.rotate(Math.sin(t * 5) * 0.2); rr(g, -40, -40, 80, 80, 6); g.fillStyle = '#ffffff'; g.fill(); g.strokeStyle = '#c9ccd4'; g.lineWidth = 3; g.stroke(); seg(g, [[-24, -10], [24, -14]], 4, ink); seg(g, [[-24, 8], [18, 6]], 4, ink); g.restore(); }
-  if (p.kind === 'papers' && p.front) { for (let i = 0; i < 9; i++) { rr(g, x + 30 - 50, GY - 290 - i * 14, 110, 14, 3); g.fillStyle = i % 2 ? '#ffffff' : '#ececf1'; g.fill(); } }
+  if (p.kind === 'napkin' && p.front) { const dx = p.flip && p.hx == null ? Math.sin(t * 5) * 90 : 0, y = p.hy ?? GY - 330; g.save(); g.translate(x + dx, y); g.rotate(Math.sin(t * 5) * 0.2); rr(g, -40, -40, 80, 80, 6); g.fillStyle = '#ffffff'; g.fill(); g.strokeStyle = '#c9ccd4'; g.lineWidth = 3; g.stroke(); seg(g, [[-24, -10], [24, -14]], 4, ink); seg(g, [[-24, 8], [18, 6]], 4, ink); g.restore(); }
+  if (p.kind === 'papers' && p.front) { for (let i = 0; i < 9; i++) { rr(g, (p.hx != null ? x - 55 : x + 30 - 50), (p.hy != null ? p.hy + 75 : GY - 290) - i * 14, 110, 14, 3); g.fillStyle = i % 2 ? '#ffffff' : '#ececf1'; g.fill(); } }
   if (p.kind === 'broom' && p.front) { seg(g, [[x + 70, GY - 300], [x + 10, GY - 40]], 10, '#a0742c'); poly(g, [[x - 30, GY - 40], [x + 50, GY - 40], [x + 70, GY], [x - 50, GY]], '#e8c21a'); }
 }
 function bench(g, x, GY, s) {

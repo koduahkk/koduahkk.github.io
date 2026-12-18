@@ -108,8 +108,11 @@ function pose(c, o, yaw) {
     const e = F ? p.eF : p.eB, h = F ? p.hF : p.hB, k = F ? p.kF : p.kB, ft = F ? p.fF : p.fB, s = side(sd);
     const ua = b(`upperarm01.${sd}`), la = b(`lowerarm01.${sd}`), wr = b(`wrist.${sd}`);
     if (ua && la && wr) {
-      aim(ua, la, toW(e[0] - p.sh[0], e[1] - p.sh[1], s * 9));
-      aim(la, wr, toW(h[0] - e[0], h[1] - e[1], s * 3));
+      // an arm reaching forward would point at the camera in a 3/4 view: swing it toward the screen plane instead
+      const ext = clamp((h[0] - p.sh[0]) / 55, 0, 1), ay = yaw + (Math.sign(f || 1) * Math.PI / 2 - yaw) * 0.75 * ext;
+      const toA = (dx, dy, lat) => new THREE.Vector3(lat, -dy, dx).applyAxisAngle(new THREE.Vector3(0, 1, 0), ay);
+      aim(ua, la, toA(e[0] - p.sh[0], e[1] - p.sh[1], s * 9 * (1 - ext * .6)));
+      aim(la, wr, toA(h[0] - e[0], h[1] - e[1], s * 3 * (1 - ext * .6)));
     }
     const ul = b(`upperleg01.${sd}`), ll = b(`lowerleg01.${sd}`), fo = b(`foot.${sd}`);
     if (ul && ll && fo) {
@@ -149,6 +152,8 @@ function setCam(fx, fy, k) {   // world (metres) -> device pixels: feet at (fx, 
 }
 
 // drawHuman3D(g, { x, y, s, facing, pose, rot, outfit:{_id}, expr, talk, blink, rim:{dir,color}, alpha, shadow, turn })
+export const HANDS = {};
+export const handPos3D = (id, which = 'F') => HANDS[id]?.[which];
 export function drawHuman3D(g, o) {
   const c = CH[o.outfit._id]; renderer();
   const M = g.getTransform(), sc = Math.hypot(M.a, M.b), fx = M.a * o.x + M.c * o.y + M.e, fy = M.b * o.x + M.d * o.y + M.f;
@@ -158,6 +163,14 @@ export function drawHuman3D(g, o) {
   pose(c, o, yaw); face(c, o);
   if (o.rot) { c.root.rotation.z = -o.rot; c.root.position.y += 0.9; c.root.updateWorldMatrix(true, true); }
   lights(o); setCam(fx, fy, k);
+  // where the hands land, in the caller's 2D coordinates (so shot code can put props in them)
+  const inv = M.inverse(), near = f > 0 ? 'R' : 'L', far = near === 'R' ? 'L' : 'R', hands = {};
+  for (const [key_, sd] of [['F', near], ['B', far]]) {
+    const hb = c.bones[nm(`finger3-1.${sd}`)] || c.bones[nm(`wrist.${sd}`)]; if (!hb) continue;
+    hb.getWorldPosition(_a); const dx = fx + _a.x * k, dy = fy - _a.y * k;
+    hands[key_] = [inv.a * dx + inv.c * dy + inv.e, inv.b * dx + inv.d * dy + inv.f];
+  }
+  HANDS[o.outfit._id] = hands;
   const hpx = c.height * k * 1.25;
   blit(g, c, null, [fx - hpx * 0.6, fy - hpx * 1.02, fx + hpx * 0.6, fy + hpx * 0.12], o.alpha);
 }
