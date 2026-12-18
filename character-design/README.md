@@ -107,3 +107,29 @@ Each character now has its own build (`BODY` in `build_marker.py`): shoulder and
 - **You**: the neutral baseline.
 
 Arms, legs and props adapt to the build automatically.
+
+### Marker Pop 3D
+
+The same cast built in 3D with Three.js (`marker3d/`). Each character is made from smooth primitives: lathe torsos shaped from each character's `BODY` widths, tube limbs, and an ellipsoid head with an optional square jaw. The look has three parts:
+- flat colour with one hard cel-shade band, lit from the upper right as in 2D;
+- an inverted-hull marker-ink outline;
+- the 2D faces and outfit trims, projected onto the head and torso as decals.
+
+All expressions work. Because the faces and trims come straight from `build_marker.py`, the 2D and 3D versions stay on-model.
+
+```bash
+python3 marker3d/export_assets.py
+```
+Run this after changing `build_marker.py`. It writes `marker3d/assets.json`.
+
+```bash
+PW_CHROMIUM=/opt/pw-browsers/chromium node marker3d/render3d.mjs
+```
+Writes `out/marker3d_sheet.png`.
+
+```bash
+PW_CHROMIUM=/opt/pw-browsers/chromium node marker3d/turntable.mjs
+```
+Writes `out/marker3d_turntable.mp4`.
+
+Use `buildCharacter(castEntry, { assets, ex, pose })` from `marker3d/marker3d.js` to get a Three.js group, ready to drop into a scene.

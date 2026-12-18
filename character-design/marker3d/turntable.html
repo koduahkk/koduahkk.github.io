@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/aitrends-2d-studio/node_modules/three/build/three.module.js"}}</script>
+<style>body{margin:0;background:#f5efe4}canvas{display:block;width:1280px;height:720px}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+import { buildCharacter, makeRenderer, THREE } from './marker3d.js';
+const assets = await (await fetch('./assets.json')).json();
+const R = makeRenderer(document.getElementById('c'), 1280, 720, 1.5); R.setClearColor(0xf5efe4, 1);
+const s = new THREE.Scene(), chars = [];
+const exs = { you: 'neutral', riley: 'joy', dave: 'joy', dana: 'smirk', greg: 'angry' };
+for (let i = 0; i < 5; i++) {
+  const c = assets.cast[i], ch = await buildCharacter(c, { assets, ex: exs[c.id] }); ch.position.x = (i - 2) * 1.75; s.add(ch); chars.push(ch);
+  const sh = new THREE.Mesh(new THREE.CircleGeometry(0.62, 40), new THREE.MeshBasicMaterial({ color: 0, transparent: true, opacity: 0.1 }));
+  sh.rotation.x = -Math.PI / 2; sh.position.set(ch.position.x, 0.001, 0.05); sh.scale.set(1.2, 0.8, 1); s.add(sh);
+}
+const cam = new THREE.PerspectiveCamera(24, 16 / 9, 0.1, 100); cam.position.set(0, 2.2, 12.5); cam.lookAt(0, 1.7, 0);
+window.frame = (t) => { chars.forEach((ch, i) => ch.rotation.y = Math.sin(t * Math.PI * 2 + i * 0.5) * 0.9); R.render(s, cam); };
+window.frame(0); document.body.dataset.done = '1';
+</script></body></html>

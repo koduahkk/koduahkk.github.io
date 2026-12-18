@@ -247,18 +247,9 @@ def legs(c):
         if c['shoe'] == '#ffffff': s.append(f'<path d="M{f(sx - .06)},-.17 q.08,.06 .17,.04" fill="none" stroke="{c["shoe2"]}" stroke-width=".04" stroke-linecap="round"/>')
     return ''.join(s)
 
-def body(c, pose):
-    s = []; b = BODY[c['id']]; sw, ww, bl = b['sw'], b['ww'], b['belly']
-    t, a = c['top'], c['acc']
-    torso = (f'M{f(-sw + .13)},-2.24 Q{f(-sw + .02)},-2.22 {f(-sw)},-2.02 Q{f(-ww - .02 - bl * 1.5)},-1.5 {f(-ww - .02)},-1.14 Q{f(-ww - .02)},-1.0 {f(-ww + .12)},-1.0 '
-             f'L{f(ww - .12)},-1.0 Q{f(ww + .02)},-1.0 {f(ww + .02)},-1.14 Q{f(ww + .02 + bl * 1.5)},-1.5 {f(sw)},-2.02 Q{f(sw - .02)},-2.22 {f(sw - .13)},-2.24 Z')
-    if c['outfit'] == 'dress':
-        torso = (f'M{f(-sw + .12)},-2.24 Q{f(-sw)},-2.22 {f(-sw)},-2.02 L{f(-ww)},-1.52 L-.7,-.76 Q-.7,-.66 -.6,-.66 L.6,-.66 Q.7,-.66 .7,-.76 L{f(ww)},-1.52 L{f(sw)},-2.02 Q{f(sw)},-2.22 {f(sw - .12)},-2.24 Z')
-    arms = ARMS[pose]
-    kind_r = {'thumb': 'thumb', 'wave': 'open'}.get(pose, 'mitt')
-    s.append(arm(c, arms[0], 'mitt', pose == 'hips'))
-    if c['outfit'] == 'hoodie': s.append(cel('M-.42,-2.2 Q0,-2.46 .42,-2.2 Q.3,-2.0 0,-2.0 Q-.3,-2.0 -.42,-2.2 Z', a))
-    s.append(cel(torso, t))
+def outfit_details(c):
+    """Front details of the outfit (pockets, tie, trims), also used as the decal on the 3D torso."""
+    s = []; b = BODY[c['id']]; ww = b['ww']; t, a = c['top'], c['acc']
     if c['outfit'] == 'hoodie':
         s.append(f'<path d="M-.28,-1.5 h.56 v.22 q0,.08 -.08,.08 h-.4 q-.08,0 -.08,-.08 Z" fill="{shade(t, .88)}" stroke="{INK}" stroke-width="{DETAIL}"/>')
         for x in (-.08, .08): s.append(f'<path d="M{x},-2.08 L{x},-1.8" stroke="#fff" stroke-width=".035" stroke-linecap="round"/><circle cx="{x}" cy="-1.79" r=".025" fill="#fff"/>')
@@ -277,6 +268,21 @@ def body(c, pose):
     if c['outfit'] == 'dress':
         s.append(f'<path d="M{f(-ww - .02)},-1.56 h{f(2 * ww + .04)} v.08 h{f(-2 * ww - .04)} Z" fill="{a}" stroke="{INK}" stroke-width="{DETAIL}"/>')
         s.append(f'<path d="M-.2,-1.4 L-.3,-.7 M.12,-1.4 L.18,-.7" stroke="{shade(t, .8)}" stroke-width=".03"/>')   # skirt folds
+    return ''.join(s)
+
+def body(c, pose):
+    s = []; b = BODY[c['id']]; sw, ww, bl = b['sw'], b['ww'], b['belly']
+    t, a = c['top'], c['acc']
+    torso = (f'M{f(-sw + .13)},-2.24 Q{f(-sw + .02)},-2.22 {f(-sw)},-2.02 Q{f(-ww - .02 - bl * 1.5)},-1.5 {f(-ww - .02)},-1.14 Q{f(-ww - .02)},-1.0 {f(-ww + .12)},-1.0 '
+             f'L{f(ww - .12)},-1.0 Q{f(ww + .02)},-1.0 {f(ww + .02)},-1.14 Q{f(ww + .02 + bl * 1.5)},-1.5 {f(sw)},-2.02 Q{f(sw - .02)},-2.22 {f(sw - .13)},-2.24 Z')
+    if c['outfit'] == 'dress':
+        torso = (f'M{f(-sw + .12)},-2.24 Q{f(-sw)},-2.22 {f(-sw)},-2.02 L{f(-ww)},-1.52 L-.7,-.76 Q-.7,-.66 -.6,-.66 L.6,-.66 Q.7,-.66 .7,-.76 L{f(ww)},-1.52 L{f(sw)},-2.02 Q{f(sw)},-2.22 {f(sw - .12)},-2.24 Z')
+    arms = ARMS[pose]
+    kind_r = {'thumb': 'thumb', 'wave': 'open'}.get(pose, 'mitt')
+    s.append(arm(c, arms[0], 'mitt', pose == 'hips'))
+    if c['outfit'] == 'hoodie': s.append(cel('M-.42,-2.2 Q0,-2.46 .42,-2.2 Q.3,-2.0 0,-2.0 Q-.3,-2.0 -.42,-2.2 Z', a))
+    s.append(cel(torso, t))
+    s.append(outfit_details(c))
     if pose != 'wave': s.append(arm(c, arms[1], kind_r, pose == 'hips'))   # a waving arm is drawn after the head (see figure)
     if pose == 'mug':
         mx = b['sw'] - .47
