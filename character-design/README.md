@@ -37,3 +37,21 @@ Expressions come from brow, lid, mouth and wrinkle parameters (`EXPR`).
 To render it:
 
     python3 build_human.py && node render.mjs 2
+
+## In the video engine
+
+The realistic cast is built into aiTrends 2D Studio as layered cutout sprites:
+
+1. `python3 tools/build_humans.py --project projects/<slug>` (run inside `aitrends-2d-studio/`, with
+   `PW_CHROMIUM=/opt/pw-browsers/chromium`). Every entry of the project's `scenes/cast.js` becomes WebP sprites
+   in `build/humans/`: a head per expression (neutral, joy, smile, afraid, angry, sad, smirk, surprised, worried) with
+   blink and talk variants, back hair, torso, pelvis, legs, shoes, arms and four hands. The five designed characters keep their
+   sheet look. Everyone else is mapped from `top`/`head`/`color`. Add `human: { skin, hair, sex, age, ... }` to a cast entry to override.
+2. Set `"characters": "human"` in the project's `config.json` (or pass `--characters human` to `render.mjs`).
+3. Shot code imports `drawFigure`, `bigFace`, `headPos` and `useCast` from `/engine/figures.js` and calls `useCast(CAST)`.
+   The same stick `POSES`, expressions, talk and blink drive the humans (`engine/human2d.js`), so storyboards need no changes.
+
+Limits: front view only (the near arm is on the `facing` side). The rim light comes from the scene's key light. Hand props
+(phone, cup) aren't drawn on humans yet.
+
+`out/engine_test.png` shows real shots from *What If Nobody Could Say No* rendered this way.

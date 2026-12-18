@@ -2,7 +2,7 @@
 // from its params (kind: wide | face | phone | card | number | title | photo | mirror | end). A hand-written module that
 // registers the same id first wins (files load alphabetically; this one starts with zz).
 import { E, V, S, rng, radGrad, registerShot, getShot, mood, layer, blurLayer, veil, ease, prog, clamp, lerp, shake, rr, seg, circle, ring, poly, glow, alpha, shade, linGrad, text, measure, FONTS } from '/engine/core.js';
-import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos, EXPR } from '/engine/rig2d.js';
+import { drawFigure, POSES, posesAt, breathe, walkPose, bigFace, headPos, EXPR, useCast } from '/engine/figures.js';
 // softer looks: the engine's worried brows read as angry on these faces
 Object.assign(EXPR, {
   uneasy: { eyes: 'dot', brows: null, mouth: 'wavy' },
@@ -15,6 +15,7 @@ import * as FX from '/engine/fx2d.js';
 import * as UI from '/engine/ui2d.js';
 import { SETS, mirror, board, dinnerTable, groundY, paper } from '../sets/places.js';
 import { CAST, outfit } from '../cast.js';
+useCast(CAST);
 
 // ---------- sets + light direction (rim dir points from the figure toward the key light)
 const SETFN = {
