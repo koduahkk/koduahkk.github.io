@@ -106,8 +106,8 @@ def eye(c, s, e):
                f'<path d="M{f(xi)},{f(y)} Q{f(xm)},{f(y - 2 * au)} {f(xo)},{f(y - .006)} L{f(xo)},{f(y - .08)} L{f(xi)},{f(y - .08)} Z" '
                f'fill="{shade(skin, .5)}" opacity=".28" transform="translate(0,.012)"/></g>')
     # upper lid line (lashes), crease, lower lid
-    out.append(f'<path d="M{f(xi)},{f(y)} Q{f(xm - s * .01)},{f(y - 2 * au)} {f(xo)},{f(y - .006)}" fill="none" stroke="#1a1210" stroke-width=".016" stroke-linecap="round"/>')
-    out.append(f'<path d="M{f(xo - s * .004)},{f(y - .007)} l{f(s * .024)},{f(-.014)}" stroke="#1a1210" stroke-width=".01" stroke-linecap="round"/>')
+    out.append(f'<path d="M{f(xi)},{f(y)} Q{f(xm - s * .01)},{f(y - 2 * au)} {f(xo)},{f(y - .006)}" fill="none" stroke="#1a1210" stroke-width="{'.016' if c['sex'] == 'f' else '.012'}" stroke-linecap="round"/>')
+    if c['sex'] == 'f': out.append(f'<path d="M{f(xo - s * .004)},{f(y - .007)} l{f(s * .024)},{f(-.014)}" stroke="#1a1210" stroke-width=".01" stroke-linecap="round"/>')
     out.append(f'<path d="M{f(xi + s * .01)},{f(y - .03)} Q{f(xm)},{f(y - 2 * au - .03)} {f(xo - s * .005)},{f(y - .03)}" fill="none" stroke="{shade(skin, .62)}" stroke-width=".008" opacity=".7"/>')
     out.append(f'<path d="M{f(xi + s * .01)},{f(y + .004)} Q{f(xm)},{f(y + 2 * al)} {f(xo)},{f(y - .004)}" fill="none" stroke="{shade(skin, .6)}" stroke-width=".006" opacity=".55"/>')
     if e['lo'] < .5:  # cheeks push up when smiling
@@ -233,14 +233,13 @@ def head(c, ex='neutral'):
     e = EXPR[ex]; sk = c['skin']; fp = face_path(c); out = [hair(c, 'back')]
     # ears
     for s in (-1, 1):
-        out.append(f'<ellipse cx="{f(s * .37)}" cy="-6.95" rx=".052" ry=".1" fill="{shade(sk, .9 if s < 0 else 1.0)}"/>'
-                   f'<path d="M{f(s * .37)},-7.02 Q{f(s * .4)},-6.95 {f(s * .37)},-6.88" fill="none" stroke="{shade(sk, .65)}" stroke-width=".01"/>')
+        out.append(ear(c, s))
         if c.get('earrings'): out.append(f'<circle cx="{f(s * .37)}" cy="-6.86" r=".016" fill="#e3b448"/>')
-    out.append(rim(fp, .8)); out.append(f'<path d="{fp}" fill="{lin(sk, .84, 1.06)}"/>')
+    out.append(rim(fp, .5, True)); out.append(f'<path d="{fp}" fill="{lin(sk, .84, 1.06)}"/>')
     cid, cdef = clip(fp); DEFS[cid] = (cid, cdef)
     sh = [f'<ellipse cx="-.42" cy="-7.0" rx=".2" ry=".6" fill="{shade(sk, .6)}" opacity=".3" filter="url(#soft3)"/>',
-          f'<ellipse cx=".16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .4)}" opacity=".18" filter="url(#soft2)"/>',
-          f'<ellipse cx="-.16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .4)}" opacity=".14" filter="url(#soft2)"/>',
+          f'<ellipse cx=".16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .3)}" opacity="{.18 * sum(rgb(sk)) / 640:.3f}" filter="url(#soft2)"/>',
+          f'<ellipse cx="-.16" cy="-6.92" rx=".1" ry=".07" fill="{mix(sk, "#e06a5a", .3)}" opacity="{.14 * sum(rgb(sk)) / 640:.3f}" filter="url(#soft2)"/>',
           f'<ellipse cx=".1" cy="-7.3" rx=".14" ry=".08" fill="#fff" opacity=".1" filter="url(#soft2)"/>',
           # cheekbone hollows, temples, jaw underside, chin and nose-bridge light
           f'<ellipse cx="-.29" cy="-6.8" rx=".07" ry=".13" fill="{shade(sk, .6)}" opacity=".14" filter="url(#soft2)" transform="rotate(-18 -.29 -6.8)"/>',
@@ -248,19 +247,15 @@ def head(c, ex='neutral'):
           f'<ellipse cx="-.34" cy="-7.15" rx=".06" ry=".1" fill="{shade(sk, .6)}" opacity=".22" filter="url(#soft2)"/>',
           f'<ellipse cx="0" cy="-6.47" rx=".26" ry=".05" fill="{shade(sk, .5)}" opacity=".35" filter="url(#soft2)"/>',
           f'<ellipse cx=".02" cy="-6.56" rx=".05" ry=".025" fill="#fff" opacity=".12" filter="url(#soft)"/>',
-          f'<ellipse cx=".22" cy="-6.92" rx=".06" ry=".035" fill="#fff" opacity=".12" filter="url(#soft)"/>',
+          f'<ellipse cx=".22" cy="-6.92" rx=".06" ry=".035" fill="#fff" opacity=".05" filter="url(#soft)"/>',
           f'<path d="M-.012,-6.78 L-.014,-6.72 M.012,-6.78 L.014,-6.72" stroke="{shade(sk, .7)}" stroke-width=".008" opacity=".35"/>']
-    if c.get('stubble'):
-        st = mirror_path([('M', (0, -6.735)), ('Q', (.07, -6.745), (.13, -6.71)), ('L', (.2, -6.75)), ('C', (.3, -6.8), (c['jaw'] + .04, -6.77), (c['jaw'], -6.68)),
-                          ('C', (c['jaw'] - .05, -6.6), (.17, -6.53), (.1, -6.515)), ('Q', (.05, -6.497), (0, -6.497))])
-        sh.append(f'<path d="{st}" fill="{shade(c["hair"], .8)}" opacity=".28"/>')
-        sh.append(''.join(f'<circle cx="{f(-.25 + ((i * 41) % 50) / 50 * .5)}" cy="{f(-6.72 + ((i * 17) % 23) / 23 * .2)}" r=".004" fill="{shade(c["hair"], .6)}" opacity=".5"/>' for i in range(90)))
     if e.get('forehead') or c.get('age'):
         op = .35 if e.get('forehead') else .22
         sh.append(''.join(f'<path d="M-.16,{f(y)} Q0,{f(y - .015)} .16,{f(y)}" fill="none" stroke="{shade(sk, .65)}" stroke-width=".007" opacity="{op}"/>' for y in (-7.2, -7.25)))
     if e.get('crease'):
         sh.append(f'<path d="M-.02,-7.1 L-.015,-7.04 M.02,-7.1 L.015,-7.04" stroke="{shade(sk, .6)}" stroke-width=".008" opacity=".6"/>')
     out.append(f'<g clip-path="url(#{cid})">{"".join(sh)}</g>')
+    if c.get('stubble'): out.append(stubble(c))
     for s in (-1, 1): out.append(eye(c, s, e)); out.append(brow(c, s, e))
     out.append(nose(c, e)); out.append(mouth(c, e))
     out.append(hair(c, 'front'))
@@ -271,9 +266,9 @@ def head(c, ex='neutral'):
 
 # ------------------------------------------------------------------ body
 RIM = '#ffd6a0'
-def rim(d, k=1.0):
+def rim(d, k=1.0, soft=False):
     """Warm rim light: a copy of the silhouette nudged right, drawn behind the shape (matches the channel's amber rim)."""
-    return f'<path d="{d}" transform="translate({.024 * k},-.004)" fill="{RIM}" opacity=".9"/>'
+    return f'<path d="{d}" transform="translate({.024 * k},-.004)" fill="{RIM}" opacity="{.75 if soft else .9}"{' filter="url(#soft)"' if soft else ''}/>'
 
 # arm poses per character: (elbow, wrist) as functions of the shoulder width S and waist Wa; mode decides the hand
 ARM_POSES = {
@@ -334,9 +329,12 @@ def body(c):
     # neck
     nw = .19 if m else .15
     neck = f'M{-nw},-6.66 L{-nw - .03},-6.12 L{nw + .03},-6.12 L{nw},-6.66 Z'
-    out.append(rim(neck, .7)); out.append(f'<path d="{neck}" fill="{lin(sk, .78, 1.02)}"/>')
+    out.append(f'<path d="{neck}" fill="{lin(sk, .78, 1.02)}"/>')
+    anat = ''.join(f'<path d="M{f(s * (nw - .02))},-6.6 Q{f(s * .08)},-6.38 {f(s * .035)},-6.16" fill="none" stroke="{shade(sk, .65)}" stroke-width=".018" opacity=".2" filter="url(#soft)"/>' for s in (-1, 1))
+    if m: anat += f'<ellipse cx="0" cy="-6.36" rx=".028" ry=".04" fill="{shade(sk, 1.06)}" filter="url(#soft)"/>'
+    anat += f'<path d="M-.06,-6.18 Q0,-6.2 .06,-6.18" fill="none" stroke="{shade(sk, .6)}" stroke-width=".02" opacity=".25" filter="url(#soft)"/>'
     ncid, ncdef = clip(neck); DEFS[ncid] = (ncid, ncdef)
-    out.append(f'<g clip-path="url(#{ncid})"><ellipse cx="0" cy="-6.55" rx=".22" ry=".1" fill="{shade(sk, .5)}" opacity=".5" filter="url(#soft2)"/></g>')
+    out.append(f'<g clip-path="url(#{ncid})">{anat}<ellipse cx="0" cy="-6.55" rx=".22" ry=".1" fill="{shade(sk, .5)}" opacity=".5" filter="url(#soft2)"/></g>')
     # arms: hanging arms go behind the torso; arms that cross in front are drawn after it
     sleeve_full = c['outfit'] in ('hoodie', 'suit', 'blouse')
     arm_col = top if sleeve_full else sk
@@ -453,6 +451,8 @@ def hair(c, layer):
             locks = ' '.join(f'L{f(x)},{f(y)}' for x, y in ((-.46, -5.96), (-.4, -6.04), (-.33, -5.92), (-.25, -6.05), (.25, -6.05), (.33, -5.92), (.4, -6.04), (.46, -5.96)))
             d = f'M-.42,-7.25 C-.53,-6.95 -.56,-6.45 -.52,-6.02 {locks} L.52,-6.02 C.56,-6.45 .53,-6.95 .42,-7.25 Z'
             out.append(f'<path d="{d}" fill="{lin(dark, .75, 1.2)}"/>')
+            bcid, bcdef = clip(d); DEFS[bcid] = (bcid, bcdef)
+            out.append(f'<g clip-path="url(#{bcid})">' + ''.join(f'<path d="M{f(x * .8)},-7.2 Q{f(x * 1.05)},-6.6 {f(x)},-5.95" fill="none" stroke="{hi if r() < .6 else sheen}" stroke-width=".005" opacity="{.08 + r() * .18:.2f}"/>' for x in [(-.52 + i * .035) for i in range(30)]) + '</g>')
             return ''.join(out)
         dome = 'M-.43,-7.08 C-.46,-7.5 -.22,-7.67 0,-7.67 C.22,-7.67 .46,-7.5 .43,-7.08 Q.3,-7.36 .05,-7.44 L0,-7.5 L-.05,-7.44 Q-.3,-7.36 -.43,-7.08 Z'
         out.append(f'<path d="{dome}" fill="{lin(h, .8, 1.3)}"/>')
@@ -470,6 +470,9 @@ def hair(c, layer):
                 col = sheen if r() < .3 else hi
                 st.append(f'<path d="M{f(p[0][0])},{f(p[0][1])} C{f(p[1][0])},{f(p[1][1])} {f(p[2][0])},{f(p[2][1])} {f(p[3][0])},{f(p[3][1] + .02)}" fill="none" stroke="{col}" stroke-width="{.003 + r() * .004:.4f}" opacity="{.08 + r() * .2:.2f}"/>')
             st.append(f'<path d="M{f(s * .06)},-7.44 Q{f(s * .3)},-7.36 {f(s * .41)},-7.12" fill="none" stroke="{sheen}" stroke-width=".07" opacity=".45" filter="url(#soft2)"/>')
+            for t, tone, op in ((.15, .6, .5), (.45, 1.6, .22), (.7, .55, .45), (.9, 1.8, .18)):
+                p = [(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t) for a, b in zip(inner, outer)]
+                st.append(f'<path d="M{f(p[0][0])},{f(p[0][1])} C{f(p[1][0])},{f(p[1][1])} {f(p[2][0])},{f(p[2][1])} {f(p[3][0])},{f(p[3][1])}" fill="none" stroke="{shade(h, tone)}" stroke-width=".03" opacity="{op}" filter="url(#soft)"/>')
             st.append(f'<path d="M{f(s * .37)},-6.9 L{f(s * .44)},-6.5" stroke="{sheen}" stroke-width=".05" opacity=".08" filter="url(#soft2)"/>')
             out.append(f'<g clip-path="url(#{cid})">{"".join(st)}</g>')
         out.append(f'<path d="M0,-7.5 L0,-7.66" stroke="{shade(c["skin"], .75)}" stroke-width=".012" opacity=".8"/>')
@@ -570,6 +573,101 @@ def hand_open(c):
 
 def hand(c, s, wx, wy, ang=0.0, pose='relaxed'):
     return f'<g transform="translate({f(wx)},{f(wy)}) rotate({ang:.2f}) scale({-s},1)">{hand_side(c, pose)}</g>'
+
+# ------------------------------------------------------------------ face, pass 3 (overrides)
+def _qpt(p0, p1, p2, t):
+    return ((1 - t) ** 2 * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) ** 2 * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1])
+
+def brow(c, s, e):
+    """Brows built from individual hairs over a soft base: hairs point up at the inner end and sweep out along the tail."""
+    di, dp, do = e.get('brow_r', e['brow']) if s > 0 else e['brow']
+    by = -7.088; col = c['hair'] if c['hairstyle'] != 'part' else shade(c['hair'], .65)
+    if c['hairstyle'] == 'cap': col = shade(c['hair'], .9)
+    th = .03 if c['sex'] == 'm' else .022
+    ix = s * (.06 - (.008 if e.get('squeeze') else 0))
+    p = [(ix, by + di), (s * .17, by - .022 + dp), (s * .275, by + .012 + do)]
+    top = f'M{f(p[0][0])},{f(p[0][1] - th * .5)} Q{f(p[1][0])},{f(p[1][1] - th * .7)} {f(p[2][0])},{f(p[2][1])}'
+    bot = f'Q{f(p[1][0])},{f(p[1][1] + th * .55)} {f(p[0][0])},{f(p[0][1] + th * .5)} Z'
+    o = [f'<path d="{top} {bot}" fill="{col}" opacity=".72" filter="url(#soft)"/>']
+    r = R(21 if s < 0 else 22)
+    for k in range(34):
+        t = k / 33; x, y = _qpt(p[0], p[1], p[2], t); w = th * (1 - t * .65)
+        y += (r() - .5) * w * .9
+        ang = math.radians(-38 + t * 32 + (r() - .5) * 14)   # up at the inner end, flatter towards the tail
+        L = .017 * (1 - t * .3)
+        dx, dy = s * math.cos(ang) * L, math.sin(ang) * L * .7
+        o.append(f'<path d="M{f(x - dx * .4)},{f(y - dy * .4)} l{f(dx)},{f(dy)}" stroke="{col}" stroke-width=".0055" stroke-linecap="round" opacity="{.55 + r() * .4:.2f}"/>')
+    return ''.join(o)
+
+def nose(c, e):
+    w = c['nose']; sk = c['skin']; y = -6.81; dk = shade(sk, .55); o = []
+    # bridge: shadow plane on the left, a thin highlight ridge on the right
+    o.append(f'<path d="M-.045,-7.02 Q-.058,-6.93 -.07,-6.85" fill="none" stroke="{dk}" stroke-width=".035" opacity=".22" filter="url(#soft2)"/>')
+    o.append(f'<path d="M.016,-6.99 Q.02,-6.92 .016,-6.86" fill="none" stroke="#fff" stroke-width=".014" opacity=".14" filter="url(#soft)"/>')
+    # cast shadow under the nose onto the upper lip (light from the upper right)
+    o.append(f'<ellipse cx="-.012" cy="{f(y + .03)}" rx="{f(w * .95)}" ry=".02" fill="{dk}" opacity=".38" filter="url(#soft2)"/>')
+    # alae (nostril wings) as soft forms with an alar crease
+    for s in (-1, 1):
+        o.append(f'<ellipse cx="{f(s * w * .78)}" cy="{f(y - .006)}" rx="{f(w * .34)}" ry=".028" fill="{shade(sk, .9 if s < 0 else 1.02)}" filter="url(#soft)"/>')
+        o.append(f'<path d="M{f(s * (w * .62))},{f(y - .038)} Q{f(s * (w + .016))},{f(y - .03)} {f(s * (w * .96))},{f(y + .004)} " '
+                 f'fill="none" stroke="{shade(sk, .55 if s < 0 else .62)}" stroke-width=".008" stroke-linecap="round" opacity=".45" filter="url(#soft)"/>')
+        o.append(f'<path d="M{f(s * w * .2)},{f(y + .006)} Q{f(s * w * .42)},{f(y - .006)} {f(s * w * .58)},{f(y + .008)} Q{f(s * w * .4)},{f(y + .012)} {f(s * w * .2)},{f(y + .006)} Z" fill="{shade(sk, .35)}" opacity=".75"/>')
+    # tip: a ball of light with a soft shadow under it (the columella)
+    o.append(f'<ellipse cx=".004" cy="{f(y - .02)}" rx=".034" ry=".026" fill="{shade(sk, 1.05)}" filter="url(#soft)"/>')
+    o.append(f'<ellipse cx=".012" cy="{f(y - .026)}" rx=".012" ry=".009" fill="#fff" opacity=".35" filter="url(#soft)"/>')
+    o.append(f'<path d="M-.018,{f(y + .006)} Q0,{f(y + .016)} .018,{f(y + .006)}" fill="none" stroke="{shade(sk, .5)}" stroke-width=".007" opacity=".6"/>')
+    return ''.join(o)
+
+_mouth_v1 = mouth
+def mouth(c, e):
+    m = e['mouth']
+    if m[0] != 'closed': return _mouth_v1(c, e)
+    sk = c['skin']; lip = mix(shade(sk, .84), '#b4535a', .4 if c['sex'] == 'f' else .24); lipd = shade(lip, .8)
+    y = -6.675; mw = .1 if c['sex'] == 'f' else .108; t = e.get('thin', 1) * c['lips']; o = []
+    cl, cr = m[1], m[2]; L = (-mw, y + cl); Rr = (mw, y + cr); cy = y + (cl + cr) * .25
+    if e.get('smirkfold'):
+        o.append(f'<path d="M.095,-6.79 Q.16,-6.73 .135,-6.66" fill="none" stroke="{shade(sk, .6)}" stroke-width=".01" opacity=".5" filter="url(#soft)"/>')
+    if c.get('age'):
+        for s in (-1, 1): o.append(f'<path d="M{f(s * .088)},-6.79 Q{f(s * .15)},-6.72 {f(s * .14)},-6.62" fill="none" stroke="{shade(sk, .62)}" stroke-width=".01" opacity=".25" filter="url(#soft)"/>')
+    # philtrum: two soft ridges, lit on the right
+    o.append(f'<path d="M-.022,-6.775 L-.028,{f(cy - .03 * t)}" stroke="{shade(sk, .7)}" stroke-width=".01" opacity=".3" filter="url(#soft)"/>')
+    o.append(f'<path d="M.022,-6.775 L.028,{f(cy - .03 * t)}" stroke="#fff" stroke-width=".01" opacity=".12" filter="url(#soft)"/>')
+    # upper lip with a cupid's bow, the mouth line dipping at the centre (the tubercle)
+    line = f'M{f(L[0])},{f(L[1])} C{f(-mw * .5)},{f(cy - .002)} {f(-.03)},{f(cy + .006)} 0,{f(cy + .007)} C{f(.03)},{f(cy + .006)} {f(mw * .5)},{f(cy - .002)} {f(Rr[0])},{f(Rr[1])}'
+    upper = (line + f' C{f(mw * .55)},{f(cy - .02 * t)} {f(.045)},{f(cy - .034 * t)} {f(.024)},{f(cy - .034 * t)} Q0,{f(cy - .024 * t)} {f(-.024)},{f(cy - .034 * t)} '
+             f'C{f(-.045)},{f(cy - .034 * t)} {f(-mw * .55)},{f(cy - .02 * t)} {f(L[0])},{f(L[1])} Z')
+    lower = (f'M{f(L[0] * .9)},{f(L[1] + .002)} C{f(-mw * .5)},{f(cy + .006)} {f(mw * .5)},{f(cy + .006)} {f(Rr[0] * .9)},{f(Rr[1] + .002)} '
+             f'C{f(mw * .6)},{f(cy + .05 * t)} {f(-mw * .6)},{f(cy + .05 * t)} {f(L[0] * .9)},{f(L[1] + .002)} Z')
+    o.append(f'<ellipse cx="-.01" cy="{f(cy + .062 * t)}" rx="{f(mw * .55)}" ry=".016" fill="{shade(sk, .55)}" opacity=".35" filter="url(#soft2)"/>')
+    o.append(f'<path d="{lower}" fill="{vlin(lip, 1.06, .86)}"/>')
+    o.append(f'<ellipse cx=".022" cy="{f(cy + .024 * t)}" rx="{f(mw * .3)}" ry="{f(.009 * t)}" fill="#fff" opacity=".28" filter="url(#soft)"/>')
+    o.append(f'<path d="{upper}" fill="{vlin(lipd, .95, 1.05)}"/>')
+    o.append(f'<path d="M-.024,{f(cy - .034 * t)} Q0,{f(cy - .024 * t)} .024,{f(cy - .034 * t)}" fill="none" stroke="#fff" stroke-width=".005" opacity=".22"/>')
+    o.append(f'<path d="{line}" fill="none" stroke="{shade(lip, .4)}" stroke-width=".008" stroke-linecap="round"/>')
+    for x, yy in (L, Rr): o.append(f'<circle cx="{f(x)}" cy="{f(yy)}" r=".008" fill="{shade(sk, .45)}" opacity=".5" filter="url(#soft)"/>')
+    return ''.join(o)
+
+def ear(c, s):
+    sk = c['skin']; base = shade(sk, .9 if s < 0 else 1.0); x = s * .37
+    return (f'<path d="M{f(x - s * .01)},-7.05 Q{f(x + s * .07)},-7.07 {f(x + s * .06)},-6.95 Q{f(x + s * .055)},-6.86 {f(x + s * .02)},-6.83 Q{f(x - s * .005)},-6.84 {f(x - s * .01)},-6.88 Z" fill="{base}"/>'
+            f'<path d="M{f(x)},-7.03 Q{f(x + s * .06)},-7.05 {f(x + s * .05)},-6.95 Q{f(x + s * .045)},-6.89 {f(x + s * .02)},-6.86" fill="none" stroke="{shade(sk, .62)}" stroke-width=".008"/>'
+            f'<ellipse cx="{f(x + s * .022)}" cy="-6.95" rx=".018" ry=".04" fill="{shade(sk, .6)}" opacity=".5" filter="url(#soft)"/>'
+            f'<path d="M{f(x + s * .055)},-7.01 Q{f(x + s * .066)},-6.95 {f(x + s * .05)},-6.9" fill="none" stroke="{shade(sk, 1.15)}" stroke-width=".006" opacity=".6"/>')
+
+def stubble(c):
+    """Fine short hairs over a soft shadow, densest on the chin and upper lip, fading up the cheeks."""
+    h = c['hair']; jw = c['jaw']; r = R(31); o = []
+    area = mirror_path([('M', (0, -6.745)), ('Q', (.07, -6.752), (.12, -6.72)), ('L', (.2, -6.76)), ('C', (.29, -6.82), (jw + .04, -6.79), (jw, -6.68)),
+                        ('C', (jw - .05, -6.6), (.17, -6.53), (.1, -6.515)), ('Q', (.05, -6.497), (0, -6.497))])
+    cid, cdef = clip(area); DEFS[cid] = (cid, cdef)
+    o.append(f'<path d="{area}" fill="{shade(h, .75)}" opacity=".2" filter="url(#soft2)"/>')
+    hairs = []
+    for i in range(700):
+        x = -.34 + r() * .68; y = -6.82 + r() * .33
+        a = math.radians(70 + (r() - .5) * 50) * (1 if x < 0 else -1)
+        hairs.append(f'<path d="M{f(x)},{f(y)} l{f(math.cos(a) * .008)},{f(abs(math.sin(a)) * .008)}" stroke="{shade(h, .55 + r() * .3)}" stroke-width=".0035" opacity="{.35 + r() * .35:.2f}"/>')
+    o.append(f'<g clip-path="url(#{cid})">{"".join(hairs)}</g>')
+    return ''.join(o)
 
 # ------------------------------------------------------------------ hair & hands sheet
 def detail_sheet():
