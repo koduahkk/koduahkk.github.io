@@ -55,3 +55,22 @@ Limits: front view only (the near arm is on the `facing` side). The rim light co
 (phone, cup) aren't drawn on humans yet.
 
 `out/engine_test.png` shows real shots from *What If Nobody Could Say No* rendered this way.
+
+## True 3D characters
+
+The same cast can be rendered as rigged 3D humans (Three.js, skinned GLB per character, built from MakeHuman's CC0 base mesh and targets).
+
+One-time setup (Blender as a Python module, plus the MakeHuman MPFB2 data):
+
+```bash
+uv python install 3.11 && uv venv -p 3.11 /home/user/bpyenv && uv pip install -p /home/user/bpyenv bpy==4.2.0 numpy
+git clone --depth 1 https://github.com/makehumancommunity/mpfb2 /home/user/makehumancommunity/mpfb2
+```
+
+Build the GLBs for a project (only MPFB's data files are read, its add-on code is never run):
+
+```bash
+cd aitrends-2d-studio && python3 tools/build_humans3d.py --project projects/say-no-v2
+```
+
+Then set `"characters": "3d"` in the project's config.json, or pass `--characters 3d` to `render.mjs`. Characters without a GLB fall back to the 2D cutouts, then to stick figures. QC: `out/engine_3d_test.png`.

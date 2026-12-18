@@ -1,14 +1,16 @@
 // engine/figures.js — one import for characters. Draws the realistic humans (engine/human2d.js) when the
-// project's config.json has "characters": "human" and sprites exist for that cast member; otherwise the stick rig.
+// project's config.json has "characters": "human" (2D cutouts) or "3d" (rigged 3D, engine/human3d.js) and sprites exist for that cast member; otherwise the stick rig.
 //   import { drawFigure, bigFace, headPos, useCast } from '/engine/figures.js';  useCast(CAST);
 import { E } from './core.js';
 import * as R from './rig2d.js';
 import * as H from './human2d.js';
+import * as H3 from './human3d.js';
 
 export { POSES, posesAt, breathe, walkPose, EXPR, pose, blendPose, soccerBall } from './rig2d.js';
 // stamp each cast entry with its id so outfit objects can be traced back to their sprites
 export function useCast(CAST) { for (const [k, v] of Object.entries(CAST)) Object.defineProperty(v, '_id', { value: k, enumerable: true, configurable: true }); }
-const human = (o) => (new URLSearchParams(location.search).get('characters') || E.cfg.characters) === 'human' && H.hasHuman(o?.outfit?._id);
-export const drawFigure = (g, o) => (human(o) ? H.drawHuman(g, o) : R.drawFigure(g, o));
-export const headPos = (o) => (human(o) ? H.headPosHuman(o) : R.headPos(o));
-export const bigFace = (g, cx, cy, r, o = {}) => (human(o) ? H.drawPortrait(g, cx, cy, r, o) : R.bigFace(g, cx, cy, r, o));
+const mode = () => new URLSearchParams(location.search).get('characters') || E.cfg.characters;
+const kind = (o) => { const m = mode(), id = o?.outfit?._id; if (m === '3d' && H3.has3D(id)) return '3d'; if ((m === 'human' || m === '3d') && H.hasHuman(id)) return '2d'; return 'stick'; };
+export const drawFigure = (g, o) => { const k = kind(o); return k === '3d' ? H3.drawHuman3D(g, o) : k === '2d' ? H.drawHuman(g, o) : R.drawFigure(g, o); };
+export const headPos = (o) => { const k = kind(o); return k === '3d' ? H3.headPos3D(o) : k === '2d' ? H.headPosHuman(o) : R.headPos(o); };
+export const bigFace = (g, cx, cy, r, o = {}) => { const k = kind(o); return k === '3d' ? H3.drawPortrait3D(g, cx, cy, r, o) : k === '2d' ? H.drawPortrait(g, cx, cy, r, o) : R.bigFace(g, cx, cy, r, o); };
