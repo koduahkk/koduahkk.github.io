@@ -96,3 +96,14 @@ cd aitrends-2d-studio && python3 tools/build_humans3d.py --project projects/say-
 ```
 
 Then set `"characters": "3d"` in the project's config.json, or pass `--characters 3d` to `render.mjs`. Characters without a GLB fall back to the 2D cutouts, then to stick figures. QC: `out/engine_3d_test.png`, the hair sheet `out/hair_3d.png` (strand cards for long/short/part/bun, coil clumps for curly), and the expression sheet `out/faces_3d.png` (make one for any character with `node tools/humans3d/faces.mjs <glb> <png>`).
+
+### Marker Pop, refined builds
+
+Each character now has its own build (`BODY` in `build_marker.py`): shoulder and waist width, belly, head size, jaw squareness, height and stance.
+- **Dave**: stocky, wide head, planted stance.
+- **Riley**: slim.
+- **Dana**: tall and slim, hip-shifted stance.
+- **Greg**: belly and a square jaw.
+- **You**: the neutral baseline.
+
+Arms, legs and props adapt to the build automatically.

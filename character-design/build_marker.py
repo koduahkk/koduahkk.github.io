@@ -26,6 +26,14 @@ CAST = [
   dict(id='greg',  name='GREG',  role='the boss',      top='#454959', acc='#e04a35', pants='#3a3d4b', shoe='#4a2f24', shoe2='#4a2f24', hair='part',  hairc=INK, outfit='suit',   pose='mug'),
 ]
 HC = (0.0, -2.75); HRX, HRY = 0.48, 0.52
+# body types: shoulder / waist half-widths, belly bulge, head radii and jaw squareness, extra leg length, feet spread (left, right)
+BODY = {
+  'you':   dict(sw=.47, ww=.46, belly=0,   hx=.48, hy=.52, jaw=0,   lift=0,   feet=(1.1, 1.1)),
+  'riley': dict(sw=.42, ww=.37, belly=0,   hx=.47, hy=.51, jaw=0,   lift=.04, feet=(.9, 1.0)),
+  'dave':  dict(sw=.56, ww=.54, belly=.04, hx=.51, hy=.5,  jaw=.3,  lift=-.06, feet=(1.3, 1.3)),
+  'dana':  dict(sw=.43, ww=.36, belly=0,   hx=.45, hy=.54, jaw=0,   lift=.07, feet=(.95, 1.6)),
+  'greg':  dict(sw=.5,  ww=.55, belly=.12, hx=.49, hy=.53, jaw=.8,  lift=-.04, feet=(1.15, 1.15)),
+}
 _id = [0]
 def uid(p): _id[0] += 1; return f'{p}{_id[0]}'
 def f(v): return f'{v:.3f}'
@@ -158,10 +166,15 @@ def hair(c, layer):
 
 def head(c, ex):
     cx, cy = HC; s = [hair(c, 'back')]
-    for x in (-HRX + .01, HRX - .01):   # ears, behind the head outline
+    b = BODY[c['id']]; rx, ry = b['hx'], b['hy']
+    for x in (-rx + .01, rx - .01):   # ears, behind the head outline
         s.append(f'<ellipse cx="{f(x)}" cy="{f(cy + .03)}" rx=".08" ry=".11" fill="{WHITE if x > 0 else SKIN_SH}" stroke="{INK}" stroke-width="{LINE}"/>')
         s.append(f'<path d="M{f(x + (.02 if x > 0 else -.02))},{f(cy - .02)} q{f(.03 if x > 0 else -.03)},.04 0,.09" fill="none" stroke="{INK}" stroke-width=".022"/>')
-    s.append(cel(ellipse_d(0, cy, HRX, HRY), WHITE, dx=.08, dy=-.05, sh=SKIN_SH, line=LINE * 1.1))
+    if b['jaw']:   # squarer jaw: round crown, flatter cheeks and chin
+        j = b['jaw']; hd = (f'M{f(-rx)},{f(cy)} A{f(rx)},{f(ry)} 0 0 1 {f(rx)},{f(cy)} L{f(rx * (1 - .03 * j))},{f(cy + ry * (.3 + .2 * j))} '
+                            f'Q{f(rx * (.75 + .2 * j))},{f(cy + ry * 1.0)} 0,{f(cy + ry)} Q{f(-rx * (.75 + .2 * j))},{f(cy + ry * 1.0)} {f(-rx * (1 - .03 * j))},{f(cy + ry * (.3 + .2 * j))} Z')
+    else: hd = ellipse_d(0, cy, rx, ry)
+    s.append(cel(hd, WHITE, dx=.08, dy=-.05, sh=SKIN_SH, line=LINE * 1.1))
     s.append(face(c, ex)); s.append(hair(c, 'front'))
     if c['id'] == 'greg':
         y = cy - .02
@@ -197,8 +210,14 @@ def hand(x, y, ang, kind='mitt'):
         deg = 0
     return f'<g transform="translate({f(x)},{f(y)}) rotate({f(-deg)})">{g}</g>'
 
-def arm(c, pts, pose_kind):
-    (a0, a1, a2) = pts; s = []
+def fit_arms(c, pts, hips=False):
+    b = BODY[c['id']]; dx = b['sw'] - .47
+    out = [(x + (dx if x > 0 else -dx), y) for x, y in pts[:2]]
+    x2, y2 = pts[2]; out.append((x2 + ((b['ww'] - .46) * (1 if x2 > 0 else -1) if hips else (dx if x2 > 0 else -dx)), y2))
+    return out
+
+def arm(c, pts, pose_kind, hips=False):
+    pts = fit_arms(c, pts, hips); (a0, a1, a2) = pts; s = []
     sl = SLEEVE[c['outfit']]
     # bare part (white) as a marker stroke along the whole arm, then the sleeve over it
     s.append(stroke_limb(pts, WHITE, .13))
@@ -213,24 +232,31 @@ def arm(c, pts, pose_kind):
     s.append(hand(a2[0], a2[1], ang, pose_kind))
     return ''.join(s)
 
-def body(c, pose):
-    s = ['<ellipse cx="0" cy=".02" rx=".72" ry=".08" fill="#000" opacity=".12"/>']
-    # legs
-    for x in (-.17, .17):
-        if c['outfit'] == 'dress': s.append(stroke_limb([(x, -.8), (x * 1.08, -.14)], WHITE, .13))
-        else: s.append(stroke_limb([(x, -1.08), (x * 1.08, -.16)], c['pants'], .2))
-    for x in (-.17, .17):   # shoes: coloured upper, white sole
-        sx = x * 1.25 + (.04 if x > 0 else -.04)
+def legs(c):
+    b = BODY[c['id']]; L = b['lift']; lx = max(.15, b['ww'] * .37)
+    s = [f'<ellipse cx="0" cy=".02" rx="{f(.6 + b["ww"] * .3)}" ry=".08" fill="#000" opacity=".12"/>']
+    feet = []
+    for side, k in ((-1, b['feet'][0]), (1, b['feet'][1])):
+        x, fx = side * lx, side * lx * k; feet.append(fx)
+        if c['outfit'] == 'dress': s.append(stroke_limb([(x, -.8 - L), (fx * 1.02, -.14)], WHITE, .13))
+        else: s.append(stroke_limb([(x, -1.08 - L), ((x + fx) / 2, -.6 - L / 2), (fx, -.16)], c['pants'], .2 + b['ww'] * .04))
+    for fx in feet:   # shoes: coloured upper, white sole
+        sx = fx * 1.15 + (.04 if fx > 0 else -.04)
         s.append(f'<path d="M{f(sx - .2)},-.03 Q{f(sx - .21)},-.2 {f(sx - .02)},-.2 Q{f(sx + .2)},-.18 {f(sx + .23)},-.05 L{f(sx + .23)},-.03 Z" fill="{c["shoe"]}" stroke="{INK}" stroke-width="{LINE}" stroke-linejoin="round"/>')
         s.append(f'<rect x="{f(sx - .21)}" y="-.06" width=".45" height=".07" rx=".03" fill="#f1ede4" stroke="{INK}" stroke-width="{DETAIL}"/>')
         if c['shoe'] == '#ffffff': s.append(f'<path d="M{f(sx - .06)},-.17 q.08,.06 .17,.04" fill="none" stroke="{c["shoe2"]}" stroke-width=".04" stroke-linecap="round"/>')
+    return ''.join(s)
+
+def body(c, pose):
+    s = []; b = BODY[c['id']]; sw, ww, bl = b['sw'], b['ww'], b['belly']
     t, a = c['top'], c['acc']
-    torso = 'M-.34,-2.24 Q-.45,-2.22 -.47,-2.02 L-.49,-1.14 Q-.49,-1.0 -.35,-1.0 L.35,-1.0 Q.49,-1.0 .49,-1.14 L.47,-2.02 Q.45,-2.22 .34,-2.24 Z'
+    torso = (f'M{f(-sw + .13)},-2.24 Q{f(-sw + .02)},-2.22 {f(-sw)},-2.02 Q{f(-ww - .02 - bl * 1.5)},-1.5 {f(-ww - .02)},-1.14 Q{f(-ww - .02)},-1.0 {f(-ww + .12)},-1.0 '
+             f'L{f(ww - .12)},-1.0 Q{f(ww + .02)},-1.0 {f(ww + .02)},-1.14 Q{f(ww + .02 + bl * 1.5)},-1.5 {f(sw)},-2.02 Q{f(sw - .02)},-2.22 {f(sw - .13)},-2.24 Z')
     if c['outfit'] == 'dress':
-        torso = 'M-.32,-2.24 Q-.44,-2.22 -.44,-2.02 L-.42,-1.52 L-.7,-.76 Q-.7,-.66 -.6,-.66 L.6,-.66 Q.7,-.66 .7,-.76 L.42,-1.52 L.44,-2.02 Q.44,-2.22 .32,-2.24 Z'
+        torso = (f'M{f(-sw + .12)},-2.24 Q{f(-sw)},-2.22 {f(-sw)},-2.02 L{f(-ww)},-1.52 L-.7,-.76 Q-.7,-.66 -.6,-.66 L.6,-.66 Q.7,-.66 .7,-.76 L{f(ww)},-1.52 L{f(sw)},-2.02 Q{f(sw)},-2.22 {f(sw - .12)},-2.24 Z')
     arms = ARMS[pose]
     kind_r = {'thumb': 'thumb', 'wave': 'open'}.get(pose, 'mitt')
-    s.append(arm(c, arms[0], 'mitt'))
+    s.append(arm(c, arms[0], 'mitt', pose == 'hips'))
     if c['outfit'] == 'hoodie': s.append(cel('M-.42,-2.2 Q0,-2.46 .42,-2.2 Q.3,-2.0 0,-2.0 Q-.3,-2.0 -.42,-2.2 Z', a))
     s.append(cel(torso, t))
     if c['outfit'] == 'hoodie':
@@ -244,24 +270,27 @@ def body(c, pose):
         s.append(f'<path d="M.2,-1.95 h.14" stroke="#ffffff" stroke-width=".04" stroke-linecap="round"/>')   # pocket square
     if c['outfit'] == 'top':
         s.append(f'<path d="M-.22,-2.25 Q0,-2.1 .22,-2.25 L.2,-2.15 Q0,-2.0 -.2,-2.15 Z" fill="{a}" stroke="{INK}" stroke-width="{DETAIL}" stroke-linejoin="round"/>')
-        s.append(f'<path d="M-.49,-1.22 h.98" stroke="{INK}" stroke-width="{DETAIL}"/>')
+        s.append(f'<path d="M{f(-ww - .02)},-1.22 h{f(2 * ww + .04)}" stroke="{INK}" stroke-width="{DETAIL}"/>')
     if c['outfit'] == 'tee':
         s.append(f'<path d="M-.15,-2.24 Q0,-2.1 .15,-2.24" fill="none" stroke="{a}" stroke-width=".06" stroke-linecap="round"/>')
         s.append(f'<circle cx="-.2" cy="-1.82" r=".07" fill="none" stroke="#ffffff" stroke-width=".03" opacity=".8"/>')   # small logo
     if c['outfit'] == 'dress':
-        s.append(f'<path d="M-.42,-1.56 h.84 v.08 h-.84 Z" fill="{a}" stroke="{INK}" stroke-width="{DETAIL}"/>')
+        s.append(f'<path d="M{f(-ww - .02)},-1.56 h{f(2 * ww + .04)} v.08 h{f(-2 * ww - .04)} Z" fill="{a}" stroke="{INK}" stroke-width="{DETAIL}"/>')
         s.append(f'<path d="M-.2,-1.4 L-.3,-.7 M.12,-1.4 L.18,-.7" stroke="{shade(t, .8)}" stroke-width=".03"/>')   # skirt folds
-    if pose != 'wave': s.append(arm(c, arms[1], kind_r))   # a waving arm is drawn after the head (see figure)
+    if pose != 'wave': s.append(arm(c, arms[1], kind_r, pose == 'hips'))   # a waving arm is drawn after the head (see figure)
     if pose == 'mug':
+        mx = b['sw'] - .47
+        s.append(f'<g transform="translate({f(mx)},0)">')
         s.append(f'<path d="M.42,-1.74 q.1,.06 0,.14" fill="none" stroke="{INK}" stroke-width=".09"/><path d="M.42,-1.74 q.1,.06 0,.14" fill="none" stroke="#f4f1ea" stroke-width=".04"/>'
                  f'<rect x=".18" y="-1.8" width=".24" height=".28" rx=".04" fill="#f4f1ea" stroke="{INK}" stroke-width="{DETAIL}"/><path d="M.18,-1.72 h.24" stroke="{a}" stroke-width=".04"/>'
                  f'<path d="M.26,-1.88 q-.03,-.05 0,-.1 M.34,-1.88 q-.03,-.05 0,-.1" fill="none" stroke="#b9b4aa" stroke-width=".02" stroke-linecap="round"/>')
+        s.append('</g>')
     return ''.join(s)
 
 def figure(c, x, gy, H, ex='neutral', pose=None, flip=False):
     sx = -H if flip else H
-    p_ = pose or c['pose']; wave = arm(c, ARMS['wave'][1], 'open') if p_ == 'wave' else ''
-    return f'<g transform="translate({f(x)},{f(gy)}) scale({f(sx)},{f(H)})">{body(c, p_)}{head(c, ex)}{wave}</g>'
+    p_ = pose or c['pose']; wave = arm(c, ARMS['wave'][1], 'open') if p_ == 'wave' else ''; L = BODY[c['id']]['lift']
+    return f'<g transform="translate({f(x)},{f(gy)}) scale({f(sx)},{f(H)})">{legs(c)}<g transform="translate(0,{f(-L)})">{body(c, p_)}{head(c, ex)}{wave}</g></g>'
 
 def bust(c, x, y, H, ex):
     return f'<g transform="translate({f(x)},{f(y)}) scale({f(H)}) translate(0,{-HC[1]})">{body(c, "stand")}{head(c, ex)}</g>'
