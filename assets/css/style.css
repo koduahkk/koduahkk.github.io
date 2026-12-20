@@ -867,3 +867,85 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
     .toolkit .pct { font-size: 11px; }
 }
 @media (max-width: 760px) { .toolkit { grid-template-columns: 1fr; } }
+
+
+
+/* ============================================================
+   HERO CONCEPT: full-bleed portrait hero on paper
+   The portrait fills the right side and fades into paper on
+   the left; black-and-white with the colour sweep in step with
+   the green underline, as on the live site.
+   ============================================================ */
+.hero--bleed { overflow: hidden; isolation: isolate; background: var(--bg); }
+.hero--bleed::before { z-index: -1; }   /* existing faint ink grid */
+
+.hero-bg { position: absolute; z-index: -2; top: 0; right: 0; bottom: 0; width: 62%; pointer-events: none; }
+.hero-bg img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: 50% 8%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, #000 30%);
+            mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, #000 30%);
+    -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.hero-bg-main { filter: grayscale(1) contrast(1.08) brightness(1.03); }
+.hero-bg-color { clip-path: inset(0 100% 0 0); animation: photo-cycle 7s .5s infinite; }
+
+/* Paper wash for reading, a soft green glow, and panel lines */
+.hero--bleed::after {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(245, 242, 236, .96) 0%, rgba(245, 242, 236, .75) 34%, rgba(245, 242, 236, 0) 58%),
+        radial-gradient(ellipse 50% 50% at 85% 10%, rgba(43, 214, 123, 0.10), transparent 70%);
+}
+.hero-grid-lines {
+    position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background-image:
+        linear-gradient(rgba(14, 14, 12, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(14, 14, 12, 0.06) 1px, transparent 1px);
+    background-size: 25% 20%;
+    -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent);
+            mask-image: linear-gradient(180deg, #000 60%, transparent);
+}
+
+.hero--bleed .hero-copy { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.hero--bleed .hero-copy > * { max-width: 660px; }
+.hero--bleed .hero-name { text-transform: uppercase; font-size: clamp(44px, 7vw, 112px); letter-spacing: -0.04em; line-height: .95; margin: 28px 0 28px; }
+.hero--bleed .hero-tagline { font-size: clamp(22px, 2.6vw, 32px); font-weight: 800; line-height: 1.2; max-width: 22ch; }
+.hero--bleed .hero-sub { margin-top: 20px; max-width: 44ch; }
+.hero--bleed .hero-actions { margin-top: 36px; }
+.hero--bleed .btn-ghost { background: rgba(245, 242, 236, .7); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.hero--bleed .trust { background: linear-gradient(180deg, rgba(245,242,236,0), rgba(245,242,236,.9) 40%); }
+
+/* Tablet and phone: portrait across the top, fading into paper under the text */
+@media (max-width: 960px) {
+    .hero--bleed { min-height: 0; }
+    .hero-bg { width: 100%; bottom: auto; height: 62vh; }
+    .hero-bg img {
+        object-position: 50% 0%;
+        -webkit-mask-image: linear-gradient(0deg, transparent 0%, #000 55%);
+                mask-image: linear-gradient(0deg, transparent 0%, #000 55%);
+    }
+    .hero--bleed::after { background: linear-gradient(180deg, rgba(245,242,236,0) 0%, rgba(245,242,236,0) 30vh, rgba(245,242,236,.85) 50vh, var(--paper) 62vh); }
+    .hero-grid-lines { background-size: 50% 16%; }
+    .hero--bleed .hero-copy { padding-top: 34vh; }
+}
+@media (max-width: 760px) {
+    .hero--bleed .hero-status .sep, .hero--bleed .hero-status span:nth-child(n+4) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-bg-color { clip-path: none; } }
+/* tuning: photo fades out above the client row; phone text sits on clean paper */
+.hero--bleed .trust { background: none; }
+@media (min-width: 961px) {
+    .hero-bg img {
+        -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, transparent 11%, #000 42%);
+                mask-image: linear-gradient(90deg, transparent 0%, #000 38%), linear-gradient(0deg, transparent 0%, transparent 11%, #000 42%);
+        -webkit-mask-composite: source-in; mask-composite: intersect;
+    }
+}
+@media (max-width: 960px) {
+    .hero--bleed::after { background: linear-gradient(180deg, rgba(245,242,236,0) 0%, rgba(245,242,236,0) 22vh, rgba(245,242,236,.92) 34vh, var(--paper) 46vh); }
+    .hero--bleed .hero-copy { padding-top: 36vh; }
+}
+@media (max-width: 1179px) {
+    .hero--bleed .hero-status span:nth-of-type(5), .hero--bleed .hero-status span:nth-of-type(6) { display: none; }
+}
