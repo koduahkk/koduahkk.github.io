@@ -949,3 +949,18 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 @media (max-width: 1179px) {
     .hero--bleed .hero-status span:nth-of-type(5), .hero--bleed .hero-status span:nth-of-type(6) { display: none; }
 }
+
+/* "Data models" card: start its text exactly where the third card's text starts.
+   Three columns with 16px gaps; the card has 24px padding and a 1px border, so the
+   third column sits at 2/3 of the content width + 44px. With a 32px gap that
+   leaves calc(66.667% + 12px) for the diagram. */
+@media (min-width: 961px) {
+    .tile--split { grid-template-columns: calc(66.667% + 12px) 1fr; }
+}
+.hero--bleed .hero-sub { margin-top: 0; }
+
+/* Case study prev/next: names on wider screens, short labels on phones (no arrows) */
+.cs-switch-short { display: none; }
+@media (max-width: 760px) { .cs-switch-btn .cs-switch-short { display: inline; } }
+.pill-btn { white-space: nowrap; }
+@media (max-width: 760px) { .pill-long { display: none; } }
