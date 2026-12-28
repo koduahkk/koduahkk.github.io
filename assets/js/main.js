@@ -110,7 +110,9 @@
         // Auto-advance while the section is on screen, until the visitor takes over
         const reduceTabs = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         const DELAY = 7000;
-        let timer = null, started = 0, remaining = DELAY, stopped = reduceTabs, inView = false, hovering = false;
+        // Phones: one tall column, so switching by itself would swap the text mid-read
+        const phone = window.matchMedia('(max-width: 760px)').matches;
+        let timer = null, started = 0, remaining = DELAY, stopped = reduceTabs || phone, inView = false, hovering = false;
         const current = () => tabs.findIndex((t) => t.getAttribute('aria-selected') === 'true');
         const restartBar = () => {
             const bar = tabs[current()].querySelector('.ptab-bar');
@@ -153,6 +155,49 @@
                 select(tabs[(k + tabs.length) % tabs.length], true);
             });
         });
+    });
+
+    // Phones: repeat the company names so the row can loop without a gap (CSS hides the repeats on larger screens)
+    const names = document.querySelector('.trust-logos');
+    if (names) {
+        const originals = [...names.children];
+        for (let n = 0; n < 3; n++) originals.forEach((li) => {
+            const copy = li.cloneNode(true);
+            copy.classList.add('trust-copy');
+            copy.setAttribute('aria-hidden', 'true');
+            names.appendChild(copy);
+        });
+        names.classList.add('is-looping');
+    }
+
+    // Phones: position marker for the swipeable "What I deliver" and "The toolkit" cards (CSS hides it on larger screens)
+    document.querySelectorAll('.deliver .tiles, .toolkit').forEach((row) => {
+        const cards = [...row.children];
+        const nav = document.createElement('div');
+        nav.className = 'tiles-nav';
+        nav.innerHTML = '<span class="tiles-count"></span><div class="tiles-dots"></div>';
+        const count = nav.firstChild;
+        const dots = cards.map((card) => {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.setAttribute('aria-label', 'Show: ' + card.querySelector('h3').textContent);
+            dot.addEventListener('click', () => row.scrollTo({
+                left: card.offsetLeft - cards[0].offsetLeft,
+                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+            }));
+            nav.lastChild.appendChild(dot);
+            return dot;
+        });
+        const mark = () => {
+            const step = cards[1].offsetLeft - cards[0].offsetLeft;
+            const end = row.scrollLeft > 0 && row.scrollLeft >= row.scrollWidth - row.clientWidth - 4;
+            const at = end ? cards.length - 1 : Math.max(0, Math.min(cards.length - 1, Math.round(row.scrollLeft / step) || 0));
+            dots.forEach((d, i) => d.setAttribute('aria-current', i === at));
+            count.textContent = `${at + 1} / ${cards.length} · swipe`;
+        };
+        row.after(nav);
+        row.addEventListener('scroll', mark, { passive: true });
+        mark();
     });
 
     // Visitor's local time in the hero status line
